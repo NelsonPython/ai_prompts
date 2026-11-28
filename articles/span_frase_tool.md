@@ -170,8 +170,7 @@ Content: Here are the Spanish phrases from level SII, lesson 1 organized into di
 
 AI always sounds deceptively confident.  In this exercise, double-checking the response reinforces my language skills.  In number 1, it is true that *Buenos días* is a common greeting with buenos meaning "good" and días meaning "day".  However, the explanation is a bit misleading.  "Buenos" is not an informal form. Spanish adjectives do not change for formality (unlike pronouns such as tú versus usted). Buenos is simply the masculine plural form of the adjective bueno ("good") that agrees in gender and number with días.  "Días" is not a preposition. It is a masculine plural noun meaning "days" (singular: el día).  "Buenos días" ("Good morning") is neutral and polite.  It maybe used in both formal and informal settings. It comes from shortening the full wish "Que tenga usted buenos días" or "Que tengas buenos días" ("May you have good days").
 
+The second grammar explanation is accurate, está is the third person singular of *estar*.  
 
-
-
-
+There is a minor problem with the grammar analysis of the third phrase, *gracias* is not a verb and therefore, has no tense.
 
