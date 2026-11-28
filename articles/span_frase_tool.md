@@ -4,7 +4,9 @@ Ever since living in Barcelona, I have been learning Spanish.  My personal langu
 
 ## Step 1 - Tools
 
-At home, I run a collection of Raspberry Pi computers with open-source tools such as NGINX, PHP, and MySQL.  Adding Ollama to the mix has been a learning adventure worth sharing.  I borrowed [Ollama Agentic Tool-Calling Loops](articles/doing_math.md) from the official Ollama API reference guide and replaced the example tools with a `find_phrase` function so that this Python script can find Spanish phrases from my curated list.  To keep things simple, I created a virtual environment and installed the library that wraps the Ollama HTTP API for running local models from Python.
+At home, I run a collection of Raspberry Pi computers with open-source tools such as NGINX, PHP, and MySQL.  Adding Ollama to the mix has been a learning adventure worth sharing.  
+
+First, I borrowed an example called [Ollama Agentic Tool-Calling Loops](articles/doing_math.md) from the official Ollama API reference guide.  I replaced the example tools with a `find_phrase` function so that this Python script can find Spanish phrases from my curated list. To keep things simple, I created a virtual environment and installed the library that wraps the Ollama HTTP API for running local models from Python.
 
 ```
 import json
