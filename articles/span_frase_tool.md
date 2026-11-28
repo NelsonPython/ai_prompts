@@ -1,4 +1,4 @@
-# Interpreting Spanish Phrases
+# AI Interpreting Spanish Phrases
 
 Ever since living in Barcelona, I have been learning Spanish.  My personal language-learning website includes lists of Spanish phrases roughly organized by [D.E.L.E.](https://cervantes.org/us/los-angeles/en/learning-teaching/certification/dele) levels A1-C2.  While I can practice Spanish by chatting online with Gemini, our conversations are random.  In order to pass my next language exam, I need to focus on the grammar lessons in the dialogues in my database.
 
@@ -126,10 +126,9 @@ while True:
         break
 ```
 
-## Result
+## Step 2:  Results
 
 ```
-$ API_TOKEN="c634d27aaafb55c7afa5885d13c80a1cd8f8309c3de1daed623f33f83cadd30f" python3 spanollama.py
 Thinking: Okay, the user wants Spanish phrases from level SII, lesson 1, organized into dialogue groups with grammar explanations. Let me check the tools available. There's a function called find_phrases that takes level and lesson as parameters. I need to call that function with level "SII" and lesson 1. Once I get the phrases, I should group them into dialogues and explain the grammar points. Wait, the function's description says it fetches the phrases, so maybe the user expects me to process those phrases after retrieving them. But according to the tool's instructions, I should only call the function and not do the processing. So my role is to make the correct function call. The user's request is specific, so I'll structure the tool call with the given level and lesson numbers.
 
 Calling find_phrases with arguments {'level': 'SII', 'lesson': 1}
