@@ -21,8 +21,6 @@
 
 ## Agentic AI Experiments
 
-[AI Interpreting Spanish Phrases](articles/span_frase_tool.md)
-
 [Ollama Agentic Tool-Calling Loops](articles/doing_math.md)
 
 [Part 1:  Validating AI Prompt Responses](articles/part_1_validating_ai_prompt.md) - Prompt Engineering
@@ -38,6 +36,8 @@
 [Electric Bill:  Net Energy Metering](articles/net_energy_metering.md)
 
 [Regulations.ai](articles/reg_ai_api_overview.md)
+
+[Towards an AI Spanish Tutor](articles/span_frase_tool.md)
 
 ---
 
