@@ -71,7 +71,8 @@ available_functions = {
     "find_phrases": find_phrases,
 }
 ```
-Ollama uses port 11434 by default so I set the Ollama client to the host address.
+
+Ollama uses port 11434 by default.
 
 ```
 client = Client(host="http://192.168.1.x:11434")
