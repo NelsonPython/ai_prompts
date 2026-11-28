@@ -94,7 +94,7 @@ messages = [
 ]
 ```
 
-I used a thinking model called `qwen3:1.7b` and set the parameter `think` to true.  Then, I gave Ollama the message and recorded its thought processes and final output.
+I used a thinking model called `qwen3:1.7b` and set the parameter `think` to true.  Then, I printed its thought processes and final output.
 
 ```
 while True:
