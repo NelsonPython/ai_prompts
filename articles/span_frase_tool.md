@@ -1,12 +1,10 @@
 # Interpreting Spanish Phrases
 
-Ever since living in Barcelona, I have been learning Spanish.  My personal language-learning website includes lists of Spanish phrases roughly organized by [D.E.L.E.](https://cervantes.org/us/los-angeles/en/learning-teaching/certification/dele) levels A1-C2.  While I can chat with Gemini online, our conversations are random.  I want to focus on the specific dialogue and grammar lessons in my curated data so I can pass my next language exam.
-
-At home, I run a collection of Raspberry Pi computers with open-source tools such as NGINX, PHP, and MySQL.  Adding Ollama to the mix has been a learning adventure worth sharing.
+Ever since living in Barcelona, I have been learning Spanish.  My personal language-learning website includes lists of Spanish phrases roughly organized by [D.E.L.E.](https://cervantes.org/us/los-angeles/en/learning-teaching/certification/dele) levels A1-C2.  While I can practice Spanish by chatting online with Gemini, our conversations are random.  In order to pass my next language exam, I need to focus on the grammar lessons in the dialogues in my database.
 
 ## Step 1 - Tools
 
-I borrowed [Ollama Agentic Tool-Calling Loops](articles/doing_math.md) from the official Ollama API reference guide and replaced the example tools with a `find_phrase` function so that this Python script can find Spanish phrases from my curated list.  To keep things simple, I created a virtual environment and installed the library that wraps the Ollama HTTP API for running local models from Python.
+At home, I run a collection of Raspberry Pi computers with open-source tools such as NGINX, PHP, and MySQL.  Adding Ollama to the mix has been a learning adventure worth sharing.  I borrowed [Ollama Agentic Tool-Calling Loops](articles/doing_math.md) from the official Ollama API reference guide and replaced the example tools with a `find_phrase` function so that this Python script can find Spanish phrases from my curated list.  To keep things simple, I created a virtual environment and installed the library that wraps the Ollama HTTP API for running local models from Python.
 
 ```
 import json
