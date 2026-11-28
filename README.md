@@ -2,7 +2,7 @@
 
 # BLOG: The AI Prompt Investigator
 
-*At its core, this blog is an exploration of how Humans and AI can effectively co-author technical content.*
+*At its core, this blog is an exploration of how Humans and AI can effectively co-author technical content from a practical viewpoint rather than a philosophical perspective.*
 
 ## AI Prompts
 
