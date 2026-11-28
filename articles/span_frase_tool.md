@@ -1,6 +1,6 @@
 <img src="images/span_llm.jpg" width=1000 height=250>
 
-# AI Interpreting Spanish Phrases
+# Towards an AI Spanish Tutor
 
 Ever since living in Barcelona, I have been learning Spanish.  My personal language-learning website includes lists of Spanish phrases roughly organized by [D.E.L.E.](https://cervantes.org/us/los-angeles/en/learning-teaching/certification/dele) levels A1-C2.  While I can practice Spanish by chatting online with Gemini, our conversations are random.  In order to pass my next language exam, I need to focus on the grammar lessons in the dialogues in my database.
 
