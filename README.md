@@ -21,6 +21,8 @@
 
 ## Agentic AI Experiments
 
+[AI Interpreting Spanish Phrases](articles/span_frase_tool.md)
+
 [Ollama Agentic Tool-Calling Loops](articles/doing_math.md)
 
 [Part 1:  Validating AI Prompt Responses](articles/part_1_validating_ai_prompt.md) - Prompt Engineering
