@@ -174,10 +174,11 @@ AI always sounds deceptively confident.  In this exercise, double-checking the r
 
 The second grammar explanation is accurate, está is the third person singular of *estar*.
 
+There is a minor problem with the grammar analysis of the third phrase, *gracias* is not a verb and therefore, has no tense.
+
 ## Next Steps
 
 Given frequent grammar hallucinations, is there a way to automate verification?
 
 
-There is a minor problem with the grammar analysis of the third phrase, *gracias* is not a verb and therefore, has no tense.
 
