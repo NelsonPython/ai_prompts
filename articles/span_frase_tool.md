@@ -6,7 +6,7 @@ At home, I run a collection of Raspberry Pi computers with open-source tools suc
 
 ## Step 1 - Tools
 
-I borrowed an example from the official Ollama API reference guide.
+I borrowed [Ollama Agentic Tool-Calling Loops](articles/doing_math.md) from the official Ollama API reference guide and replaced the example tools with a `find_phrase` function so that this Python script can find Spanish phrases from my curated list.  To keep things simple, I created a virtual environment and installed the library that wraps the Ollama HTTP API for running local models from Python.
 
 ```
 import json
@@ -15,6 +15,8 @@ import urllib.error
 import urllib.request
 from ollama import ChatResponse, Client
 ```
+
+The following two functions use an API written in PHP to get phrases from MySQL.  Phrases are organized by level, SII, SIII, SIV, or SV, and lesson numbers 1-31.
 
 ```
 def get_lesson_phrases(
