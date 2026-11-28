@@ -1,6 +1,6 @@
 # Interpreting Spanish Phrases
 
-Ever since living in Barcelona, I have been learning Spanish.  My personal language-learning website includes lists of Spanish phrases roughly organized by D.E.L.E. levels A1-C2.  While I can chat with Gemini online, our conversations are random.  I want to focus on the specific dialogue and grammar lessons in my curated data so I can pass my next language exam.
+Ever since living in Barcelona, I have been learning Spanish.  My personal language-learning website includes lists of Spanish phrases roughly organized by [D.E.L.E.](https://cervantes.org/us/los-angeles/en) levels A1-C2.  While I can chat with Gemini online, our conversations are random.  I want to focus on the specific dialogue and grammar lessons in my curated data so I can pass my next language exam.
 
 At home, I run a collection of Raspberry Pi computers with open-source tools such as NGINX, PHP, and MySQL.  Adding Ollama to the mix has been a learning adventure worth sharing.
 
