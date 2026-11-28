@@ -168,6 +168,10 @@ Content: Here are the Spanish phrases from level SII, lesson 1 organized into di
 
 ## Step 3 - Verification
 
+AI always sounds deceptively confident.  In this exercise, double-checking the response reinforces my language skills.  In number 1, it is true that *Buenos días* is a common greeting with buenos meaning "good" and días meaning "day".  However, 
+
+
+
 
 
 
