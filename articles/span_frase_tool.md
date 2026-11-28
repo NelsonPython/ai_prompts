@@ -1,10 +1,12 @@
 # Interpreting Spanish Phrases
 
-Ever since living in Barcelona, I have been learning Spanish.  My personal collection includes lists of phrases roughly organized by D.E.L.E. levels A1-C2.  While I can chat with Gemini online, our conversations are random.  I want to focus on the specific dialogue and grammar lessons in my curated data so I can pass my next language exam.
+Ever since living in Barcelona, I have been learning Spanish.  My personal language-learning website includes lists of Spanish phrases roughly organized by D.E.L.E. levels A1-C2.  While I can chat with Gemini online, our conversations are random.  I want to focus on the specific dialogue and grammar lessons in my curated data so I can pass my next language exam.
 
-At home, I run a collection of Raspberry Pi computers to host my personal language learning website built from open-source tools such as NGINX, PHP, and MySQL.  Adding Ollama to the mix has been a learning adventure worth sharing.
+At home, I run a collection of Raspberry Pi computers with open-source tools such as NGINX, PHP, and MySQL.  Adding Ollama to the mix has been a learning adventure worth sharing.
 
 ## Step 1 - Tools
+
+I borrowed an example from the official Ollama API reference guide.
 
 ```
 import json
@@ -42,7 +44,7 @@ def get_lesson_phrases(
 
 def find_phrases(level: str, lesson: int) -> str:
     """Fetch the official class Spanish phrases from the database for a given level (SII, SIII, SIV, SV) and lesson number (1-31)."""
-    api_url = "http://192.168.1.104/idiomas/spanapi.php"
+    api_url = "http://192.168.1.x/idiomas/spanish_api.php"
     api_token = os.environ.get("API_TOKEN", "").strip()
 
     if not api_token:
@@ -65,7 +67,7 @@ available_functions = {
     "find_phrases": find_phrases,
 }
 
-client = Client(host="http://192.168.1.234:11434")
+client = Client(host="http://192.168.1.x:11434")
 
 messages = [
     {
