@@ -247,7 +247,7 @@ Este grupo se enfoca en iniciar y mantener una conversación básica, utilizando
 
 ## Step 5:  Validating Responses
 
-The selected phrases form a meaningful dialogue and the grammar analysis is correct.  The icons may not be appropriate for the target audience but they are common in Ollama model responses. 
+The selected phrases form a meaningful dialogue and the grammar analysis is correct.  The responses were formatted using markdown making them easy to read.  The icons may not be appropriate for the target audience but they are common in Ollama model responses. 
 
 ## Next Steps
 
