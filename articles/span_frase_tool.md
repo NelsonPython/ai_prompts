@@ -4,7 +4,7 @@
 
 Ever since living in Barcelona, I have been learning Spanish.  My personal language-learning website includes lists of Spanish phrases roughly organized by [D.E.L.E.](https://cervantes.org/us/los-angeles/en/learning-teaching/certification/dele) levels A1-C2.  While I can practice Spanish by chatting online with Gemini, our conversations are random.  In order to pass my next language exam, I need to focus on the grammar lessons in curated dialogues.
 
-## Step 1 - Tools
+## Step 1 - Provide Tools
 
 At home, I run a collection of Raspberry Pi computers with open-source tools such as NGINX, PHP, and MySQL.  Adding Ollama to the mix has been a learning adventure worth sharing.  
 
@@ -129,7 +129,7 @@ while True:
         break
 ```
 
-## Step 2:  qwen3:1.7b results
+## Step 2:  Validate qwen3:1.7b results
 
 **Thinking:** Okay, the user wants Spanish phrases from level SII, lesson 1, organized into dialogue groups with grammar explanations. Let me check the tools available. There's a function called find_phrases that takes level and lesson as parameters. I need to call that function with level "SII" and lesson 1. Once I get the phrases, I should group them into dialogues and explain the grammar points. Wait, the function's description says it fetches the phrases, so maybe the user expects me to process those phrases after retrieving them. But according to the tool's instructions, I should only call the function and not do the processing. So my role is to make the correct function call. The user's request is specific, so I'll structure the tool call with the given level and lesson numbers.
 
@@ -168,15 +168,11 @@ Content: Here are the Spanish phrases from level SII, lesson 1 organized into di
 
 **Note:** The phrases are grouped based on natural conversation flow, with grammar explanations highlighting key verb tenses, prepositions, and expressions.
 
-## Step 3 - Verifying the AI response
+In number 1, it is true that *Buenos días* is a common greeting with buenos meaning "good" and días meaning "day".  However, the explanation is a bit misleading.  "Buenos" is not an informal form. Spanish adjectives do not change for formality (unlike pronouns such as tú versus usted). Buenos is simply the masculine plural form of the adjective bueno ("good") that agrees in gender and number with días.  "Días" is not a preposition. It is a masculine plural noun meaning "days" (singular: el día).  "Buenos días" ("Good morning") is a common greeting used in both formal and informal settings.  The second grammar explanation is accurate, está is the third person singular of *estar*.  There is a minor problem with the grammar analysis in number 3, *gracias* is not a verb and therefore, has no tense.
 
-AI always sounds deceptively confident.  In number 1, it is true that *Buenos días* is a common greeting with buenos meaning "good" and días meaning "day".  However, the explanation is a bit misleading.  "Buenos" is not an informal form. Spanish adjectives do not change for formality (unlike pronouns such as tú versus usted). Buenos is simply the masculine plural form of the adjective bueno ("good") that agrees in gender and number with días.  "Días" is not a preposition. It is a masculine plural noun meaning "days" (singular: el día).  "Buenos días" ("Good morning") is a common greeting used in both formal and informal settings.  The second grammar explanation is accurate, está is the third person singular of *estar*.  There is a minor problem with the grammar analysis in number 3, *gracias* is not a verb and therefore, has no tense.
+## Step 3: Validate `gemma4:latest` results
 
 Given frequent grammar hallucinations, is there a way to automate verification?  Use a different model and compare results.  [The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is 8.1 GB with 8 GB RAM minimum recommended.  It is built on gemma4.  `gemma4:latest` is only 6.6 GB. 
-
-### `gemma4:latest` results
-
---- 
 
 Thinking: The user wants Spanish phrases from level "SII" and lesson "1".
 I need to use the `find_phrases` tool for this request.
