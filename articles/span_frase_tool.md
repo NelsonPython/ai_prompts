@@ -12,7 +12,7 @@ First, I borrowed an example called [Ollama Agentic Tool-Calling Loops](articles
 from ollama import ChatResponse, Client
 ```
 
-The following two functions work together to use the API to get phrases from MySQL.  Phrases are organized by level, SII, SIII, SIV, or SV, and lesson numbers 1-31.
+The following two functions work together as one tool.  They run an API that queries a MySQL database table where phrases are organized by level, SII, SIII, SIV, or SV, and lesson numbers 1-31.
 
 ```
 def get_lesson_phrases(
@@ -60,7 +60,7 @@ def find_phrases(level: str, lesson: int) -> str:
     return f"[NONE] {level}{lesson}"
 ```
 
-Next, I told Ollama where to find tools or available functions.
+Next, I told Ollama where to find the tool `find_phrases`.
 
 ```
 available_functions = {
@@ -68,12 +68,13 @@ available_functions = {
 }
 ```
 
-Ollama uses port 11434 by default.
+Ollama is running in a Virtual Environment (VM) with a unique IP address and communicating through its default port: 11434.
 
 ```
 client = Client(host="http://192.168.1.x:11434")
 ```
-Ollama prefers structured messages with roles and content.  I told the "system" role to be a Spanish class assistant that can use a tool to find phrases when asked for specific levels and lesson numbers.  I told the "user" to request Spanish phrases from Spanish II lesson 1, then organize them into dialogue groups and explain key grammar points.
+
+The Ollama model in this example prefers structured messages.  I told the "system" role to be a Spanish class assistant that can use a tool to find phrases when asked for specific levels and lesson numbers.  I told the "user" to request Spanish phrases from Spanish II lesson 1, then organize them into dialogue groups and explain key grammar points.
 
 ```
 messages = [
@@ -85,12 +86,12 @@ messages = [
     },
     {
         "role": "user",
-        "content": 'Find spanish phrases from level "SII" and lesson "1" and organize them into dialogue groups while explaining key grammar points.',
+        "content": 'Find Spanish phrases from level "SII" and lesson "1" and organize them into dialogue groups while explaining key grammar points.',
     },
 ]
 ```
 
-I used a thinking model called `qwen3:1.7b` and set the parameter `think` to true.  Then, I printed its thought processes and final output.
+I used a small thinking model called `qwen3:1.7b` and set the parameter `think` to true.  Then, I printed its thought processes and final output.
 
 ```
 while True:
@@ -123,7 +124,7 @@ while True:
         break
 ```
 
-## Step 2:  Validate qwen3:1.7b results
+## Step 2:  qwen3:1.7b Results
 
 **Thinking:** Okay, the user wants Spanish phrases from level SII, lesson 1, organized into dialogue groups with grammar explanations. Let me check the tools available. There's a function called find_phrases that takes level and lesson as parameters. I need to call that function with level "SII" and lesson 1. Once I get the phrases, I should group them into dialogues and explain the grammar points. Wait, the function's description says it fetches the phrases, so maybe the user expects me to process those phrases after retrieving them. But according to the tool's instructions, I should only call the function and not do the processing. So my role is to make the correct function call. The user's request is specific, so I'll structure the tool call with the given level and lesson numbers.
 
