@@ -91,7 +91,7 @@ messages = [
 ]
 ```
 
-I used a small thinking model called `qwen3:1.7b` and set the parameter `think` to true.  Then, I printed its thought processes and final output.
+Having just learned about thinking models, I tried out a small thinking model called `qwen3:1.7b` and set the parameter `think` to true.  Then, I printed its thought processes and final output.
 
 ```
 while True:
@@ -170,7 +170,7 @@ Unfortunately, this small model did not produce accurate results when attempting
 
 In number 1, *Buenos días* is a common greeting with buenos meaning "good" and días meaning "day".  However, "buenos" is not an informal form because Spanish adjectives do not change for formality (unlike pronouns such as tú versus usted). Buenos is simply the masculine plural form of the adjective bueno ("good") that agrees in gender and number of días.  "Días" is not a preposition. It is a masculine plural noun meaning "days" (singular: el día).  In number 2, the explanation is accurate, está is the third person singular of the verb *estar*.  There is a minor problem with the grammar analysis in number 3, *gracias* is not a verb and, therefore, has no tense.
 
-## Step 4:  Use a Larger, Focused Model
+## Step 4:  Using a Larger Model
 
 [The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is a fine-tuned version of Gemma3 optimized for Spanish language responses.  As a size of 8.1 GB and requiring 8 GB RAM minimum, that's a bit too big for my test-bed.  However, this model was built from gemma3.  Since, I had already downloaded `gemma4:latest` at only 6.6 GB, I gave it a try. Here's the output from gemma4: 
 
@@ -247,7 +247,7 @@ Este grupo se enfoca en iniciar y mantener una conversación básica, utilizando
 
 ## Step 5:  Towards Automating Response Validation
 
-Gemma4 responses were generally accurate and well-organized.  By adding a validate_grammar, Gemma4 can check for typos or grammar mistakes in the original phrases.     
+Gemma4 responses were generally accurate and well-organized.  By adding a validate_grammar tool, Gemma4 can check for typos or grammar mistakes in the original phrases.
 
 ---
 
@@ -269,7 +269,7 @@ I will start by using the `find_phrases` tool.
 Let's execute step 1.
 Calling find_phrases with arguments {'lesson': 3, 'level': 'SIII', 'limit': 12}
 Result: {"mode": "lesson", "count": 10, "results": [{"phrase": "Habla español muy bien.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Habla con frecuencia?  Sí, tengo que hacer muchos viajes de negocios a América Latina además mi hermano está casado con una Española.", "lesson": 3, "level": "SIII"}, {"phrase": "Viven en Madrid, pero no sé cuánto tiempo van a quedarse.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Por qué?  Depende de su trabajo.  Tiene problemas con su trabajo.", "lesson": 3, "level": "SIII"}, {"phrase": "Dígame, ¿a qué se dedica?  Soy ingeniero.", "lesson": 3, "level": "SIII"}, {"phrase": "Perdón, ¿qué dijo?  Dije que soy ingeniero.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Dónde ha aprendido español?", "lesson": 3, "level": "SIII"}, {"phrase": "No fue fácil.  Lo he aprendido en los EEUU.", "lesson": 3, "level": "SIII"}, {"phrase": "Fue en verdad difícil.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Con quién ha estudiado?  Con mi amigo.", "lesson": 3, "level": "SIII"}]}
-Thinking: The `find_phrases` tool returned 10 phrases, not 12, but I must work with what was returned.  *Gemma does not know that the API limits the number of phrases to a maximum of 10*
+Thinking: The `find_phrases` tool returned 10 phrases, not 12, but I must work with what was returned.  *Note:  Gemma does not know that the API limits the number of phrases to a maximum of 10*
 
 Now I need to:
 1.  Check the grammar of each of the 10 phrases using `validate_grammar`.
