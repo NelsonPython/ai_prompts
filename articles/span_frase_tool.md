@@ -124,7 +124,9 @@ while True:
         break
 ```
 
-## Step 2:  qwen3:1.7b Results
+## Step 2:  Initial Results
+
+Here is the inner thought process used by qwen3:1.7b: 
 
 **Thinking:** Okay, the user wants Spanish phrases from level SII, lesson 1, organized into dialogue groups with grammar explanations. Let me check the tools available. There's a function called find_phrases that takes level and lesson as parameters. I need to call that function with level "SII" and lesson 1. Once I get the phrases, I should group them into dialogues and explain the grammar points. Wait, the function's description says it fetches the phrases, so maybe the user expects me to process those phrases after retrieving them. But according to the tool's instructions, I should only call the function and not do the processing. So my role is to make the correct function call. The user's request is specific, so I'll structure the tool call with the given level and lesson numbers.
 
@@ -161,13 +163,15 @@ Content: Here are the Spanish phrases from level SII, lesson 1 organized into di
    - Explanation: The phrase is a standard response to "¿Cómo está usted?" with a positive tone.  
 ---
 
-**Note:** The phrases are grouped based on natural conversation flow, with grammar explanations highlighting key verb tenses, prepositions, and expressions.
+## Step 3:  Verifying Results
 
-In number 1, it is true that *Buenos días* is a common greeting with buenos meaning "good" and días meaning "day".  However, the explanation is a bit misleading.  "Buenos" is not an informal form. Spanish adjectives do not change for formality (unlike pronouns such as tú versus usted). Buenos is simply the masculine plural form of the adjective bueno ("good") that agrees in gender and number with días.  "Días" is not a preposition. It is a masculine plural noun meaning "days" (singular: el día).  "Buenos días" ("Good morning") is a common greeting used in both formal and informal settings.  The second grammar explanation is accurate, está is the third person singular of *estar*.  There is a minor problem with the grammar analysis in number 3, *gracias* is not a verb and therefore, has no tense.
+Unfortunately, this small model did not produce accurate results when attempting to explain grammar.
 
-## Step 3: Validate gemma4:latest results
+In number 1, *Buenos días* is a common greeting with buenos meaning "good" and días meaning "day".  However, "buenos" is not an informal form because Spanish adjectives do not change for formality (unlike pronouns such as tú versus usted). Buenos is simply the masculine plural form of the adjective bueno ("good") that agrees in gender and number of días.  "Días" is not a preposition. It is a masculine plural noun meaning "days" (singular: el día).  In number 2, the explanation is accurate, está is the third person singular of the verb *estar*.  There is a minor problem with the grammar analysis in number 3, *gracias* is not a verb and, therefore, has no tense.
 
-Will a different model produce more accurate results?  [The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is 8.1 GB with 8 GB RAM minimum recommended.  That's a bit too big for my test-bed.  This model is built from gemma4.  `gemma4:latest` is only 6.6 GB.  Here's the output from gemma4: 
+## Step 4:  Use a Larger, Focused Model
+
+[The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is 8.1 GB with 8 GB RAM minimum recommended.  That's a bit too big for my test-bed, however, this model was built from gemma3.  I already downloaded `gemma4:latest` at only 6.6 GB so I gave it a try. Here's the output from gemma4: 
 
 Thinking: The user wants Spanish phrases from level "SII" and lesson "1".
 I need to use the `find_phrases` tool for this request.
