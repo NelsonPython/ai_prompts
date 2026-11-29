@@ -180,5 +180,8 @@ There is a minor problem with the grammar analysis of the third phrase, *gracias
 
 Given frequent grammar hallucinations, is there a way to automate verification?
 
+1.  Compare results from different models.  [The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is 8.1 GB with 8 GB RAM minimum recommended.
+
+
 
 
