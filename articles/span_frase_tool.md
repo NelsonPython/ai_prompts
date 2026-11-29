@@ -129,7 +129,7 @@ while True:
         break
 ```
 
-## Step 2:  Results
+## Step 2:  qwen3:1.7b results
 
 **Thinking:** Okay, the user wants Spanish phrases from level SII, lesson 1, organized into dialogue groups with grammar explanations. Let me check the tools available. There's a function called find_phrases that takes level and lesson as parameters. I need to call that function with level "SII" and lesson 1. Once I get the phrases, I should group them into dialogues and explain the grammar points. Wait, the function's description says it fetches the phrases, so maybe the user expects me to process those phrases after retrieving them. But according to the tool's instructions, I should only call the function and not do the processing. So my role is to make the correct function call. The user's request is specific, so I'll structure the tool call with the given level and lesson numbers.
 
@@ -168,17 +168,13 @@ Content: Here are the Spanish phrases from level SII, lesson 1 organized into di
 
 **Note:** The phrases are grouped based on natural conversation flow, with grammar explanations highlighting key verb tenses, prepositions, and expressions.
 
-## Step 3 - Verification
+## Step 3 - Verifying the AI response
 
-AI always sounds deceptively confident.  In this exercise, double-checking the response reinforces my language skills.  In number 1, it is true that *Buenos días* is a common greeting with buenos meaning "good" and días meaning "day".  However, the explanation is a bit misleading.  "Buenos" is not an informal form. Spanish adjectives do not change for formality (unlike pronouns such as tú versus usted). Buenos is simply the masculine plural form of the adjective bueno ("good") that agrees in gender and number with días.  "Días" is not a preposition. It is a masculine plural noun meaning "days" (singular: el día).  "Buenos días" ("Good morning") is neutral and polite.  It maybe used in both formal and informal settings. It comes from shortening the full wish "Que tenga usted buenos días" or "Que tengas buenos días" ("May you have good days").
-
-The second grammar explanation is accurate, está is the third person singular of *estar*.
-
-There is a minor problem with the grammar analysis of the third phrase, *gracias* is not a verb and therefore, has no tense.
-
----
+AI always sounds deceptively confident.  In number 1, it is true that *Buenos días* is a common greeting with buenos meaning "good" and días meaning "day".  However, the explanation is a bit misleading.  "Buenos" is not an informal form. Spanish adjectives do not change for formality (unlike pronouns such as tú versus usted). Buenos is simply the masculine plural form of the adjective bueno ("good") that agrees in gender and number with días.  "Días" is not a preposition. It is a masculine plural noun meaning "days" (singular: el día).  "Buenos días" ("Good morning") is a common greeting used in both formal and informal settings.  The second grammar explanation is accurate, está is the third person singular of *estar*.  There is a minor problem with the grammar analysis in number 3, *gracias* is not a verb and therefore, has no tense.
 
 Given frequent grammar hallucinations, is there a way to automate verification?  Use a different model and compare results.  [The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is 8.1 GB with 8 GB RAM minimum recommended.  It is built on gemma4.  `gemma4:latest` is only 6.6 GB. 
+
+### `gemma4:latest` results
 
 --- 
 
