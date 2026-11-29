@@ -1,4 +1,4 @@
-<img src="images/span_llm.jpg" width=1000 height=250>
+<img src="images/span_tutor.jpg" width=1000 height=250>
 
 # Towards an AI Spanish Tutor
 
