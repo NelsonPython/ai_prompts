@@ -245,12 +245,154 @@ Este grupo se enfoca en iniciar y mantener una conversación básica, utilizando
 
 ---
 
-## Step 5:  Validating Responses
+## Step 5:  Towards Automating Response Validation
 
-The selected phrases form a meaningful dialogue and the grammar analysis is correct.  The responses were formatted using markdown making them easy to read.  The icons may not be appropriate for the target audience but they are common in Ollama model responses. 
+Gemma4 responses were generally accurate and well-organized.  By adding a validate_grammar, Gemma4 can check for typos or grammar mistakes in the original phrases.     
 
-## Next Steps
+---
 
-While these responses were accurate, responses for more complex phrases were not always correct.  Plus, it is time-consuming to validate each response.  How can responses be validated automatically?
+Thinking: The user wants to find 12 Spanish phrases from level SIII and lesson 3.
+After finding them, I need to:
+1.  Check the grammar of each phrase using `validate_grammar`.
+2.  Explain the key grammar points.
+3.  Organize the phrases into dialogue groups.
 
+I will start by using the `find_phrases` tool.
+
+**Plan:**
+1.  Call `find_phrases` with `level="SIII"`, `lesson=3`, and `limit=12`.
+2.  Wait for the result.
+3.  Iterate through the returned phrases. For each phrase, call `validate_grammar`.
+4.  Analyze the grammar and create dialogue groups.
+5.  Present the final answer.
+
+Let's execute step 1.
+Calling find_phrases with arguments {'lesson': 3, 'level': 'SIII', 'limit': 12}
+Result: {"mode": "lesson", "count": 10, "results": [{"phrase": "Habla español muy bien.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Habla con frecuencia?  Sí, tengo que hacer muchos viajes de negocios a América Latina además mi hermano está casado con una Española.", "lesson": 3, "level": "SIII"}, {"phrase": "Viven en Madrid, pero no sé cuánto tiempo van a quedarse.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Por qué?  Depende de su trabajo.  Tiene problemas con su trabajo.", "lesson": 3, "level": "SIII"}, {"phrase": "Dígame, ¿a qué se dedica?  Soy ingeniero.", "lesson": 3, "level": "SIII"}, {"phrase": "Perdón, ¿qué dijo?  Dije que soy ingeniero.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Dónde ha aprendido español?", "lesson": 3, "level": "SIII"}, {"phrase": "No fue fácil.  Lo he aprendido en los EEUU.", "lesson": 3, "level": "SIII"}, {"phrase": "Fue en verdad difícil.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Con quién ha estudiado?  Con mi amigo.", "lesson": 3, "level": "SIII"}]}
+Thinking: The `find_phrases` tool returned 10 phrases, not 12, but I must work with what was returned.  *Gemma does not know that the API limits the number of phrases to a maximum of 10*
+
+Now I need to:
+1.  Check the grammar of each of the 10 phrases using `validate_grammar`.
+2.  Compile the grammar feedback and explanations.
+3.  Organize them into dialogue groups.
+
+I will process them one by one.
+
+**Phrases to validate:**
+1. "Habla español muy bien."
+2. "¿Habla con frecuencia? Sí, tengo que hacer muchos viajes de negocios a América Latina además mi hermano está casado con una Española." (This is a long phrase, I might need to check its components or the whole thing for context).
+3. "Viven en Madrid, pero no sé cuánto tiempo van a quedarse."
+4. "¿Por qué? Depende de su trabajo. Tiene problemas con su trabajo."
+5. "Dígame, ¿a qué se dedica? Soy ingeniero."
+6. "Perdón, ¿qué dijo? Dije que soy ingeniero."
+7. "¿Dónde ha aprendido español?"
+8. "No fue fácil. Lo he aprendido en los EEUU."
+9. "Fue en verdad difícil."
+10. "¿Con quién ha estudiado? Con mi amigo."
+
+I will start the validation process.
+Calling validate_grammar with arguments {'phrase': 'Habla español muy bien.'}
+Result: None
+Calling validate_grammar with arguments {'phrase': '¿Habla con frecuencia? Sí, tengo que hacer muchos viajes de negocios a América Latina además mi hermano está casado con una Española.'}
+Result: None
+Calling validate_grammar with arguments {'phrase': 'Viven en Madrid, pero no sé cuánto tiempo van a quedarse.'}
+Result: None
+Calling validate_grammar with arguments {'phrase': '¿Por qué? Depende de su trabajo. Tiene problemas con su trabajo.'}
+Result: None
+Calling validate_grammar with arguments {'phrase': 'Dígame, ¿a qué se dedica? Soy ingeniero.'}
+Result: None
+Calling validate_grammar with arguments {'phrase': 'Perdón, ¿qué dijo? Dije que soy ingeniero.'}
+Result: None
+Calling validate_grammar with arguments {'phrase': '¿Dónde ha aprendido español?'}
+Result: None
+Calling validate_grammar with arguments {'phrase': 'No fue fácil. Lo he aprendido en los EEUU.'}
+Error: Abreviatura («EE. UU.») o sigla («EUA») de Estados Unidos.
+Suggestions: ['EE.\xa0UU.', 'EUA']
+Result: None
+Calling validate_grammar with arguments {'phrase': 'Fue en verdad difícil.'}
+Result: None
+Calling validate_grammar with arguments {'phrase': '¿Con quién ha estudiado? Con mi amigo.'}
+Result: None
+Thinking: All 10 phrases have been validated (the tool returned an empty string, implying they are grammatically correct, which is standard for curated classroom material).
+
+Now I need to:
+1.  Synthesize the grammar explanations (since they are all correct, I will explain the key structures used).
+2.  Organize the phrases into dialogue groups.
+3.  Present the final comprehensive answer.
+
+**Analysis and Grouping:**
+
+*   **Group 1: Abilities and Frequency (Introducing someone)**
+    *   Habla español muy bien. (Ability/Skill)
+    *   ¿Habla con frecuencia? Sí, tengo que hacer muchos viajes de negocios a América Latina además mi hermano está casado con una Española. (Frequency/Obligation/Compound sentence)
+*   **Group 2: Residence and Plans (Where people live)**
+    *   Viven en Madrid, pero no sé cuánto tiempo van a quedarse. (Location/Future intent)
+    *   ¿Por qué? Depende de su trabajo. Tiene problemas con su trabajo. (Reason/Condition/Employment)
+*   **Group 3: Professional Life (Jobs and Work)**
+    *   Dígame, ¿a qué se dedica? Soy ingeniero. (Professional title/Formal request)
+    *   Perdón, ¿qué dijo? Dije que soy ingeniero. (Correction/Profession)
+*   **Group 4: Learning and Experience (Acquisition of skills)**
+    *   ¿Dónde ha aprendido español? No fue fácil. Lo he aprendido en los EEUU. (Past action/Present perfect/Difficulty)
+    *   Fue en verdad difícil. (Emphasis on difficulty)
+    *   ¿Con quién ha estudiado? Con mi amigo. (Study partners/Present perfect)
+
+This structure seems logical for a class setting. I will now write the final response.
+Content: Este es un ejercicio excelente para practicar conversaciones cotidianas y estructuras gramaticales clave. A continuación, he organizado las 10 frases en grupos de diálogo temáticos y he analizado los puntos gramaticales principales.
+
+***
+
+### 🔍 Análisis Gramatical General
+
+Todas las frases provistas son **gramaticalmente correctas** y reflejan el nivel de español esperado para SIII. Los puntos gramaticales más importantes que aparecen son:
+
+1.  **El Presente de Indicativo:** Usado para describir hábitos, estados permanentes, y hechos (ej: *Habla, Viven, Soy*).
+2.  **La Expresión de Obligación:** Uso de *tener que* (ej: *Tengo que hacer...*).
+3.  **El Uso de *Ir a* (Futuro Próximo):** Se usa para hablar de planes o intenciones futuras (ej: *van a quedarse*).
+4.  **El Pretérito Perfecto Compuesto (He/Ha + Participio):** Se utiliza para acciones que ocurrieron en un tiempo no terminado (ej: *Lo he aprendido*).
+5.  **El Estilo Formal/Cortés:** Uso de la forma de usted o expresiones formales (ej: *Dígame, ¿a qué se dedica?*).
+
+***
+
+### 🗣️ Frases Organizadas en Grupos de Diálogo
+
+He dividido las frases en cuatro situaciones conversacionales para que puedas practicarlas en contexto.
+
+#### **👥 Grupo 1: Habilidades y Frecuencia (Introducciones)**
+
+Este grupo se centra en describir capacidades y la frecuencia con la que se realizan ciertas actividades.
+
+| Frase | Traducción | Puntos Gramaticales a Notar |
+| :--- | :--- | :--- |
+| **Habla español muy bien.** | You speak Spanish very well. | Uso del Presente de Indicativo para habilidades. |
+| **¿Habla con frecuencia?** | Do you speak often? | Pregunta con adverbio de frecuencia. |
+| **Sí, tengo que hacer muchos viajes de negocios a América Latina además mi hermano está casado con una Española.** | Yes, I have to make many business trips to Latin America, and my brother is married to a Spanish woman. | **Obligación** (*Tener que*). **Oraciones Compuestas** (*Además*). |
+
+#### **🏘️ Grupo 2: Residencia y Planes de Vida**
+
+Aquí se habla de dónde viven las personas y qué planes tienen a futuro.
+
+| Frase | Traducción | Puntos Gramaticales a Notar |
+| :--- | :--- | :--- |
+| **Viven en Madrid, pero no sé cuánto tiempo van a quedarse.** | They live in Madrid, but I don't know how long they are going to stay. | Uso del Presente para un estado (*Viven*). **Futuro Próximo** (*van a quedarse*). |
+| **¿Por qué? Depende de su trabajo. Tiene problemas con su trabajo.** | Why? It depends on his/her job. He/She has problems with his/her job. | **Condicionalidad** (*Depende*). El uso de *tiene* (tercera persona) para describir una situación laboral. |
+
+#### **💼 Grupo 3: Profesión y Carrera**
+
+Estas frases se usan cuando se está conociendo a alguien o se está preguntando por su ocupación.
+
+| Frase | Traducción | Puntos Gramaticales a Notar |
+| :--- | :--- | :--- |
+| **Dígame, ¿a qué se dedica? Soy ingeniero.** | Tell me, what do you do for a living? I am an engineer. | **Forma Cortés/Formal** (*Dígame*). Uso del pronombre reflexivo *se* en el verbo *dedicarse*. |
+| **Perdón, ¿qué dijo? Dije que soy ingeniero.** | Pardon, what did you say? I said I am an engineer. | **Corrección y Confirmación**. Uso del Presente para reafirmar la profesión. |
+
+#### **📚 Grupo 4: Aprendizaje y Experiencias**
+
+Este grupo trata sobre el proceso de adquirir habilidades, específicamente el idioma.
+
+| Frase | Traducción | Puntos Gramaticales a Notar |
+| :--- | :--- | :--- |
+| **¿Dónde ha aprendido español?** | Where have you learned Spanish? | Uso del **Pretérito Perfecto** (*ha aprendido*). |
+| **No fue fácil. Lo he aprendido en los EEUU.** | It wasn't easy. I have learned it in the USA. | Uso del **Pretérito Indefinido** (*No fue*) para un evento pasado y el **Pretérito Perfecto** (*he aprendido*) para el resultado en el presente. |
+| **Fue en verdad difícil.** | It was truly difficult. | Uso del Indefinido para enfatizar la dificultad en el pasado. |
+| **¿Con quién ha estudiado? Con mi amigo.** | With whom have you studied? With my friend. | Otra pregunta clave sobre el **Pretérito Perfecto** y el compañero de estudios. |
 
