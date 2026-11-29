@@ -2,7 +2,7 @@
 
 # Towards an AI Spanish Tutor
 
-Ever since living in Barcelona, I have been learning Spanish.  While I can practice by chatting online with Gemini, our conversations are random and public.  In order to pass my next language exam, I need to focus on specific grammar lessons.  Because of copyright law protections, I cannot share the curated dialogues from materials that I purchased.  My personal language-learning website includes Spanish phrases roughly organized by [D.E.L.E.](https://cervantes.org/us/los-angeles/en/learning-teaching/certification/dele) levels A1-C2.  At home safely behind login protections, I run a collection of Raspberry Pi computers with open-source tools such as NGINX, PHP, and MySQL.  In order to chat with my website, I tried adding Ollama.  
+Ever since living in Barcelona, I have been learning Spanish.  While I can practice by chatting online with Gemini, our conversations are random and public.  In order to pass my next language exam, I need to focus on specific grammar lessons.  Because of copyright law protections, I cannot share the curated dialogues from materials that I purchased.  At home, safely behind login protections, my personal language-learning website includes Spanish phrases roughly organized by [D.E.L.E.](https://cervantes.org/us/los-angeles/en/learning-teaching/certification/dele) levels A1 - C2.  In order to chat with my website, I tried adding Ollama to my setup.  
 
 ## Step 1 - Giving Ollama Access to Tools
 
