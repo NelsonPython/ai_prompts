@@ -164,7 +164,7 @@ Content: Here are the Spanish phrases from level SII, lesson 1 organized into di
    - Explanation: The phrase is a standard response to "¿Cómo está usted?" with a positive tone.  
 ---
 
-## Step 3:  Verifying Results
+## Step 3:  Validating Responses
 
 Unfortunately, this small model did not produce accurate results when attempting to explain grammar.
 
@@ -243,6 +243,14 @@ Este grupo se enfoca en iniciar y mantener una conversación básica, utilizando
     *   **Ser** se usaría para características permanentes (aunque no se ve en los saludos iniciales, es fundamental conocer la diferencia).
 3.  **Estructura de Pregunta:** El orden de la pregunta cambia (inversión sujeto-verbo o el uso de signos de interrogación) para preguntar (*¿Cómo está usted?*).
 
+---
 
+## Step 5:  Validating Responses
+
+The selected phrases form a meaningful dialogue and the grammar analysis is correct.  The icons may not be appropriate for the target audience but they are common in Ollama model responses. 
+
+## Next Steps
+
+While these responses were accurate, responses for more complex phrases were not always correct.  Plus, it is time-consuming to validate each response.  How can responses be validated automatically?
 
 
