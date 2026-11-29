@@ -2,11 +2,9 @@
 
 # Towards an AI Spanish Tutor
 
-Ever since living in Barcelona, I have been learning Spanish.  My personal language-learning website includes lists of Spanish phrases roughly organized by [D.E.L.E.](https://cervantes.org/us/los-angeles/en/learning-teaching/certification/dele) levels A1-C2.  While I can practice Spanish by chatting online with Gemini, our conversations are random.  In order to pass my next language exam, I need to focus on the grammar lessons in curated dialogues.
+Ever since living in Barcelona, I have been learning Spanish.  My personal language-learning website includes lists of Spanish phrases roughly organized by [D.E.L.E.](https://cervantes.org/us/los-angeles/en/learning-teaching/certification/dele) levels A1-C2.  While I can practice Spanish by chatting online with Gemini, our conversations are random and public.  In order to pass my next language exam, I need to focus on specific grammar lessons.  Because of copyright law protections, I cannot share the curated dialogues from materials that I purchased.  At home safely behind login protections, I run a collection of Raspberry Pi computers with open-source tools such as NGINX, PHP, and MySQL.  In order to chat with my website, I tried adding Ollama.  
 
-## Step 1 - Provide Tools
-
-At home, I run a collection of Raspberry Pi computers with open-source tools such as NGINX, PHP, and MySQL.  Adding Ollama to the mix has been a learning adventure worth sharing.  
+## Step 1 - Giving Ollama Access to Tools
 
 First, I borrowed an example called [Ollama Agentic Tool-Calling Loops](articles/doing_math.md) from the official Ollama API reference guide.  I replaced the example tools with a `find_phrase` function so that this Python script can find Spanish phrases from my curated list. To keep things simple, I created a virtual environment and installed the library that wraps the Ollama HTTP API for running local models from Python.
 
