@@ -170,9 +170,9 @@ Content: Here are the Spanish phrases from level SII, lesson 1 organized into di
 
 In number 1, it is true that *Buenos días* is a common greeting with buenos meaning "good" and días meaning "day".  However, the explanation is a bit misleading.  "Buenos" is not an informal form. Spanish adjectives do not change for formality (unlike pronouns such as tú versus usted). Buenos is simply the masculine plural form of the adjective bueno ("good") that agrees in gender and number with días.  "Días" is not a preposition. It is a masculine plural noun meaning "days" (singular: el día).  "Buenos días" ("Good morning") is a common greeting used in both formal and informal settings.  The second grammar explanation is accurate, está is the third person singular of *estar*.  There is a minor problem with the grammar analysis in number 3, *gracias* is not a verb and therefore, has no tense.
 
-## Step 3: Validate `gemma4:latest` results
+## Step 3: Validate gemma4:latest results
 
-Given frequent grammar hallucinations, is there a way to automate verification?  Use a different model and compare results.  [The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is 8.1 GB with 8 GB RAM minimum recommended.  It is built on gemma4.  `gemma4:latest` is only 6.6 GB. 
+Will a different model produce more accurate results?  [The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is 8.1 GB with 8 GB RAM minimum recommended.  That's a bit too big for my test-bed.  This model is built from gemma4.  `gemma4:latest` is only 6.6 GB.  Here's the output from gemma4: 
 
 Thinking: The user wants Spanish phrases from level "SII" and lesson "1".
 I need to use the `find_phrases` tool for this request.
@@ -243,6 +243,6 @@ Este grupo se enfoca en iniciar y mantener una conversación básica, utilizando
     *   **Ser** se usaría para características permanentes (aunque no se ve en los saludos iniciales, es fundamental conocer la diferencia).
 3.  **Estructura de Pregunta:** El orden de la pregunta cambia (inversión sujeto-verbo o el uso de signos de interrogación) para preguntar (*¿Cómo está usted?*).
 
----
+
 
 
