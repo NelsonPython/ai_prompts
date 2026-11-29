@@ -6,7 +6,7 @@ Ever since living in Barcelona, I have been learning Spanish.  While I can pract
 
 ## Step 1 - Giving Ollama Access to Tools
 
-First, I borrowed an example called [Ollama Agentic Tool-Calling Loops](articles/doing_math.md) from the official Ollama API reference guide.  I replaced the example tools with a `find_phrase` function so that this Python script can find Spanish phrases from my curated list. To keep things simple, I created a virtual environment and installed the library that wraps the Ollama HTTP API for running local models from Python.
+First, I borrowed an example called [Ollama Agentic Tool-Calling Loops](articles/doing_math.md) from the official Ollama API reference guide.  I replaced the sample tools with a `find_phrase` function so that a Python script can use an API to query MySQL and find Spanish phrases from my curated list. To keep things simple, I created a virtual environment and installed a library that wraps the Ollama HTTP API so Python can communicate with local models.
 
 ```
 import json
