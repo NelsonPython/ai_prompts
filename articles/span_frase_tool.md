@@ -149,7 +149,8 @@ Content: Here are the Spanish phrases from level SII, lesson 1 organized into di
 
 ---
 
-### **Group 1: Greetings and Responses**  
+**Group 1: Greetings and Responses**  
+
 1. **Buenos días**  
    - Grammar: *Buenos días* (good days) is a common greeting.  
    - Explanation: Uses the informal form of "buenos" (good) with the preposition "días" (days).  
@@ -171,7 +172,7 @@ In number 1, *Buenos días* is a common greeting with buenos meaning "good" and 
 
 ## Step 4:  Use a Larger, Focused Model
 
-[The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is 8.1 GB with 8 GB RAM minimum recommended.  That's a bit too big for my test-bed, however, this model was built from gemma3.  I already downloaded `gemma4:latest` at only 6.6 GB so I gave it a try. Here's the output from gemma4: 
+[The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is a fine-tuned version of Gemma3 optimized for Spanish language responses.  As a size of 8.1 GB and requiring 8 GB RAM minimum, that's a bit too big for my test-bed.  However, this model was built from gemma3.  Since, I had already downloaded `gemma4:latest` at only 6.6 GB, I gave it a try. Here's the output from gemma4: 
 
 Thinking: The user wants Spanish phrases from level "SII" and lesson "1".
 I need to use the `find_phrases` tool for this request.
