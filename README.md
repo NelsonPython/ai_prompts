@@ -53,6 +53,8 @@
 
 **References**
 
+[Behind the scenes of training a European LLM](https://openeurollm.eu)
+
 [DeepLearning.AI Agentic AI ](https://www.deeplearning.ai/courses/agentic-ai)
 
 [DeepLearning.AI ChatGPT Prompt Engineering](https://www.deeplearning.ai/courses/chatgpt-prompt-eng)
