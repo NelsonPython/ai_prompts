@@ -407,3 +407,14 @@ Este grupo trata sobre el proceso de adquirir habilidades, específicamente el i
 | **Fue en verdad difícil.** | It was truly difficult. | Uso del Indefinido para enfatizar la dificultad en el pasado. |
 | **¿Con quién ha estudiado? Con mi amigo.** | With whom have you studied? With my friend. | Otra pregunta clave sobre el **Pretérito Perfecto** y el compañero de estudios. |
 
+---
+
+**References**
+
+[OpenEuroLLM](https://openeurollm.eu)
+
+**Tokens** - pieces of text that a model can process.  The OpenEuroLLM project team trains their tokenizer for efficient coverage of European languages. Its vocabulary contains 262,144 pieces. 
+
+**Context length** - limits how many tokens fit together that the LLM sees at once.  More tokens means better coverage and more efficient text processing, but the trade-off is that more tokens also introduces more learnable parameters.
+
+
