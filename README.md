@@ -61,9 +61,9 @@
 
 [DeepLearning.AI RAG in Action](https://www.deeplearning.ai/courses/retrieval-augmented-generation)
 
-[The 2026 Guide to AI Agents](https://www.ibm.com/think/ai-agents#605511093)
+[IBM: The 2026 Guide to AI Agents](https://www.ibm.com/think/ai-agents#605511093)
                                    
-[What is a vector database?](https://www.ibm.com/think/topics/vector-database)
+[IBM: What is a vector database?](https://www.ibm.com/think/topics/vector-database)
 
 ----
 
