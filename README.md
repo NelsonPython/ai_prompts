@@ -69,7 +69,7 @@
 
 #### About Cy "the Hat Guy" Nelson
 
-*My work focuses on communicating complex concepts where precision matters most — safety-critical software quality, regulatory compliance, developer training, and technical sales support. With a background spanning technical writing, software validation, and linguistics, I look at Human-AI collaboration through both a technical and linguistic lens. Check out my [portfolio](https://github.com/NelsonPython/publications) for links to my publications.*
+*My work focuses on explaining complex concepts.  With a background spanning technical writing, software validation, and linguistics, I look at Human-AI collaboration through both a technical and linguistic lens. Check out my [portfolio](https://github.com/NelsonPython/publications) for links to my publications.*
 
 ***Disclaimer:** Python scripts are for demonstration purposes only.*
 
