@@ -2,11 +2,13 @@
 
 # Part 1:  Validating AI Prompt Responses
 
-When at first you don't succeed, try again.  Attempting to organize an AI prompt is a daunting task because AI responds with a statistical guess.  It may be spot-on or it may hallucinate.  This article shares one of my clumsy first attempts at using AI to compare my work experience to a job requirements.
+When at first you don't succeed, try again.  Attempting to organize an AI prompt is a daunting task because AI responds with a statistical guess.  It may be spot-on or it may hallucinate.  This article shares one of my clumsy first attempts at using AI to compare my work experience to a job requirement.
 
 ## Prompt Engineering
 
-In this example, a job description was downloaded via the freehire.me API.  The original content was summarized by AI.  For this example, I anonymized it by removing references to the hiring company.  Having already tried matching a lengthy job description with my equally long resume, I pared down the prompt.  Now, it aims to match job requirements with one section, a complete list of core competencies.  Because the resume contains over 15 years of experience in different roles, all core competencies may not be applicable.  AI is tasked with reading the job description, evaluating the resume, and ranking matches as exact, partial, or no match. 
+In this example, the job description was downloaded via the freehire.me API.  The original content was summarized by AI and I anonymized this example by removing references to the hiring company.  Having already tried matching a lengthy job description with my equally long resume, I pared down the prompt.  It aims to match job requirements with one section of my resume, a complete list of core competencies.  I have been working for more than 15 years with experience in different roles so all the core competencies may not be applicable.  
+
+In prior experiments, AI was confused between requirements and experience and hallucinated.  In a clumsy attempt to clarify, the job description was preprocessed by AI to extract a list of keywords along with a summary.  The core competencies were formatted in markdown.  AI is tasked with reading the job description, evaluating the resume, and ranking matches as exact, partial, or no match. 
 
 ### AI Prompt
 
@@ -66,6 +68,7 @@ Agenic AI Workflows
 Documentation Platforms
 Static Site Generators
 Documentation-as-Code Workflows
+  
 3+ years of experience in technical writing, instructional design, developer education, technical curriculum development, or a related field
 Demonstrated experience creating hands-on technical workshops, developer training materials, and comprehensive technical documentation
 Strong understanding of LLMs, generative AI, prompting, APIs, and vector database systems
