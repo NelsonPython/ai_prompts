@@ -2,7 +2,7 @@
 
 ## AI Prompt for Graphic Design
 
-A header image depicting the theme of the blog makes the first impression.  Since I am not a graphic artist, I gave Gemini the following AI Prompt instructing it to generate the header image for an article about net energy metering.
+A header image depicting the theme of the blog makes the first impression.  Since I am not a graphic artist, I give Gemini the following AI Prompt instructing it to generate a header image.
 
 ```
 You are a graphic designer
@@ -23,7 +23,7 @@ Gemini produced this graphic:
 
 ## Why write about Net Energy Metering (NEM)?
 
-Take a look at this electric bill from Southern California Edison.  Notice anything confusing?
+In this example, I am writing an article explaining how to decipher a Southern California Edison electric bill.
 
 <img src="images/nem_sce_electric_bill.jpg" width=700>
 
