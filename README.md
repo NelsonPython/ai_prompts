@@ -29,6 +29,8 @@
 
 [The Power of Preprocessing Data](articles/preprocessing.md)
 
+Quote from Gemini, *The hybrid approach is the gold standard for reliable data pipelines. Letting Python handle deterministic layout, file generation, and structural assembly guarantees 100% completeness without missing text, while reserving the LLM strictly for what it does best: semantic evaluation and metadata generation.*
+
 ---
 
 ## The AI Explainer
