@@ -8,7 +8,7 @@ When at first you don't succeed, try again.  Attempting to organize an AI prompt
 
 In this example, the job description was downloaded via the freehire.me API.  The original content was summarized by AI and I anonymized this example by removing references to the hiring company.  Having already tried matching a lengthy job description with my equally long resume, I pared down the prompt.  It aims to match job requirements with one section of my resume, a complete list of core competencies.  I have been working for more than 15 years with experience in different roles so all the core competencies may not be applicable.  
 
-In prior experiments, AI was confused between requirements and experience and hallucinated.  In a clumsy attempt to clarify, the job description was preprocessed by AI to extract a list of keywords along with a summary.  The core competencies were formatted in markdown.  AI is tasked with reading the job description, evaluating the resume, and ranking matches as exact, partial, or no match. 
+In prior experiments, AI had been confused between requirements and experience and it hallucinated fictional competencies.  In a clumsy attempt to clarify, the job description was preprocessed by AI to extract a list of keywords along with a summary.  The core competencies were formatted in markdown.  AI was tasked with reading the job description, evaluating the resume, and ranking matches as exact, partial, or no match. 
 
 ### AI Prompt
 
@@ -108,13 +108,13 @@ Agile, Confluence, Git, Github, Google Docs, HTML, Jira, LibreOffice, Markdown, 
 
 # Ollama Responses
 
-The script was run three times.  First, the keywords were included.  Second, a model optimized for coding was used.  Third, a model optimized for chatting was used.
+The script was run three times.  First, keywords were included.  Second, I used a model optimized for coding.  Third, I used a model optimized for chatting.
 
 ### 1. Timeout
 The prompt with keywords consistently timed out.
 
 ### 2.  Hallucinations from qwen2.5-coder:1.5b
-Removing keywords from the Prompt allows the prompt to run, but the `qwen2.5-coder:1.5b` model hallucinated as shown in the annotated sample output below.
+Removing keywords from the prompt allowed it to run, but the `qwen2.5-coder:1.5b` model hallucinated.  
 
 <pre>
   [RAW CONTENT] {
@@ -162,7 +162,7 @@ This model performed better but sometimes it compared requirements to other requ
 
 # Gemini Response 
 
-Gemini often correctly infers that a requirement is met by a section of the resume.
+Since all this data is in the public domain, I gave Gemini the task.  It usually correctly inferred when a requirement was actually met by a section of my resume.
 
 <pre>
 {
