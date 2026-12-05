@@ -2,7 +2,7 @@
 
 # Part 1:  Validating AI Prompt Responses
 
-When at first you don't succeed, try again.  Attempting to organize an AI prompt is a daunting task because AI responds with a statistical guess.  It may be spot-on or it may hallucinate.  This article shares one of my clumsy first attempts at comparing my work experience meets the job requirements.
+When at first you don't succeed, try again.  Attempting to organize an AI prompt is a daunting task because AI responds with a statistical guess.  It may be spot-on or it may hallucinate.  This article shares one of my clumsy first attempts at using AI to compare my work experience meets the job requirements.
 
 ## Prompt Engineering
 
