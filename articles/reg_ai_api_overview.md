@@ -101,16 +101,17 @@ The input text 'AB-1979 Health care services: artificial intelligence' is essent
 [TITLE] California AB 1979 — Health Care Services: Artificial Intelligence
 ```
 
+---
+
 **Sources for Human review**
 
-Last Updated
-2026-10-09T09:22:47.205Z
+Last Updated:  October 9, 2026
 
-Analysis
-https://regulations.ai/regulations/RAI-US-CA-AB19790-2026
+Regulations.ai Analysis:  https://regulations.ai/regulations/RAI-US-CA-AB19790-2026
 
-Official sources:
-https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979
+Official California sources:
 
-https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/
+- https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979
+
+- https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/
 
