@@ -72,7 +72,7 @@ professional license.")
 
 ```
 
-Instruct AI to perform a keyword search.  If the keyword search is too rigid, then perform a semantic search.  Because legal research is most often not for public view, it is important that a local AI can perform this task.  This example runs locally via FastMCP with small Ollama models.
+Instruct AI to perform a keyword search followed by a semantic search.  Because legal research is most often not for public view, it is important that a local AI can perform this task.  This example runs locally via FastMCP with small Ollama models.
 
 ### Validation Succeeded
 
