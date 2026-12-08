@@ -138,7 +138,7 @@ Unfortunately, this small model did not produce accurate [results when attemptin
 
 ## Step 5:  Towards Automating Response Validation
 
-Gemma4 responses were generally accurate and well-organized.  By adding a validate_grammar tool, Gemma4 can check for typos or grammar mistakes in the original phrases.
+Gemma4 responses were generally accurate and well-organized.  By adding a validate_grammar tool, Gemma4 can check for typos or grammar mistakes in the original phrases.  The API limits responses to 10 phrases.  I asked for 12.  What will gemma4 do?
 
 ### Planning
 
@@ -159,8 +159,8 @@ I will start by using the `find_phrases` tool.
 
 Let's execute step 1.
 Calling find_phrases with arguments {'lesson': 3, 'level': 'SIII', 'limit': 12}
-Result: {"mode": "lesson", "count": 10, "results": [{"phrase": "Habla español muy bien.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Habla con frecuencia?  Sí, tengo que hacer muchos viajes de negocios a América Latina además mi hermano está casado con una Española.", "lesson": 3, "level": "SIII"}, {"phrase": "Viven en Madrid, pero no sé cuánto tiempo van a quedarse.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Por qué?  Depende de su trabajo.  Tiene problemas con su trabajo.", "lesson": 3, "level": "SIII"}, {"phrase": "Dígame, ¿a qué se dedica?  Soy ingeniero.", "lesson": 3, "level": "SIII"}, {"phrase": "Perdón, ¿qué dijo?  Dije que soy ingeniero.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Dónde ha aprendido español?", "lesson": 3, "level": "SIII"}, {"phrase": "No fue fácil.  Lo he aprendido en los EEUU.", "lesson": 3, "level": "SIII"}, {"phrase": "Fue en verdad difícil.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Con quién ha estudiado?  Con mi amigo.", "lesson": 3, "level": "SIII"}]}
-Thinking: The `find_phrases` tool returned 10 phrases, not 12, but I must work with what was returned.  *Note:  Gemma does not know that the API limits the number of phrases to a maximum of 10*
+Result: {"mode": "lesson", "count": 10, "results": [{"phrase": "Habla español muy bien.", "lesson": 3, "level": "SIII"}...]}
+Thinking: The `find_phrases` tool returned 10 phrases, not 12, but I must work with what was returned.  *Note:  Gemma does not know that the API limits phrases to a maximum of 10, but it does know that it could not achieve the goal of finding 12 phrases.*
 
 ### Checking Grammar
 
@@ -244,7 +244,7 @@ Now I need to:
 
 ### Translating Response to Spanish
 
-This structure seems logical for a class setting. I will now write the final response.
+This structure seems logical for a class setting. I will now write the final response.  Ollama models generally like to include emojis.
 Content: Este es un ejercicio excelente para practicar conversaciones cotidianas y estructuras gramaticales clave. A continuación, he organizado las 10 frases en grupos de diálogo temáticos y he analizado los puntos gramaticales principales.
 
 ***
@@ -304,6 +304,11 @@ Este grupo trata sobre el proceso de adquirir habilidades, específicamente el i
 | **Fue en verdad difícil.** | It was truly difficult. | Uso del Indefinido para enfatizar la dificultad en el pasado. |
 | **¿Con quién ha estudiado? Con mi amigo.** | With whom have you studied? With my friend. | Otra pregunta clave sobre el **Pretérito Perfecto** y el compañero de estudios. |
 
+
+## Next Steps
+
+Currently, I can read the output and manually check the Spanish grammar.  The next step is to automate grammar checks for gemma4 output.
+
 ---
 
 **References**
@@ -313,5 +318,3 @@ Este grupo trata sobre el proceso de adquirir habilidades, específicamente el i
 **Tokens** - pieces of text that a model can process.  The OpenEuroLLM project team trains their tokenizer for efficient coverage of European languages. Its vocabulary contains 262,144 pieces. 
 
 **Context length** - limits how many tokens fit together that the LLM sees at once.  More tokens means better coverage and more efficient text processing, but the trade-off is that more tokens also introduces more learnable parameters.
-
-
