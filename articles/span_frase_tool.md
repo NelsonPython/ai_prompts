@@ -134,7 +134,7 @@ Unfortunately, this small model did not produce accurate [results when attemptin
 
 ## Step 4:  Using a Larger Model
 
-[The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is a fine-tuned version of Gemma3 optimized for Spanish language responses.  At a size of 8.1 GB and requiring 8 GB RAM minimum, that's a bit too big for my test-bed.  However, this model was built from gemma3.  Since, I had already downloaded `gemma4:latest` at only 6.6 GB, I gave it a try. Here's the [output from gemma4](resources/gemma4_spanish_thoughts.md). 
+[The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is a fine-tuned version of Gemma3 optimized for Spanish language responses.  At a size of 8.1 GB and requiring 8 GB RAM minimum, that's a bit too big for my test-bed.  However, this model was built from gemma3.  Since, I had already downloaded `gemma4:latest` at only 6.6 GB, I gave it a try. Here's the [output from the initial gemma4 experiment](resources/gemma4_spanish_thoughts.md). 
 
 ## Step 5:  Towards Automating Response Validation
 
