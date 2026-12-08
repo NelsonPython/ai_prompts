@@ -52,7 +52,6 @@ businesses under provider-like…",
 
 Validate results by checking against a reputable source, for example, [Bill Text: CA AB1979 | 2025-2026 | Regular Session | Chaptered](https://legiscan.com/CA/text/AB1979/id/3461144).  Notice that the title is different.  Provide the jurisdiction, title, and a summary in JSON format, then ask AI to evaluate whether the titles of these two versions indicate that they are essentially the same law.  
 
-
 ```
 # Ground truth regulatory snapshot for AB 1979 (CMIA Health Chatbot Amendments)
 ground_truth = {
@@ -74,6 +73,8 @@ professional license.")
 ```
 
 Instruct AI to perform a keyword search.  If the keyword search is too rigid, then perform a semantic search.  Because legal research is most often not for public view, it is important that a local AI can perform this task.  This example runs locally via FastMCP with small Ollama models.
+
+### Validation Succeeded
 
 ```
 1. Validating jurisdiction with a keyword search:
@@ -97,13 +98,12 @@ Instruct AI to perform a keyword search.  If the keyword search is too rigid, th
 
 -> Running keyword search...
 [TITLE] California AB 1979 — Health Care Services: Artificial Intelligence
-For a keyword search, "AB 1979" is not the same as "AB-1979" because of the "-"
 
 -> Running semantic search...
 True
-The input text: "AB-1979 Health care services: artificial intelligence"
+Ground truth: "AB-1979 Health care services: artificial intelligence"
 is essentially the same as
-the official name: "California AB 1979 — Health Care Services: Artificial Intelligence".
+the input text: "California AB 1979 — Health Care Services: Artificial Intelligence".
 
 The only difference is the abbreviation 'AB' at the beginning, which is a common practice in
 legislation numbering systems. The rest of the text is identical, including the name of the
@@ -113,7 +113,22 @@ the same legislation.
 [TITLE] California AB 1979 — Health Care Services: Artificial Intelligence
 ```
 
-Based on the analysis above, the AI Agent determined that both versions were the same.
+Based on the keyword and semantic analysis above, the AI Agent determined that both versions were the same.  
+
+### Validation Failed
+
+After the Regulations.ai API no longer responded with the English title and only provided a simplified title, AI could not match them.
+
+```
+Ground truth:  AB-1979 Health care services: artificial intelligence.
+Input text:  California Health Care AI Law
+-> Running keyword search...
+-> Running semantic search...
+False
+The input text 'AB-1979 Health care services: artificial intelligence' does not match the official name 'California Health Care AI Law'.
+The input text is a general statement about artificial intelligence in healthcare services, while the official name is a specific
+piece of legislation. They are not the same thing.
+```
 
 ---
 
