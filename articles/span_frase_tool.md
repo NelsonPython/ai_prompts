@@ -130,7 +130,7 @@ Here is the [inner thought process used by qwen3:1.7b](resources/qwen3_1_7b_span
 
 ## Step 3:  Validating Responses
 
-Unfortunately, this small model did not produce accurate [results when attempting to explain grammar](resources/qwen3_1_7b_spanish_thoughts.md).
+Unfortunately, this small model did not produce accurate [results when attempting to explain grammar](resources/qwen3_1_7b_spanish_thoughts.md#validating-repsonses).
 
 ## Step 4:  Using a Larger Model
 
