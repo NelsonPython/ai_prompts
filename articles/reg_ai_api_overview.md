@@ -54,19 +54,23 @@ Validate results by checking against a reputable source, for example, [Bill Text
 
 
 ```
-    ground_truth = {
-        "jurisdiction": "California",
-        "titleEnglish": (
-            "AB-1979 Health care services: artificial intelligence."
-        ),
-        "snippet": ("This bill would require a health facility, clinic, physician’s office, or office of a
-group practice to take reasonable steps to ensure that a licensed health care professional, acting within
-their scope of practice, retains the ability to exercise independent professional judgment in their care of
-a patient whenever that care is informed by the output of a clinical decision support system, as defined.
-The bill would prohibit a health facility, clinic, physician’s office, or office of a group practice from
-using or deploying a tool, system, or device that includes artificial intelligence to independently perform
-any clinical function that is required by law to be performed by a person with a professional license.")
-    }
+# Ground truth regulatory snapshot for AB 1979 (CMIA Health Chatbot Amendments)
+ground_truth = {
+    "jurisdiction": "California",
+    "titleEnglish": (
+        "AB-1979 Health care services: artificial intelligence."
+    ),
+    "snippet": ("This bill would require a health facility, clinic, physician’s office,
+or office of a group practice to take reasonable steps to ensure that a licensed health
+care professional, acting within their scope of practice, retains the ability to exercise
+independent professional judgment in their care of a patient whenever that care is informed
+by the output of a clinical decision support system, as defined. The bill would prohibit
+a health facility, clinic, physician’s office, or office of a group practice from using or
+deploying a tool, system, or device that includes artificial intelligence to independently
+perform any clinical function that is required by law to be performed by a person with a
+professional license.")
+}
+
 ```
 
 Instruct AI to perform a keyword search.  If the keyword search is too rigid, then perform a semantic search.  Because legal research is most often not for public view, it is important that a local AI can perform this task.  This example runs locally via FastMCP with small Ollama models.
