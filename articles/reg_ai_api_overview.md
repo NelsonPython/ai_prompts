@@ -97,15 +97,19 @@ Instruct AI to perform a keyword search.  If the keyword search is too rigid, th
 
 -> Running keyword search...
 [TITLE] California AB 1979 — Health Care Services: Artificial Intelligence
+For a keyword search, "AB 1979" is not the same as "AB-1979" because of the "-"
 
 -> Running semantic search...
 True
-The input text 'AB-1979 Health care services: artificial intelligence' is essentially
-the same as the official name 'California AB 1979 — Health Care Services: Artificial Intelligence'.
+The input text: "AB-1979 Health care services: artificial intelligence"
+is essentially the same as
+the official name: "California AB 1979 — Health Care Services: Artificial Intelligence".
+
 The only difference is the abbreviation 'AB' at the beginning, which is a common practice in
 legislation numbering systems. The rest of the text is identical, including the name of the
 legislation and the description of the subject matter. Therefore, these two texts refer to
 the same legislation.
+
 [TITLE] California AB 1979 — Health Care Services: Artificial Intelligence
 ```
 
