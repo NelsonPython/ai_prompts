@@ -1,12 +1,14 @@
 <img src="images/reg_ai.jpg" width=1000 height=250>
 
-# Ground Truth and Regulations
+# AI Agent Seeking the Ground Truth
 
-Regulations.ai offers live access to laws governing AI.  *[Connect your AI assistant to AI regulation data](https://regulations.ai/mcp)* explains how to use the Regulations.ai MCP server.  Here is an example finding and verifying California AB 1979 - Health Care Services:  Artificial Intelligence.
+The ability of AI to summarize legal documents appears to offer time-saving research options for legal professionals.  How can they trust that AI did not hallucinate?
+
+First, an AI Agent must check that it downloaded the official version of a law.  Regulations.ai offers live access to laws governing AI through a Model Context Protocol (MCP) server designed to work with AI.  *[Connect your AI assistant to AI regulation data](https://regulations.ai/mcp)* explains how to use the Regulations.ai MCP server.  Here is an example finding and validating *California AB 1979 - Health Care Services:  Artificial Intelligence*.
 
 ## Search Regulations
 
-Use `search_regulations("AB 1979", "California")` to get results in JSON format.
+Use `search_regulations("AB 1979", "California")` to get results from Regulations.ai in JSON format.
 
 ```
 {
@@ -48,7 +50,8 @@ businesses under provider-like…",
 
 ## Validate Findings
 
-Validate results by checking against another reputable source, for example, [Bill Text: CA AB1979 | 2025-2026 | Regular Session | Chaptered](https://legiscan.com/CA/text/AB1979/id/3461144)
+Validate results by checking against a reputable source, for example, [Bill Text: CA AB1979 | 2025-2026 | Regular Session | Chaptered](https://legiscan.com/CA/text/AB1979/id/3461144).  Notice that the title is different.  Provide the jurisdiction, title, and a summary in JSON format, then ask AI to evaluate whether the titles of these two versions indicate that they are essentially the same law.  
+
 
 ```
     ground_truth = {
@@ -66,22 +69,18 @@ any clinical function that is required by law to be performed by a person with a
     }
 ```
 
-Perform a keyword search and semantic search via FastMCP using small Ollama models to determine whether these two versions are the same. 
+Instruct AI to perform a keyword search.  If the keyword search is too rigid, then perform a semantic search.  Because legal research is most often not for public view, it is important that a local AI can perform this task.  This example runs locally via FastMCP with small Ollama models.
 
 ```
-Validating jurisdiction with a keyword search:
+1. Validating jurisdiction with a keyword search:
 [JURISDICTION] California, United States
 
-Validating title with a keyword search followed with a semantic search if no keywords are found.
+2. Validating title with a keyword search followed with a semantic search if no keywords are found.
 
                                ╭──────────────────────────────────────────────────────────────────────────────╮                                
                                │                                                                              │                                
-                               │                                                                              │                                
                                │                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │                                
                                │                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │                                
-                               │                                                                              │                                
-                               │                                                                              │                                
-                               │                                                                              │                                
                                │                                FastMCP 4.1.6                                 │                                
                                │                            https://gofastmcp.com                             │                                
                                │                                                                              │                                
@@ -90,7 +89,7 @@ Validating title with a keyword search followed with a semantic search if no key
                                │                                                                              │                                
                                ╰──────────────────────────────────────────────────────────────────────────────╯                                
 
-[11/08/26 17:14:30] INFO Starting MCP server 'Job Processing Server'
+[11/08/26 17:14:30] Starting MCP server 'Job Processing Server'
 
 -> Running keyword search...
 [TITLE] California AB 1979 — Health Care Services: Artificial Intelligence
@@ -100,6 +99,8 @@ True
 The input text 'AB-1979 Health care services: artificial intelligence' is essentially the same as the official name 'California AB 1979 — Health Care Services: Artificial Intelligence'. The only difference is the abbreviation 'AB' at the beginning, which is a common practice in legislation numbering systems. The rest of the text is identical, including the name of the legislation and the description of the subject matter. Therefore, these two texts refer to the same legislation.
 [TITLE] California AB 1979 — Health Care Services: Artificial Intelligence
 ```
+
+Based on the analysis above, the AI Agent determined that both versions were the same.
 
 ---
 
