@@ -130,17 +130,3 @@ The input text is a general statement about artificial intelligence in healthcar
 piece of legislation. They are not the same thing.
 ```
 
----
-
-**Sources for Human review**
-
-Last Updated:  October 9, 2026
-
-Regulations.ai Analysis:  https://regulations.ai/regulations/RAI-US-CA-AB19790-2026
-
-Official California sources:
-
-- https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979
-
-- https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/
-
