@@ -126,7 +126,7 @@ while True:
 
 ## Step 2:  Initial Results
 
-Here is the [inner thought process used by qwen3:1.7b](resources/qwen3_1_7b_spanish_thoughts.md)
+Here is the [thinking process used by qwen3:1.7b](resources/qwen3_1_7b_spanish_thoughts.md)
 
 ## Step 3:  Validating Responses
 
