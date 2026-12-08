@@ -134,7 +134,9 @@ Unfortunately, this small model did not produce accurate [results when attemptin
 
 ## Step 4:  Using a Larger Model
 
-[The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is a fine-tuned version of Gemma3 optimized for Spanish language responses.  As a size of 8.1 GB and requiring 8 GB RAM minimum, that's a bit too big for my test-bed.  However, this model was built from gemma3.  Since, I had already downloaded `gemma4:latest` at only 6.6 GB, I gave it a try. Here's the output from gemma4: 
+[The OpenEuroLLM-Spanish](https://ollama.com/jobautomation/OpenEuroLLM-Spanish) is a fine-tuned version of Gemma3 optimized for Spanish language responses.  At a size of 8.1 GB and requiring 8 GB RAM minimum, that's a bit too big for my test-bed.  However, this model was built from gemma3.  Since, I had already downloaded `gemma4:latest` at only 6.6 GB, I gave it a try. Here's the output from gemma4: 
+
+### Planning
 
 Thinking: The user wants Spanish phrases from level "SII" and lesson "1".
 I need to use the `find_phrases` tool for this request.
@@ -148,6 +150,8 @@ After fetching the phrases, I need to:
 I will start by calling the tool.
 Calling find_phrases with arguments {'lesson': 1, 'level': 'SII'}
 Result: {"mode": "lesson", "count": 57, "results": [{"phrase": "Bueños dias.", "lesson": 1, "level": "SII"}, {"phrase": "¿Cómo está usted?", "lesson": 1, "level": "SII" *and so forth*
+
+### Organizing Dialogue Groups
 
 Thinking: The user wants me to take the retrieved list of 57 Spanish phrases (SII, Lesson 1) and:
 1.  Organize them into dialogue groups.
@@ -170,12 +174,16 @@ The phrases are quite numerous and cover various small conversational chunks. I 
 
 I will select a representative sample of phrases for each group to make the explanation manageable and focused, as presenting all 57 phrases in detailed dialogues would be overwhelming.
 
+### Summarizing Grammar
+
 **Grammar Points to highlight:**
 1.  The use of *usted* (formal address).
 2.  The Near Future (*ir a* + infinitive).
 3.  The Present Perfect (*he estado*, *me ha dicho*).
 4.  Location/Direction (*queda*, *hay*).
 5.  Vocabulary related to travel/leisure (cine, teatro, Metro).
+
+### Translating Response to Spanish
 
 I will now structure the response.
 Content: ¡Claro que sí! Aquí tienes los frases del Nivel SII, Lección 1, organizados en grupos de diálogos y con una explicación de los puntos gramaticales clave.
@@ -184,7 +192,7 @@ Dado que la lección contiene muchas frases de conversación, las he agrupado po
 
 ---
 
-## 👥 Grupo 1: Saludos y Conversación General (Greetings and Small Talk)
+### 👥 Grupo 1: Saludos y Conversación General (Greetings and Small Talk)
 
 Este grupo se enfoca en iniciar y mantener una conversación básica, utilizando el registro formal (*Usted*).
 
@@ -197,7 +205,7 @@ Este grupo se enfoca en iniciar y mantener una conversación básica, utilizando
 | **¿Qué tal? ¿Cómo estás? ¿A dónde vas?** | How's it going? How are you? Where are you going? |
 | **Un momentito, quiero hablar de otra cosa, pero hay demasiada gente aquí.** | Just a moment, I want to talk about something else, but there are too many people here. |
 
-### 🧠 Puntos Gramaticales Clave (Grammar Points)
+#### 🧠 Puntos Gramaticales Clave (Grammar Points)
 
 1.  **Usted vs. Tú:** La lección usa frecuentemente el pronombre **"usted"** (*¿Cómo está **usted**?*). Esto es crucial en español, ya que indica formalidad y respeto, especialmente cuando se habla con desconocidos o figuras de autoridad.
 2.  **Verbos SER y ESTAR:**
