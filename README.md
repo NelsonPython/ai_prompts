@@ -39,6 +39,8 @@ December 2026 Gemini quote, *"The hybrid approach is the gold standard for relia
 
 [Regulations.ai](articles/reg_ai_api_overview.md)
 
+[Technical Documentation AI Agent]()
+
 [Towards an AI Spanish Tutor](articles/span_frase_tool.md)
 
 ---
