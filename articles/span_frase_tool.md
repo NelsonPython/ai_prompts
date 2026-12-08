@@ -219,7 +219,7 @@ Este grupo se enfoca en iniciar y mantener una conversación básica, utilizando
 
 Gemma4 responses were generally accurate and well-organized.  By adding a validate_grammar tool, Gemma4 can check for typos or grammar mistakes in the original phrases.
 
----
+### Planning
 
 Thinking: The user wants to find 12 Spanish phrases from level SIII and lesson 3.
 After finding them, I need to:
@@ -240,6 +240,8 @@ Let's execute step 1.
 Calling find_phrases with arguments {'lesson': 3, 'level': 'SIII', 'limit': 12}
 Result: {"mode": "lesson", "count": 10, "results": [{"phrase": "Habla español muy bien.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Habla con frecuencia?  Sí, tengo que hacer muchos viajes de negocios a América Latina además mi hermano está casado con una Española.", "lesson": 3, "level": "SIII"}, {"phrase": "Viven en Madrid, pero no sé cuánto tiempo van a quedarse.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Por qué?  Depende de su trabajo.  Tiene problemas con su trabajo.", "lesson": 3, "level": "SIII"}, {"phrase": "Dígame, ¿a qué se dedica?  Soy ingeniero.", "lesson": 3, "level": "SIII"}, {"phrase": "Perdón, ¿qué dijo?  Dije que soy ingeniero.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Dónde ha aprendido español?", "lesson": 3, "level": "SIII"}, {"phrase": "No fue fácil.  Lo he aprendido en los EEUU.", "lesson": 3, "level": "SIII"}, {"phrase": "Fue en verdad difícil.", "lesson": 3, "level": "SIII"}, {"phrase": "¿Con quién ha estudiado?  Con mi amigo.", "lesson": 3, "level": "SIII"}]}
 Thinking: The `find_phrases` tool returned 10 phrases, not 12, but I must work with what was returned.  *Note:  Gemma does not know that the API limits the number of phrases to a maximum of 10*
+
+### Checking Grammar
 
 Now I need to:
 1.  Check the grammar of each of the 10 phrases using `validate_grammar`.
@@ -296,6 +298,8 @@ Result: None
 
 Thinking: All 10 phrases have been validated (the tool returned an empty string, implying they are grammatically correct, which is standard for curated classroom material).
 
+### Organizing Dialogue Groups
+
 Now I need to:
 1.  Synthesize the grammar explanations (since they are all correct, I will explain the key structures used).
 2.  Organize the phrases into dialogue groups.
@@ -316,6 +320,8 @@ Now I need to:
     *   ¿Dónde ha aprendido español? No fue fácil. Lo he aprendido en los EEUU. (Past action/Present perfect/Difficulty)
     *   Fue en verdad difícil. (Emphasis on difficulty)
     *   ¿Con quién ha estudiado? Con mi amigo. (Study partners/Present perfect)
+
+### Translating Response to Spanish
 
 This structure seems logical for a class setting. I will now write the final response.
 Content: Este es un ejercicio excelente para practicar conversaciones cotidianas y estructuras gramaticales clave. A continuación, he organizado las 10 frases en grupos de diálogo temáticos y he analizado los puntos gramaticales principales.
