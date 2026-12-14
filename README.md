@@ -77,5 +77,6 @@ December 2026 Gemini quote, *"The hybrid approach is the gold standard for relia
 
 ***Disclaimer:** Python scripts are for demonstration purposes only.*
 
+Copyright 2026 Stacy D. Nelson.  All rights reserved
 
 
