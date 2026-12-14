@@ -73,10 +73,10 @@ December 2026 Gemini quote, *"The hybrid approach is the gold standard for relia
 
 #### About Cy "the Hat Guy" Nelson
 
-*My work focuses on explaining complex concepts.  With a background spanning technical writing, software validation, and linguistics, I look at Human-AI collaboration through both a technical and linguistic lens. Check out my [portfolio](https://github.com/NelsonPython/publications) for links to my publications.*
+*Cy is my nickname.  My work focuses on explaining complex concepts.  With a background spanning technical writing, software validation, and linguistics, I look at Human-AI collaboration through both a technical and linguistic lens. Check out my [portfolio](https://github.com/NelsonPython/publications) for links to my publications.*
 
 ***Disclaimer:** Python scripts are for demonstration purposes only.*
 
-<small>Copyright 2026 Stacy D. Nelson.  All rights reserved</small>
+Copyright 2026 Stacy D. Nelson.  All rights reserved.
 
 
