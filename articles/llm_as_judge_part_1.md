@@ -71,7 +71,7 @@ There are 113 articles in EU AI Act of 2024 that can be supported by actions des
 
 A naive approach entails finding keywords from playbook topics in Article content.  This may reduce processing time by focusing AI on reviewing fewer core functions.
 
-### AI Brute Force
+### Brute Force Comparison
 
 A Human would benefit from comparing Article content to core function fields.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, AI could also accomplish this and the knowledge would be stored in the crosswalk, however, the token cost for using AI might become too expensive, free AI access may throttle requests, or smaller models may grind to a halt.
 
