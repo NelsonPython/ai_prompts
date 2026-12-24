@@ -35,7 +35,7 @@ Text:
 ```
 **Gemini Summary**
 
-```json
+```
 {
     "article_number": "1",
     "article_summary": "Article 1 establishes the purpose of the Regulation to improve the functioning of the" 
@@ -77,7 +77,7 @@ Use AI to compare and rank summaries.  This technique is called "LLM-as-a-Judge"
 
 **Gemini Helium Score**
 
-```json
+```
   {
     "article_number": "1",
     "meaning_score": 4,
@@ -94,7 +94,7 @@ Use AI to compare and rank summaries.  This technique is called "LLM-as-a-Judge"
 
 **Ollama qwen3:1.7b Score**
 
-```json
+```
   {
     "article_number": "1",
     "meaning_score": 4,
