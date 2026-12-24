@@ -6,6 +6,6 @@
 
 ## Step 1 - Extract Articles from EU AI Act of 2024
 
-There are 113 articles with content of various lengths describing rules for using various types of AI.  By parsing each Article into a separate file, AI can focus on finding applicable NIST AI RMF Core Functions supporting compliance.  
+There are 113 articles with content of various lengths describing rules for using various types of AI.  By parsing each Article into a separate file, AI can focus on finding applicable NIST AI RMF Core Functions providing guidance for compliance.  
 
 
