@@ -6,7 +6,7 @@
 
 ## The Challenge:  Mapping NIST AI RMF Guidance to EU AI Act Requirements
 
-Organizations seeking to deploy AI systems in Europe must comply with the [European Union (EU) Artificial Intelligence (AI) Act of 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng). The purpose of this Regulation is ensure AI systems are safe, ethical and trustworthy.  There are 113 articles describing rules for using various types of AI.  By parsing each Article into a separate file, an AI Agent can focus, step-by-step, on identifying applicable guidance from the NIST AI Risk Management Framework (RMF). 
+Organizations seeking to deploy AI systems in Europe must comply with the [European Union (EU) Artificial Intelligence (AI) Act of 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng). The purpose of this Regulation is ensure AI systems are safe, ethical and trustworthy.  The challenge is to evaluate each Article and determine how policies, procedures, and actions demonstrate that an organization remains in compliance with the law.  Experts at NIST have provided guidance.
 
 ## NIST AI RMF Playbook
 
@@ -65,7 +65,7 @@ NIST provided a playbook in JSON format with suggested actions for each 72 core 
 
 ## Strategy
 
-Each of the 113 Articles may be supported by one or more of the 72 Core Functions.
+There are 113 articles in EU AI Act of 2024 that can be supported by actions described in 72 Core Functions.  By parsing each Article into a separate file, an AI Agent can focus, step-by-step, on identifying applicable NIST AI RMF guidance. 
 
 
 ```
