@@ -35,9 +35,9 @@ December 2026 Gemini quote, *"The hybrid approach is the gold standard for relia
 
 ## The AI Explainer
 
-[Electric Bill:  Net Energy Metering](articles/net_energy_metering.md)
-
 [AI Agent Seeking the Ground Truth](articles/reg_ai_api_overview.md)
+
+[Electric Bill:  Net Energy Metering](articles/net_energy_metering.md)
 
 [Technical Documentation AI Agent]()
 
