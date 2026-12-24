@@ -12,7 +12,30 @@ Summarize each Article then compare the summary to the playbook field, `section_
 
 ### Validate the AI Article Summary
 
-Ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.  Prompt AI to summarize each Article.  Use another AI to compare and rank how well AI performed against HGT.  This technique is called "LLM-as-a-Judge".  Try different models until AI writes acceptable summaries, then use this model to generate the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.
+1. Ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.
+2. Prompt AI to summarize each Article in the subset.  Here's the prompt:
+
+```
+    prompt = f"""Evaluate the following text and provide a clear, accurate, and concise summary of each Article  for Article 1 - Article 27.  
+Begin each summary with the Article number.
+Keep only key facts, obligations, or main points from the original text of the Article.
+Add a one sentence summary for any referenced Article plus the Article number and any paragraph citation.  Here is an example:
+Article 7 empowers the Commission to adopt delegated acts per Article 97 to amend high-risk use cases in Annex III. Article 7(2) defines criteria for classifying use cases as high risk.
+Do not add outside assumptions.
+Return a list of ONLY the summary text with no surrounding quotes or markdown fences in a json file:
+[
+{
+  "article_number": "7",
+  "article_summary": ""
+}
+]
+Text:
+{text}
+"""
+```
+
+3. Use another AI to compare and rank how well AI performed against HGT.  This technique is called "LLM-as-a-Judge".
+4. Try different models until AI writes acceptable summaries, then use this model to generate the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.
 
 ### Validate Selection of Core Functions
 
