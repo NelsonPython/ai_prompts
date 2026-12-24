@@ -16,7 +16,7 @@ This is an example of finding *California AB 1979 - Health Care Services:  Artif
 
 ## Search Regulations
 
-Using `search_regulations("AB 1979", "California")` obtain a response from Regulations.ai in JSON format.  The response includes the title and official sources along with other metadata.
+Search Regulations.ai using `search_regulations("AB 1979", "California")`.  The response includes the title and official sources along with other metadata.
 
 ```
 {
@@ -58,7 +58,9 @@ businesses under provider-like…",
 
 ## Validate Findings
 
-Validate results by checking against a reputable source, for example, [Bill Text: CA AB1979 | 2025-2026 | Regular Session | Chaptered](https://legiscan.com/CA/text/AB1979/id/3461144).  Notice that the title is different.  In this example, I provide the jurisdiction, title, and a summary in JSON format, then ask AI to evaluate whether the titles of these two versions indicate that they are essentially the same law.  This is the first step towards validating that the citation from Regulations.ai matches the "ground truth", a copy of the law published at Legiscan.  
+Validate results by checking against a reputable source, for example, [Bill Text: CA AB1979 | 2025-2026 | Regular Session | Chaptered](https://legiscan.com/CA/text/AB1979/id/3461144).  Notice that the title is different.  
+
+Provide the jurisdiction, title, and a summary in JSON format, then ask AI to evaluate whether the titles of these two versions indicate that they are essentially the same law.  This is the first step towards validating that the citation from Regulations.ai matches the "ground truth", a copy of the law published at Legiscan.  
 
 ```
 # Ground truth regulatory snapshot for AB 1979 (CMIA Health Chatbot Amendments)
@@ -80,7 +82,7 @@ professional license.")
 
 ```
 
-First, I instructed AI to perform a traditional keyword search, then an AI semantic search using a small local model and FastMCP.  Before reading SB-574, I considered this to be private because the model runs on my hardware.  However, whenever I send information through FastMCP to gather data from Registration.ai, it is no longer private. The question of privacy is also addressed by the EU AI Act of 2024.   In this example, there is no client data being sent, but more research is required to accurately navigate privacy regulations.
+First, I instructed AI to perform a traditional keyword search, then an AI semantic search using a small local model and FastMCP.  The keyword search is private because it is processed on local hardware.  The semantic search could be a breach of SB-574 depending on what data is sent through FastMCP.  Both SB-574 and EU AI Act of 2024 prohibit leaking private data through AI. In this example, no private data is being sent.
 
 ### Validation Succeeded
 
@@ -125,7 +127,7 @@ Based on the keyword and semantic analysis above, the AI Agent determined that b
 
 ### Validation Failed
 
-While the original checks passed, after the Regulations.ai API no longer responded with the English title and only provided a simplified title, AI could not match them.
+While the original checks passed, after the Regulations.ai API no longer responded with the English title and only provided a simplified title, the small, local AI model could not match them.
 
 ```
 Ground truth:  AB-1979 Health care services: artificial intelligence.
@@ -140,7 +142,7 @@ piece of legislation. They are not the same thing.
 
 ## Conclusion
 
-Validating citations is a complex task involving not only advanced technology, but also a clear understanding of new laws.  An interesting challenge is developing solutions that can be validated even when technologies or laws change.  
+Validating citations is a complex task involving not only advanced technology, but also a clear understanding of new laws.  Developing solutions that can be validated even when technologies or laws change is an interesting challenge.  
 
 --- 
 
