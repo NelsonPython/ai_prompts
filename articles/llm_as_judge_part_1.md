@@ -77,7 +77,7 @@ Finding playbook topics in Article content can reduce the number of core functio
 
 A Human would benefit from comparing Article content to core function fields.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, AI could also accomplish this and the knowledge would be stored in the crosswalk, however, the token cost for using AI might become too expensive, free AI access may throttle requests, or smaller models may grind to a halt.
 
-### Foster Human Learning and AI Speed
+### Foster Human Learning and Leverage AI Speed
 
 Summarize each Article then compare the summary to the playbook field, `section_about`.  If there is a match, list the core function in the crosswalk.
 
