@@ -4,9 +4,11 @@
 
 The ability of AI to summarize legal documents appears to offer time-saving research options for legal professionals.  However, an attorney must use AI responsibly.  As a result of Mata v. Avianca, Inc, the American Bar Association issued a formal ethics opinion in July 2024.[1]  Since then, there have been more cases prompting California legislators to pass [SB-574](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574).  Beginning January 2027, an attorney may not delegate the practice of law to generative artificial intelligence. An attorney may not give AI any private client information.  An attorney must verify the accuracy of generative AI outputs and correct any hallucinations.
 
-How can attorney verify the accuracy of AI outputs?
+How can attorney verify the accuracy of AI outputs?  Obviously, they can review citations.  
 
-First, an AI Agent must check that it downloaded the official version of a law.  Regulations.ai offers live access to laws governing AI through a Model Context Protocol (MCP) server designed to work with AI.  *[Connect your AI assistant to AI regulation data](https://regulations.ai/mcp)* explains how to use the Regulations.ai MCP server.  Here is an example finding and validating *California AB 1979 - Health Care Services:  Artificial Intelligence*.
+As AI Agents become more capable, it may be possible for an AI Agent to check citations against a ground truth.  The following example is for discussion purposes only and I do not recommend that any attorney copy this AI Agent for any reason.
+
+In this example, the AI Agent is checking that it downloaded the official version of a law.  Regulations.ai offers live access to laws governing AI through a Model Context Protocol (MCP) server designed to work with AI.  *[Connect your AI assistant to AI regulation data](https://regulations.ai/mcp)* explains how to use the Regulations.ai MCP server.  Here is an example finding and validating *California AB 1979 - Health Care Services:  Artificial Intelligence*.
 
 ## Search Regulations
 
