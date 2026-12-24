@@ -8,13 +8,13 @@ How can attorney verify the accuracy of AI outputs?  Obviously, they can review 
 
 # Towards Checking Citations
 
-As AI Agents become more capable, it may be possible for an AI Agent to check citations against a ground truth.  The following example is for discussion purposes only and I do not recommend that any attorney copy this AI Agent for any reason.
+As AI Agents become more capable, it may be possible for an AI Agent to check citations against a ground truth.  *The following example is for discussion purposes only and I do not recommend that any attorney copy this AI Agent for any reason.*
 
 In this example, the AI Agent found a website called Regulations.ai that tracks AI regulations.  Regulations.ai offers live access to laws governing AI through a Model Context Protocol (MCP) server.  *[Connect your AI assistant to AI regulation data](https://regulations.ai/mcp)* explains how to use the Regulations.ai MCP server.  Here is an example finding and validating *California AB 1979 - Health Care Services:  Artificial Intelligence*.
 
 ## Search Regulations
 
-Use `search_regulations("AB 1979", "California")` to get results from Regulations.ai in JSON format.
+Using `search_regulations("AB 1979", "California")` obtain a response from Regulations.ai in JSON format.  The response includes the title and official sources along with other metadata.
 
 ```
 {
@@ -56,7 +56,7 @@ businesses under provider-like…",
 
 ## Validate Findings
 
-Validate results by checking against a reputable source, for example, [Bill Text: CA AB1979 | 2025-2026 | Regular Session | Chaptered](https://legiscan.com/CA/text/AB1979/id/3461144).  Notice that the title is different.  Provide the jurisdiction, title, and a summary in JSON format, then ask AI to evaluate whether the titles of these two versions indicate that they are essentially the same law.  
+Validate results by checking against a reputable source, for example, [Bill Text: CA AB1979 | 2025-2026 | Regular Session | Chaptered](https://legiscan.com/CA/text/AB1979/id/3461144).  Notice that the title is different.  In this example, I provide the jurisdiction, title, and a summary in JSON format, then ask AI to evaluate whether the titles of these two versions indicate that they are essentially the same law.  In this manner, the citation from Regulations.ai is being checked against the "ground truth", a copy of the law published at Legiscan.  
 
 ```
 # Ground truth regulatory snapshot for AB 1979 (CMIA Health Chatbot Amendments)
@@ -78,7 +78,7 @@ professional license.")
 
 ```
 
-Instruct AI to perform a keyword search followed by a semantic search.  Because legal research is most often not for public view, it is important that a local AI can perform this task.  This example runs locally via FastMCP with small Ollama models.
+First, I instructed AI to perform a traditional keyword search, then an AI semantic search using a small local model and FastMCP.  Before reading SB-574, I considered this to be private because the model runs on my hardware.  However, whenever I send information through FastMCP to gather data from Registration.ai, it is no longer private.  In this example, there is no client data being sent.  The question of privacy is also being addressed by EU AI Act of 2024.  This is an important topic for further research.
 
 ### Validation Succeeded
 
