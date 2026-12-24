@@ -2,7 +2,7 @@
 
 # Towards LLM-as-a-Judge for Regulatory Compliance
 
-*This is an open experiment, expect updates.*
+*Part 2 This is an open experiment, expect updates.*
 
 ## Foster Human Learning and Leverage AI Speed
 
