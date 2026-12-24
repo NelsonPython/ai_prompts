@@ -4,6 +4,8 @@
 
 *Part 2 This is an open experiment, expect updates.*
 
+[Part 1](llm_as_judge.md) introduced the challenge of automating a crosswalk identifying NIST AI RMF guidance to support EU AI Act of 2024 compliance.
+
 ## Foster Human Learning and Leverage AI Speed
 
 Summarize each Article then compare the summary to the playbook field, `section_about`.  If there is a match, list the core function in the crosswalk.
