@@ -4,13 +4,13 @@
 
 The ability of AI to summarize legal documents appears to offer time-saving research options for legal professionals.  However, an attorney must use AI responsibly.  As a result of the landmark case, Mata v. Avianca (2023) where AI hallucinations were found in a legal motion submitted by the plaintiff's attorney, the American Bar Association issued a formal ethics opinion in July 2024.[1]  Since then, the growing number of hallucinated citations has prompted California legislators to pass [SB-574](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574).  Beginning January 2027, an attorney may not delegate the practice of law to generative artificial intelligence.  Among a list of SB-574 requirements, an attorney must verify the accuracy of generative AI outputs and correct any hallucinations.  
 
-How can attorney verify the accuracy of AI outputs?  Obviously, they can review citations.
+How can attorney verify the accuracy of AI outputs?  Obviously, they can review citations.  Note, that in Meni-Siliga v. A's Contractor, Inc. (also State Farm General Insurance Company), an attorney for State Farm mistakenly assumed that Irys was plugged into Westlaw and that citations were being checked.[2]
 
-First, it is important to note that in Meni-Siliga v. A's Contractor, Inc. (also State Farm General Insurance Company), the attorney mistakenly assumed that Irys was plugged into Westlaw and that citations were being checked.
+# Towards Checking Citations
 
 As AI Agents become more capable, it may be possible for an AI Agent to check citations against a ground truth.  The following example is for discussion purposes only and I do not recommend that any attorney copy this AI Agent for any reason.
 
-In this example, the AI Agent is checking that it downloaded the official version of a law.  Regulations.ai offers live access to laws governing AI through a Model Context Protocol (MCP) server designed to work with AI.  *[Connect your AI assistant to AI regulation data](https://regulations.ai/mcp)* explains how to use the Regulations.ai MCP server.  Here is an example finding and validating *California AB 1979 - Health Care Services:  Artificial Intelligence*.
+In this example, the AI Agent found a website called Regulations.ai that tracks AI regulations.  Regulations.ai offers live access to laws governing AI through a Model Context Protocol (MCP) server.  *[Connect your AI assistant to AI regulation data](https://regulations.ai/mcp)* explains how to use the Regulations.ai MCP server.  Here is an example finding and validating *California AB 1979 - Health Care Services:  Artificial Intelligence*.
 
 ## Search Regulations
 
@@ -140,4 +140,5 @@ piece of legislation. They are not the same thing.
 
 **References**
 
-[1] Wikipedia Article, Mata v. Avianca, Inc., https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc.
+[1] Wikipedia Article, Mata v. Avianca, Inc., https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc. (December 2026)
+[2] *State Farm defense lawyers admit AI generated fake cases in LA lawsuit*, Levi Sumagaysay, August 18, 2026 at https://calmatters.org/economy/2026/08/state-farm-lawsuit-ai-hallucinations/ (December 2026)
