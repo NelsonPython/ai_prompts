@@ -123,7 +123,7 @@ Based on the keyword and semantic analysis above, the AI Agent determined that b
 
 ### Validation Failed
 
-After the Regulations.ai API no longer responded with the English title and only provided a simplified title, AI could not match them.
+While the original checks passed, after the Regulations.ai API no longer responded with the English title and only provided a simplified title, AI could not match them.
 
 ```
 Ground truth:  AB-1979 Health care services: artificial intelligence.
@@ -135,6 +135,10 @@ The input text 'AB-1979 Health care services: artificial intelligence' does not 
 The input text is a general statement about artificial intelligence in healthcare services, while the official name is a specific
 piece of legislation. They are not the same thing.
 ```
+
+## Conclusion
+
+Validating citations is a complex task involving not only advanced technology, but also a clear understanding of new laws.  An interesting challenge is developing solutions that can be validated even when technologies or laws change.  
 
 --- 
 
