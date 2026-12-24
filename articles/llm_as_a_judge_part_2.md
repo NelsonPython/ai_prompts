@@ -6,9 +6,9 @@
 
 [Part 1](llm_as_judge_part_1.md) introduced the challenge of automating a crosswalk identifying NIST AI RMF guidance to support EU AI Act of 2024 compliance.
 
-## Validate the AI Article Summary
+## Validate the AI-generated Summaries
 
-This approach is designed to speed up delivery while prioritizing human learning.  First, ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each, then prompt AI to summarize each Article in the subset.  Here's the AI prompt:
+This approach is designed to speed up delivery while prioritizing human learning.  First, ask a Human to review a subset of EU AI Act Articles and write a Human Ground Truth (HGT) summary for each, then prompt AI to summarize each Article in the subset.  Here's the AI prompt:
 
 ```
 prompt = f"""Evaluate the following text and provide a clear, accurate, and concise summary of 
@@ -42,7 +42,7 @@ Text:
     "article_summary": "Article 1 establishes the purpose of the Regulation to improve the functioning of the internal market, promote human-centric and trustworthy AI, and ensure a high level of protection for health, safety, and fundamental rights while supporting innovation. Article 1(2) sets out harmonised rules for placing AI systems on the market, prohibited practices, high-risk AI requirements, transparency rules, general-purpose AI model rules, market monitoring, governance, enforcement, and innovation measures."
   }
 ```
-**Human Ground Truth**
+**Human Ground Truth Summary of Article 1**
 
 The HGT summary was written by a human with experience developing regulatory compliance crosswalks, who knows that the next step is to compare this summary with NIST AI RMF core functions documentation.  
 
@@ -68,12 +68,30 @@ Use AI to compare and rank how well AI-generated summaries perform against HGT. 
         f"AI SUMMARY:\n{ai_text}"
     )
 ```
+
 **Gemini Helium Score**
 
+```json
+  {
+    "article_number": "1",
+    "meaning_score": 4,
+    "scope_and_exceptions_pass": true,
+    "no_unsupported_claims_pass": true,
+    "key_nuance_differences": "The AI summary accurately captures the core purpose and framework of Article 1, but differs in minor wording by referring only to placing AI systems on the market rather than covering their deployment or use, and mentioning market monitoring rather than market surveillance. It also omits explicit mention of protection against AI harms, while adding accurate Article 1 details not noted in the human ground truth, including health protection, transparency rules, governance, enforcement, and the reference to Article 1(2)."
+  }
+```
 
 **Ollama qwen3:1.7b Score**
 
-
+```json
+  {
+    "article_number": "1",
+    "meaning_score": 4,
+    "scope_and_exceptions_pass": true,
+    "no_unsupported_claims_pass": true,
+    "key_nuance_differences": "The AI summary accurately captures the core purpose and framework of Article 1, but differs in minor wording by referring only to placing AI systems on the market rather than covering their deployment or use, and mentioning market monitoring rather than market surveillance. It also omits explicit mention of protection against AI harms, while adding accurate Article 1 details not noted in the human ground truth, including health protection, transparency rules, governance, enforcement, and the reference to Article 1(2)."
+  }
+```
 
 ## Validate Selection of Core Functions
 
