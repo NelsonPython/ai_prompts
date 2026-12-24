@@ -153,5 +153,12 @@ phrasing but no material omissions or misleading information."
 * **no_unsupported_claims_pass** (`true` / `false`): `true` is better.  The AI summary did not invent rules, obligations, or citations not present in the ground truth.
 * **key_nuance_differences**: Explains why the score was not a perfect match, ideally empty or noting only minor differences.
 
+### Next Steps
+
+The next step is to reason about which core functions can an organization use to ensure compliance with the EU AI Act of 2024 keeping in mind future regulatory updates.
+
+
+
+
 
 
