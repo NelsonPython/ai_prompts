@@ -10,7 +10,9 @@ How can attorney verify the accuracy of AI outputs?  Obviously, they can review 
 
 As AI Agents become more capable, it may be possible for an AI Agent to check citations against a ground truth.  *The following example is for discussion purposes only and I do not recommend that any attorney copy this AI Agent for any reason.*
 
-In this example, the AI Agent found a website called Regulations.ai that tracks AI regulations.  Regulations.ai offers live access to laws governing AI through a Model Context Protocol (MCP) server.  *[Connect your AI assistant to AI regulation data](https://regulations.ai/mcp)* explains how to use the Regulations.ai MCP server.  Here is an example finding and validating *California AB 1979 - Health Care Services:  Artificial Intelligence*.
+When attempting to generate a list of AI regulations for health care services, the AI Agent found a website called Regulations.ai that tracks AI regulations.  Regulations.ai offers live access to laws governing AI through a Model Context Protocol (MCP) server.  *[Connect your AI assistant to AI regulation data](https://regulations.ai/mcp)* explains how to use the Regulations.ai MCP server.  
+
+This is an example of finding *California AB 1979 - Health Care Services:  Artificial Intelligence* and using ground-truth validation to ensure the right legislation was found.
 
 ## Search Regulations
 
