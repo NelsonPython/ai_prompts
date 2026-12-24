@@ -40,7 +40,7 @@ Subject matter
 (g) measures to support innovation, with a particular focus on SMEs, including start-ups.
 ```
 
-Here is a copy of Govern 1.1 from the NIST playbook in JSON format.  
+Here is a copy of the Core Function, Govern 1.1, from the NIST playbook in JSON format.  
 ```json
 [
     {
