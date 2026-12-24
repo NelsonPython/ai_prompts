@@ -105,6 +105,8 @@ How well did AI summarize the EU AI ACT Articles?  There is a technique called "
 
 **Gemini Helium Score**
 
+Overall Gemini Helium responded with consistent scores.  Here is the judgement for Article 1:
+
 ```
 "article_number": "1",
 "meaning_score": 4,
@@ -119,6 +121,8 @@ the reference to Article 1(2)."
 ```
 
 **Ollama qwen3:1.7b Score**
+
+qwen3:1.7b computed the most consistent scores for small Ollama models.  Here is the Article 1 feedback:
 
 ```
 "article_number": "1",
