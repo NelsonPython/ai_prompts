@@ -2,7 +2,7 @@
 
 # AI Agent Seeking the Ground Truth
 
-The ability of AI to summarize legal documents appears to offer time-saving research options for legal professionals.  However, an attorney must use AI responsibly.  As a result of the AI hallucinations found in briefs submitted by Mata's attorney in Mata v. Avianca, Inc, the American Bar Association issued a formal ethics opinion in July 2024.[1]  Since then, there have been more cases prompting California legislators to pass [SB-574](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574).  Beginning January 2027, an attorney may not delegate the practice of law to generative artificial intelligence. An attorney may not give AI any private client information.  An attorney must verify the accuracy of generative AI outputs and correct any hallucinations.
+The ability of AI to summarize legal documents appears to offer time-saving research options for legal professionals.  However, an attorney must use AI responsibly.  As a result of the AI hallucinations found in a legal motion submitted by the plaintiff's attorney in Mata v. Avianca, Inc, the American Bar Association issued a formal ethics opinion in July 2024.[1]  Since then, there have been more cases prompting California legislators to pass [SB-574](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574).  Beginning January 2027, an attorney may not delegate the practice of law to generative artificial intelligence. An attorney may not give AI any private client information.  An attorney must verify the accuracy of generative AI outputs and correct any hallucinations.
 
 How can attorney verify the accuracy of AI outputs?  Obviously, they can review citations.  
 
