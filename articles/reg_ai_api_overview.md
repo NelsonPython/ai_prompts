@@ -12,7 +12,7 @@ As AI Agents become more capable, it may be possible for an AI Agent to check ci
 
 When attempting to generate a list of AI regulations for health care services, the AI Agent found a website called Regulations.ai that tracks AI regulations.  Regulations.ai offers live access to laws governing AI through a Model Context Protocol (MCP) server.  *[Connect your AI assistant to AI regulation data](https://regulations.ai/mcp)* explains how to use the Regulations.ai MCP server.  
 
-This is an example of finding *California AB 1979 - Health Care Services:  Artificial Intelligence* and using ground-truth validation to ensure the right legislation was found.
+This is an example of finding *California AB 1979 - Health Care Services:  Artificial Intelligence* and using ground-truth validation to check the citation.
 
 ## Search Regulations
 
