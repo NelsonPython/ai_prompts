@@ -4,7 +4,7 @@
 
 *Part 2 This is an open experiment, expect updates.*
 
-[Part 1](llm_as_judge_part_1.md) introduced the challenge of automating a crosswalk identifying NIST AI RMF guidance to support EU AI Act of 2024 compliance.
+[Part 1](llm_as_judge_part_1.md) introduced the challenge of automating a crosswalk to identify NIST AI RMF guidance that would support an organization's compliance with EU AI Act of 2024.
 
 ## Validate the AI-generated Summaries
 
@@ -73,7 +73,7 @@ general-purpose AI model rules, market monitoring, governance, enforcement, and 
 ```
 **Human Ground Truth Summary**
 
-The HGT summary was written by a human with experience developing regulatory compliance crosswalks, who knows that the next step is to compare this summary with NIST AI RMF core functions documentation.  
+The HGT summary was written by a human with experience developing regulatory compliance crosswalks, who knows that the next step in developing the crosswalk is to compare this summary with documentation for each of the 72 NIST AI RMF core functions.  
 
 ```
 Article 1 explains that the Regulation aims to promote human-centric and trustworthy AI and improve the internal 
