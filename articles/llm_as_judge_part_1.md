@@ -91,7 +91,7 @@ Repeat this process, asking a Human to review the Article and select applicable 
 
 **Step 3:  Maintenance**
 
-As laws change and guidance grows, us AI coding skills to update the scripts.  Repeat the LLM as a Judge process as part of maintaining compliance.
+As laws change and guidance grows, leverage AI coding skills to update the LLM as a Judge scripts and continue to validate in support of maintaining compliance.
 
 
 
