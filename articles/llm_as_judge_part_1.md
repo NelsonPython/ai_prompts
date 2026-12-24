@@ -4,7 +4,7 @@
 
 *This is an open experiment, expect updates.*
 
-## The Challenge:  Mapping NIST AI RMF Guidance to EU AI Act Requirements
+## The Challenge:  Using NIST AI RMF Guidance to Support EU AI Act Compliance
 
 Organizations seeking to deploy AI systems in Europe must comply with the [European Union (EU) Artificial Intelligence (AI) Act of 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng). The purpose of this Regulation is ensure AI systems are safe, ethical and trustworthy.  The challenge is to evaluate each Article and determine how policies, procedures, and actions demonstrate that an organization remains in compliance with the law.  Experts at NIST have provided guidance.
 
