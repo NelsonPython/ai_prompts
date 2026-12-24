@@ -79,4 +79,20 @@ A Human would benefit from comparing Article content to core function fields.  A
 
 ### Foster Human Learning and AI Speed
 
-Ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.  Use AI to summarize each Article, then use another AI to compare and rank how well AI performed against HGT.  This technique is called "LLM as a Judge".  Try different models until AI writes acceptable summaries, then use this model to write the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.
+Summarize each Article then compare the summary to the playbook field, `section_about`.  If there is a match, list the core function in the crosswalk.
+
+**Step 1:  Validate the AI Article Summary**
+
+Ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.  Prompt AI to summarize each Article.  Use another AI to compare and rank how well AI performed against HGT.  This technique is called "LLM as a Judge".  Try different models until AI writes acceptable summaries, then use this model to generate the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.
+
+**Step 2:  Compare Summaries**
+
+Repeat this process, asking a Human to review the Article and select applicable core functions.  Record this as Human Ground Truth.  Prompt AI to select core functions.  Use another AI to compare the AI selections to HGT.  Once the scores are acceptable, use the model to generate the crosswalk for human review.
+
+**Step 3:  Maintenance**
+
+As laws change and guidance grows, us AI coding skills to update the scripts.  Repeat the LLM as a Judge process as part of maintaining compliance.
+
+
+
+
