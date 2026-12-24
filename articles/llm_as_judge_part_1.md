@@ -94,24 +94,4 @@ Repeat this process, asking a Human to review the Article and select applicable 
 
 As laws change and guidance grows, leverage AI coding skills to update the LLM-as-a-Judge scripts and continue to validate in support of maintaining compliance.
 
-
-### Scores
-
-| Score | Meaning |
-| :---: | --- |
-| **5** | Core legal meaning, obligations, and nuance match closely. |
-| **4** | Mostly accurate with minor wording differences or small omissions that don't change the core rule. |
-| **3** | Partially accurate, but missing important details or containing noticeable imprecision. |
-| **2** | Major gaps or misleading statements that alter the legal meaning. |
-| **1** | Mostly incorrect or unrelated. |
-| **0** | Outside the intended 1–5 range (may appear if a model treats the score as 0-indexed or judges a complete mismatch). |
-
-### Other Evaluation Fields
-
-* **scope_and_exceptions_pass** (`true` / `false`): `true` is better.  The AI summary preserved important qualifiers and exceptions without overgeneralizing.
-* **no_unsupported_claims_pass** (`true` / `false`): `true` is better.  The AI summary did not invent rules, obligations, or citations not present in the ground truth.
-* **key_nuance_differences**: Explains why the score was not a perfect match, ideally empty or noting only minor differences.
-
-
-
-
+[LLM-as-a-Judge Part 2](llm_as_a_judge_part_2.md)
