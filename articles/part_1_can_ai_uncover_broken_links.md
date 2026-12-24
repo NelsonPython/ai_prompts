@@ -1,8 +1,8 @@
-<img src="images/404.png" width=1000 height=200>
+<img src="images/404.jpg" width=1000 height=200>
 
 # BLOG:  AI Prompt Investigator
 
-## Maintaining Web Links: Can AI uncover broken links?
+## Seeking Broken Links
 
 Technical writing is more than just writing.  Your readers expect 100% up-time.  Broken links are frustrating and in some cases, can even introduce security or compliance issues.  
 
