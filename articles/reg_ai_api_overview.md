@@ -2,9 +2,11 @@
 
 # AI Agent Seeking the Ground Truth
 
-The ability of AI to summarize legal documents appears to offer time-saving research options for legal professionals.  However, an attorney must use AI responsibly.  As a result of the landmark case, Mata v. Avianca (2023) where AI hallucinations were found in a legal motion submitted by the plaintiff's attorney, the American Bar Association issued a formal ethics opinion in July 2024.[1]  Since then, the growing number of hallucinated citations has prompted California legislators to pass [SB-574](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574).  Beginning January 2027, an attorney may not delegate the practice of law to generative artificial intelligence. An attorney must verify the accuracy of generative AI outputs and correct any hallucinations as well as other requirements.  
+The ability of AI to summarize legal documents appears to offer time-saving research options for legal professionals.  However, an attorney must use AI responsibly.  As a result of the landmark case, Mata v. Avianca (2023) where AI hallucinations were found in a legal motion submitted by the plaintiff's attorney, the American Bar Association issued a formal ethics opinion in July 2024.[1]  Since then, the growing number of hallucinated citations has prompted California legislators to pass [SB-574](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574).  Beginning January 2027, an attorney may not delegate the practice of law to generative artificial intelligence.  Among a list of SB-574 requirements, an attorney must verify the accuracy of generative AI outputs and correct any hallucinations.  
 
-How can attorney verify the accuracy of AI outputs?  Obviously, they can review citations.  
+How can attorney verify the accuracy of AI outputs?  Obviously, they can review citations.
+
+First, it is important to note that in Meni-Siliga v. A's Contractor, Inc. (also State Farm General Insurance Company), the attorney mistakenly assumed that Irys was plugged into Westlaw and that citations were being checked.
 
 As AI Agents become more capable, it may be possible for an AI Agent to check citations against a ground truth.  The following example is for discussion purposes only and I do not recommend that any attorney copy this AI Agent for any reason.
 
