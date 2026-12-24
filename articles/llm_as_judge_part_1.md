@@ -61,11 +61,10 @@ Here is a copy of the Core Function, Govern 1.1, from the NIST playbook in JSON 
             "AI Actor Training"
         ]
     },
+```
 
 ## Strategy
 
-There are 113 articles in EU AI Act of 2024 that can be supported by actions described in 72 Core Functions.  By parsing each Article into a separate file, an AI Agent can focus, step-by-step, on identifying applicable NIST AI RMF guidance. 
+There are 113 articles in EU AI Act of 2024 that can be supported by actions described in 72 core functions.  By parsing each Article into a separate file, an AI Agent can focus, step-by-step, on identifying applicable NIST AI RMF guidance. 
 
-
-```
 
