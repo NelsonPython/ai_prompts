@@ -6,13 +6,9 @@
 
 [Part 1](llm_as_judge_part_1.md) introduced the challenge of automating a crosswalk identifying NIST AI RMF guidance to support EU AI Act of 2024 compliance.
 
-## Foster Human Learning and Leverage AI Speed
-
-This approach is designed to speed up delivery while prioritizing human learning.
-
 ## Validate the AI Article Summary
 
-First, ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each, then prompt AI to summarize each Article in the subset.  Here's the AI prompt:
+This approach is designed to speed up delivery while prioritizing human learning.  First, ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each, then prompt AI to summarize each Article in the subset.  Here's the AI prompt:
 
 ```
 prompt = f"""Evaluate the following text and provide a clear, accurate, and concise summary of 
