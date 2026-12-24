@@ -38,7 +38,11 @@ Text:
 ```json
 {
     "article_number": "1",
-    "article_summary": "Article 1 establishes the purpose of the Regulation to improve the functioning of the internal market, promote human-centric and trustworthy AI, and ensure a high level of protection for health, safety, and fundamental rights while supporting innovation. Article 1(2) sets out harmonised rules for placing AI systems on the market, prohibited practices, high-risk AI requirements, transparency rules, general-purpose AI model rules, market monitoring, governance, enforcement, and innovation measures."
+    "article_summary": "Article 1 establishes the purpose of the Regulation to improve the functioning of the 
+    internal market, promote human-centric and trustworthy AI, and ensure a high level of protection for health, 
+    safety, and fundamental rights while supporting innovation. Article 1(2) sets out harmonised rules for 
+    placing AI systems on the market, prohibited practices, high-risk AI requirements, transparency rules, 
+    general-purpose AI model rules, market monitoring, governance, enforcement, and innovation measures."
   }
 ```
 **Human Ground Truth Summary**
@@ -46,7 +50,10 @@ Text:
 The HGT summary was written by a human with experience developing regulatory compliance crosswalks, who knows that the next step is to compare this summary with NIST AI RMF core functions documentation.  
 
 ```
-Article 1 explains that the Regulation aims to promote human-centric and trustworthy AI and improve the internal market while ensuring high protection of fundamental rights and safety against AI harms. It establishes harmonized rules, prohibitions, and specific requirements for the deployment of all AI systems, including high-risk and general-purpose models, while also governing market surveillance and supporting innovation.
+Article 1 explains that the Regulation aims to promote human-centric and trustworthy AI and improve the internal 
+market while ensuring high protection of fundamental rights and safety against AI harms. It establishes harmonized 
+rules, prohibitions, and specific requirements for the deployment of all AI systems, including high-risk and 
+general-purpose models, while also governing market surveillance and supporting innovation.
 ```
 
 #### LLM-as-a-Judge
@@ -76,7 +83,12 @@ Use AI to compare and rank summaries.  This technique is called "LLM-as-a-Judge"
     "meaning_score": 4,
     "scope_and_exceptions_pass": true,
     "no_unsupported_claims_pass": true,
-    "key_nuance_differences": "The AI summary accurately captures the core purpose and framework of Article 1, but differs in minor wording by referring only to placing AI systems on the market rather than covering their deployment or use, and mentioning market monitoring rather than market surveillance. It also omits explicit mention of protection against AI harms, while adding accurate Article 1 details not noted in the human ground truth, including health protection, transparency rules, governance, enforcement, and the reference to Article 1(2)."
+    "key_nuance_differences": "The AI summary accurately captures the core purpose and framework of Article 1, 
+    but differs in minor wording by referring only to placing AI systems on the market rather than covering 
+    their deployment or use, and mentioning market monitoring rather than market surveillance. It also omits
+    explicit mention of protection against AI harms, while adding accurate Article 1 details not noted in 
+    the human ground truth, including health protection, transparency rules, governance, enforcement, and 
+    the reference to Article 1(2)."
   }
 ```
 
