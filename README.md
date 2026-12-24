@@ -12,7 +12,7 @@
 
 [AI Prompt Engineering for Code to Docs](https://github.com/NelsonPython/publications/blob/main/code_to_docs/agentic_docs/readme.md)
 
-[Maintaining Web Links:  Can AI Uncover Broken Links?](articles/part_1_can_ai_uncover_broken_links.md)
+[Seeking Broken Links](articles/part_1_can_ai_uncover_broken_links.md)
 
 [Maintaining Web Links: Can AI Resolve 403 and 405 Errors?](articles/part_2_ai_advice_for_handling_http_403_405.md)
 
