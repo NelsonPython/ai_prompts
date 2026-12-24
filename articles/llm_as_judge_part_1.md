@@ -63,27 +63,20 @@ Here is a copy of the Core Function, Govern 1.1, from the NIST playbook in JSON 
     },
 ```
 
-## Strategy
+## Strategies
 
 There are 113 articles in EU AI Act of 2024 that can be supported by actions described in 72 core functions.  By parsing each Article into a separate file, an AI Agent can focus, step-by-step, on identifying applicable NIST AI RMF guidance.  The length of each Article varies along with the complexity of the rules.
 
-### Idea 1
+### Keyword Search
 
 A naive approach entails finding keywords from the list of playbook topics in Article content.  This may reduce processing time by focusing AI on reviewing fewer core functions.
 
-### Idea 2
+### AI Brute Force
 
 Comparing the Article content to the core function `description` and `section_about` text is a brute-force approach.  A Human would benefit from this approach because as they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, the token cost for using AI might become too expensive, free access may throttle requests, or smaller models may grind to a halt.
 
-### Idea 3
+### Foster Human Learning and AI Speed
 
 Ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.  Use AI to summarize each Article, then use another AI to compare and rank how well AI performed against HGT.  This technique is called "LLM as a Judge".  Try different models until AI writes acceptable summaries, then use this model to write the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.
-
-
-
-
-
-
-
 
 
