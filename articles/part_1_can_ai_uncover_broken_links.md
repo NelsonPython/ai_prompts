@@ -2,9 +2,9 @@
 
 # BLOG:  AI Prompt Investigator
 
-## Seeking Broken Links
+## Auditing Links
 
-Technical writing is more than just writing.  Your readers expect 100% up-time.  Broken links are frustrating and in some cases, can even introduce security or compliance issues.  
+Writing web content is more than just writing.  Readers expect to click on links that go somewhere.  Broken links are frustrating and in some cases, can even introduce security or compliance issues.  
 
 As a content manager at Intel®, I was responsible for external links in [Tuning Guides for Intel® Xeon® Scalable Processor-Based Systems](https://www.intel.com/content/www/us/en/developer/articles/guide/xeon-performance-tuning-and-solution-guides.html).  Manually clicking over 700 links to ensure continual up-time was unrealistic and checking reports for each webpage was time-consuming.  Since, my content was publicly available, I wrote a Python script to automate checking and reporting broken links.  Without AI, I had to research StackOverflow and other articles in order to develop the script.  The work paid off because the script found quite a few broken links in the initial run.  I repaired these and scheduled the script to run daily, reporting any new link failures.  
 
