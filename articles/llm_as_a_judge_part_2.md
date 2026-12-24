@@ -6,9 +6,11 @@
 
 [Part 1](llm_as_judge_part_1.md) introduced the challenge of automating a crosswalk to identify NIST AI RMF guidance that can support an organization's compliance with EU AI Act of 2024.
 
+TODO: add Crosswalk here
+
 ## Validate the AI-generated Summaries
 
-This approach is designed to speed up delivery while prioritizing human learning.  First, ask a Human to review a subset of EU AI Act Articles and write a Human Ground Truth (HGT) summary for each, then prompt AI to summarize each Article using this prompt:
+The goal is to generate trustworthy summaries of each Article with minimal Human oversight at AI speed.  First, a Human reviews a subset of EU AI Act Articles and writes a Human Ground Truth (HGT) summary.  Then, AI summarizes each Article following instructions in this prompt:
 
 ```
 prompt = f"""Evaluate the following text and provide a clear, accurate, and concise summary of 
@@ -73,7 +75,7 @@ general-purpose AI model rules, market monitoring, governance, enforcement, and 
 ```
 **Human Ground Truth Summary**
 
-The HGT summary was written by a human with experience developing regulatory compliance crosswalks, who knows that the next step in developing the crosswalk is to compare this summary with documentation for each of the 72 NIST AI RMF core functions.  
+The HGT summary was written by a human with experience developing regulatory compliance crosswalks.
 
 ```
 Article 1 explains that the Regulation aims to promote human-centric and trustworthy AI and improve the internal 
@@ -84,7 +86,7 @@ general-purpose models, while also governing market surveillance and supporting 
 
 #### LLM-as-a-Judge
 
-Use AI to compare and rank summaries.  This technique is called "LLM-as-a-Judge".  In order to find the best model for this task, try different models.  Here's the prompt used by Gemini Helium, gemini-3.5-flash-lite, Ollama qwen3:1.7b, and Ollama gemma4:latest.
+How well did AI summarize the EU AI ACT Articles?  There is a technique called "LLM-as-a-Judge" that uses another AI model to compare and score both models.  In order to find the best model to act as judge, try different models.  Here's a prompt used by Gemini Helium, gemini-3.5-flash-lite, Ollama qwen3:1.7b, and Ollama gemma4:latest.
 
 ```
     prompt = (
