@@ -1,6 +1,4 @@
-# BLOG: AI Prompt Investigator
-
-## AI Prompt for Graphic Design
+# AI Prompt for Graphic Design
 
 A header image depicting the theme of the blog makes the first impression.  Since I am not a graphic artist, I give Gemini the following AI Prompt instructing it to generate a header image.  I change the style, palette, and theme to match the theme of the blogpost.
 
