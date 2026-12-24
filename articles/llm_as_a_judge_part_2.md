@@ -16,11 +16,15 @@ Summarize each Article then compare the summary to the playbook field, `section_
 2. Prompt AI to summarize each Article in the subset.  Here's the prompt:
 
 ```
-    prompt = f"""Evaluate the following text and provide a clear, accurate, and concise summary of each Article  for Article 1 - Article 27.  
-Begin each summary with the Article number.
+prompt = f"""Evaluate the following text and provide a clear, accurate, and concise summary of 
+each Article  for Article 1 - Article 27.  Begin each summary with the Article number.
 Keep only key facts, obligations, or main points from the original text of the Article.
-Add a one sentence summary for any referenced Article plus the Article number and any paragraph citation.  Here is an example:
-Article 7 empowers the Commission to adopt delegated acts per Article 97 to amend high-risk use cases in Annex III. Article 7(2) defines criteria for classifying use cases as high risk.
+Add a one sentence summary for any referenced Article plus the Article number and any paragraph citation.  
+
+Here is an example:
+Article 7 empowers the Commission to adopt delegated acts per Article 97 to amend high-risk use cases 
+in Annex III. Article 7(2) defines criteria for classifying use cases as high risk.
+
 Do not add outside assumptions.
 Return a list of ONLY the summary text with no surrounding quotes or markdown fences in a json file:
 [
