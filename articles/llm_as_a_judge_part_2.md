@@ -4,7 +4,7 @@
 
 *Part 2 This is an open experiment, expect updates.*
 
-[Part 1](llm_as_judge_part_1.md) introduced the challenge of automating a crosswalk to identify NIST AI RMF guidance that would support an organization's compliance with EU AI Act of 2024.
+[Part 1](llm_as_judge_part_1.md) introduced the challenge of automating a crosswalk to identify NIST AI RMF guidance that can support an organization's compliance with EU AI Act of 2024.
 
 ## Validate the AI-generated Summaries
 
