@@ -12,8 +12,7 @@ Summarize each Article then compare the summary to the playbook field, `section_
 
 ### Validate the AI Article Summary
 
-1. Ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.
-2. Prompt AI to summarize each Article in the subset.  Here's the prompt:
+First, ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each, then prompt AI to summarize each Article in the subset.  Here's the AI prompt:
 
 ```
 prompt = f"""Evaluate the following text and provide a clear, accurate, and concise summary of 
@@ -37,9 +36,26 @@ Text:
 {text}
 """
 ```
+#### LLM-as-a-Judge
 
-3. Use another AI to compare and rank how well AI performed against HGT.  This technique is called "LLM-as-a-Judge".
-4. Try different models until AI writes acceptable summaries, then use this model to generate the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.
+Use another AI to compare and rank how well AI performed against HGT.  This technique is called "LLM-as-a-Judge".  Here's the prompt used by Gemini Helium, gemini-3.5-flash-lite, Ollama qwen3:1.7b, and Ollama gemma4:latest.
+
+```
+    prompt = (
+        f"Compare AI SUMMARY against HUMAN GROUND TRUTH for EU AI Act Article {article_num}. "
+        "Ignore formatting, \\n, and phrasing style; focus on legal meaning, scope, and exceptions.\n\n"
+        "Score meaning_score on a fixed integer scale from 1 to 5:\n"
+        "- 5: Faithful legal match; preserves all obligations, scope, and exceptions without unsupported claims.\n"
+        "- 4: Accurately captures core legal meaning and scope, with only minor nuance or detail omissions.\n"
+        "- 3: Captures the general topic, but misses important legal conditions, thresholds, or exceptions.\n"
+        "- 2: Materially incomplete or misleading regarding legal scope, obligations, or exceptions.\n"
+        "- 1: Fundamentally incorrect legal meaning or contains major unsupported/hallucinated claims.\n\n"
+        f"HUMAN GROUND TRUTH:\n{gt_text}\n\n"
+        f"AI SUMMARY:\n{ai_text}"
+    )
+```
+   
+Try different models until AI writes acceptable summaries, then use this model to generate the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.
 
 ### Validate Selection of Core Functions
 
