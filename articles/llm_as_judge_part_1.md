@@ -65,11 +65,11 @@ Here is a copy of the Core Function, Govern 1.1, from the NIST playbook in JSON 
 
 ## Strategies
 
-There are 113 articles in EU AI Act of 2024 that can be supported by actions described in 72 core functions.  By parsing each Article into a separate file, an AI Agent can focus, step-by-step, on identifying applicable NIST AI RMF guidance.  The length of each Article varies along with the complexity of the rules.
-
+There are 113 articles in EU AI Act of 2024 that can be supported by actions described in 72 core functions.  In theory, AI could read the entire EU AI Act of 2024 then compare each Article to each core function and output a crosswalk.  Depending on your budget, this may be possible or AI may get confused and hallucinate.  The length of each Article varies along with the complexity of the rules.  Articles focus on one theme and reference other self-contained Articles as needed.  By parsing each Article into a separate file, an AI Agent can focus, step-by-step, on identifying applicable NIST AI RMF guidance.  There are various strategies with benefits and challenges.  The goal is to select the strategy that fosters human learning while taking advantage of the speed of AI.  
+   
 ### Keyword Search
 
-A naive approach entails finding keywords from playbook topics in Article content.  This may reduce processing time by focusing AI on reviewing fewer core functions.
+Finding playbook topics in Article content can reduce the number of core functions that AI must evaluate.
 
 ### Brute Force Comparison
 
@@ -78,5 +78,6 @@ A Human would benefit from comparing Article content to core function fields.  A
 ### Foster Human Learning and AI Speed
 
 Ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.  Use AI to summarize each Article, then use another AI to compare and rank how well AI performed against HGT.  This technique is called "LLM as a Judge".  Try different models until AI writes acceptable summaries, then use this model to write the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.
+
 
 
