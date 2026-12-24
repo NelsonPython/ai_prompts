@@ -56,7 +56,7 @@ businesses under provider-like…",
 
 ## Validate Findings
 
-Validate results by checking against a reputable source, for example, [Bill Text: CA AB1979 | 2025-2026 | Regular Session | Chaptered](https://legiscan.com/CA/text/AB1979/id/3461144).  Notice that the title is different.  In this example, I provide the jurisdiction, title, and a summary in JSON format, then ask AI to evaluate whether the titles of these two versions indicate that they are essentially the same law.  In this manner, the citation from Regulations.ai is being checked against the "ground truth", a copy of the law published at Legiscan.  
+Validate results by checking against a reputable source, for example, [Bill Text: CA AB1979 | 2025-2026 | Regular Session | Chaptered](https://legiscan.com/CA/text/AB1979/id/3461144).  Notice that the title is different.  In this example, I provide the jurisdiction, title, and a summary in JSON format, then ask AI to evaluate whether the titles of these two versions indicate that they are essentially the same law.  This is the first step towards validating that the citation from Regulations.ai matches the "ground truth", a copy of the law published at Legiscan.  
 
 ```
 # Ground truth regulatory snapshot for AB 1979 (CMIA Health Chatbot Amendments)
@@ -78,7 +78,7 @@ professional license.")
 
 ```
 
-First, I instructed AI to perform a traditional keyword search, then an AI semantic search using a small local model and FastMCP.  Before reading SB-574, I considered this to be private because the model runs on my hardware.  However, whenever I send information through FastMCP to gather data from Registration.ai, it is no longer private.  In this example, there is no client data being sent.  The question of privacy is also being addressed by EU AI Act of 2024.  This is an important topic for further research.
+First, I instructed AI to perform a traditional keyword search, then an AI semantic search using a small local model and FastMCP.  Before reading SB-574, I considered this to be private because the model runs on my hardware.  However, whenever I send information through FastMCP to gather data from Registration.ai, it is no longer private. The question of privacy is also addressed by the EU AI Act of 2024.   In this example, there is no client data being sent, but more research is required to accurately navigate privacy regulations.
 
 ### Validation Succeeded
 
