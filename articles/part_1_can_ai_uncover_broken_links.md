@@ -1,4 +1,4 @@
-<img src="images/404.jpg" width=1000 height=200>
+<img src="images/404.jpg" width=1000 height=250>
 
 # BLOG:  AI Prompt Investigator
 
