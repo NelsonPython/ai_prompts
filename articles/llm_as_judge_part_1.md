@@ -69,7 +69,7 @@ There are 113 articles in EU AI Act of 2024 that can be supported by actions des
 
 ### Keyword Search
 
-A naive approach entails finding keywords from the list of playbook topics in Article content.  This may reduce processing time by focusing AI on reviewing fewer core functions.
+A naive approach entails finding keywords from playbook topics in Article content.  This may reduce processing time by focusing AI on reviewing fewer core functions.
 
 ### AI Brute Force
 
