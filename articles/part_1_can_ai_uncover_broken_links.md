@@ -1,8 +1,6 @@
 <img src="images/404.jpg" width=1000 height=250>
 
-# BLOG:  AI Prompt Investigator
-
-## Auditing Links
+# Auditing Links
 
 Writing web content is more than just writing.  Readers expect to click on links that go somewhere.  Broken links are frustrating and in some cases, can even introduce security or compliance issues.  
 
