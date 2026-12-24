@@ -73,7 +73,7 @@ A naive approach entails finding keywords from playbook topics in Article conten
 
 ### AI Brute Force
 
-Comparing the Article content to the core function `description` and `section_about` text is a brute-force approach.  A Human would benefit from this approach because as they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, the token cost for using AI might become too expensive, free access may throttle requests, or smaller models may grind to a halt.
+A Human would benefit from comparing Article content to core function fields.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, AI could also accomplish this and the knowledge would be stored in the crosswalk, however, the token cost for using AI might become too expensive, free AI access may throttle requests, or smaller models may grind to a halt.
 
 ### Foster Human Learning and AI Speed
 
