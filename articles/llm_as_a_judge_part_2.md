@@ -93,15 +93,14 @@ the reference to Article 1(2)."
 
 ```
 "article_number": "1",
-"meaning_score": 4,
+"meaning_score": 5,
 "scope_and_exceptions_pass": true,
 "no_unsupported_claims_pass": true,
-"key_nuance_differences": "The AI summary accurately captures the core purpose and framework of Article 1, 
-but differs in minor wording by referring only to placing AI systems on the market rather than covering 
-their deployment or use, and mentioning market monitoring rather than market surveillance. It also omits 
-explicit mention of protection against AI harms, while adding accurate Article 1 details not noted in the
-human ground truth, including health protection, transparency rules, governance, enforcement, and the 
-reference to Article 1(2)."
+"key_nuance_differences": "The AI SUMMARY mentions 'Article 1(2)' which is explicitly referenced in the 
+HUMAN GROUND TRUTH, and includes all the key elements of the scope (high-risk and general-purpose models, 
+prohibitions, requirements, market monitoring, governance, enforcement, innovation measures) without any 
+unsupported claims. The legal meaning and scope are accurately captured, with minor differences in 
+phrasing but no material omissions or misleading information."
 ```
 
 ### Scores
