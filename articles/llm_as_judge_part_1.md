@@ -10,7 +10,7 @@ There are 113 articles with content of various lengths describing rules for usin
 
 ## Step 2:  Understanding the NIST AI RMF Playbook
 
-NIST has provided a playbook in JSON format for each core function.  Here is a copy of Govern 1.1.
+NIST provided a playbook in JSON format.  Here is a copy of Govern 1.1.
 
 ```json
 [
