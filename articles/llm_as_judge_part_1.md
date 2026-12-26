@@ -12,7 +12,7 @@ AI experts at NIST (National Institute of Standards and Technology) wrote a play
 
 *As directed by the National Artificial Intelligence Initiative Act of 2020 (P.L. 116-283), the goal of the AI RMF is to offer a resource to the organizations designing, developing, deploying, or using AI systems to help manage the many risks of AI and promote trustworthy and responsible development and use of AI systems.*  [Executive Summary](https://airc.nist.gov/airmf-resources/airmf/0-ai-rmf-1-0/)
 
-## Data
+## EU AI Act Article
 
 Here's a copy of EU AI Act of 2024 Chapter I, Article 1.
 
