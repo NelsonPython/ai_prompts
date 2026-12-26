@@ -4,9 +4,9 @@
 
 *This is an open experiment, expect updates.*
 
-## AI Challenge:  Choose NIST AI RMF Core Functions for EU AI Act Compliance
+## AI Challenge: NIST AI RMF -> EU AI Act of 2024 Crosswalk
 
-Organizations seeking to deploy AI systems in Europe must comply with the [European Union (EU) Artificial Intelligence (AI) Act of 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng). The purpose of this Regulation is ensure AI systems are safe, ethical and trustworthy.  The challenge is to evaluate each Article and determine how policies, procedures, and actions demonstrate compliance with the law.  Experts at NIST (National Institute of Standards and Technology) have provided guidance in the NIST AI Risk Management Framework (RMF).
+Can AI map relevant NIST (National Institute of Standards and Technology) AI Risk Management Framework (RMF) core functions to each Article in the [European Union (EU) Artificial Intelligence (AI) Act of 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng)?  Regulatory compliance specialists store this mapping in a crosswalk that lists relevant core functions beside each Article.  AI experts at NIST wrote a playbook with recommendations for managing risks associated with AI systems.  The EU AI Act sets forth regulations that organizations deploying AI must follow to ensure AI systems are safe, ethical and trustworthy.  The challenge is for AI to evaluate each Article and determine how policies, procedures, and actions recommended by NIST can demonstrate compliance with the law.
 
 ## NIST AI RMF Playbook
 
