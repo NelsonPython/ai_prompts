@@ -73,7 +73,7 @@ The length of each Article varies along with the complexity of the rules.  Artic
    
 ### Keyword Search
 
-Finding playbook topics in Article content can reduce the number of core functions that AI must evaluate.
+Finding playbook topics in Article content via a keyword search could reduce the number of core functions that AI must evaluate.  This approach yielded many false positives because there was no semantic analysis of the Article.
 
 ### Brute Force Comparison
 
