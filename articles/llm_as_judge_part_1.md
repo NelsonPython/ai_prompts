@@ -4,7 +4,7 @@
 
 *This is an open experiment, expect updates.*
 
-## Challenge:  Choosing NIST Core Functions for EU AI Act Compliance
+## AI Challenge:  Choose NIST Core Functions for EU AI Act Compliance
 
 Organizations seeking to deploy AI systems in Europe must comply with the [European Union (EU) Artificial Intelligence (AI) Act of 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng). The purpose of this Regulation is ensure AI systems are safe, ethical and trustworthy.  The challenge is to evaluate each Article and determine how policies, procedures, and actions demonstrate compliance with the law.  Experts at NIST (National Institute of Standards and Technology) have provided guidance in the NIST AI Risk Management Framework (RMF).
 
