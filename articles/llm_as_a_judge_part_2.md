@@ -12,7 +12,7 @@ TODO: add Crosswalk here
 
 ## Validate AI-generated Summaries
 
-First, a Human reviews a subset of EU AI Act Articles and writes a Human Ground Truth (HGT) summary.  Then, AI summarizes each Article following instructions in this prompt:
+First, a Human reviews a subset of EU AI Act Articles and writes a Human Ground Truth (HGT) summary for each one.  Then, AI follows the instructions in this prompt to generate another subset:
 
 ```
 prompt = f"""Evaluate the following text and provide a clear, accurate, and concise summary of 
@@ -88,7 +88,7 @@ general-purpose models, while also governing market surveillance and supporting 
 
 #### LLM-as-a-Judge
 
-How well did AI summarize the EU AI ACT Articles?  There is a technique called "LLM-as-a-Judge" that uses another AI model to compare and score both models.  In order to find the best model to act as judge, try different models.  Here's a prompt used by Gemini Helium, gemini-3.5-flash-lite, Ollama qwen3:1.7b, and Ollama gemma4:latest.
+How well did AI summarize the EU AI ACT Articles?  Using a technique called "LLM-as-a-Judge" another model compared and scored the summaries.  Here's a prompt used by four different "judges", Gemini Helium, gemini-3.5-flash-lite, Ollama qwen3:1.7b, and Ollama gemma4:latest.
 
 ```
     prompt = (
@@ -105,7 +105,7 @@ How well did AI summarize the EU AI ACT Articles?  There is a technique called "
     )
 ```
 
-**Gemini Helium Score**
+**Gemini Helium Scores**
 
 Overall Gemini Helium responded with consistent scores.  Here is the judgement for Article 1:
 
@@ -122,7 +122,7 @@ the human ground truth, including health protection, transparency rules, governa
 the reference to Article 1(2)."
 ```
 
-**Ollama qwen3:1.7b Score**
+**Ollama qwen3:1.7b Scores**
 
 qwen3:1.7b computed the most consistent scores for small Ollama models.  Here is the Article 1 feedback:
 
