@@ -4,13 +4,15 @@
 
 *Part 2 This is an open experiment, expect updates.*
 
-[Part 1](llm_as_judge_part_1.md) introduced the challenge of automating a crosswalk to identify NIST AI RMF guidance to support an organization's compliance with EU AI Act of 2024.
+[Part 1](llm_as_judge_part_1.md) introduced the challenge of automating a crosswalk identifying NIST AI RMF guidance to support an organization's compliance with EU AI Act of 2024.  Part 2 details how LLM-as-a-Judge was used to validate summaries of each Article.
+
+The goal is for AI to generate trustworthy summaries of each Article with minimal Human oversight.  The approach is to find a model that doesn't ramble or hallucinate by setting a benchmark and scoring each generated summary.  
 
 TODO: add Crosswalk here
 
-## Validate the AI-generated Summaries
+## Validate AI-generated Summaries
 
-The goal is to generate trustworthy summaries of each Article with minimal Human oversight at AI speed.  First, a Human reviews a subset of EU AI Act Articles and writes a Human Ground Truth (HGT) summary.  Then, AI summarizes each Article following instructions in this prompt:
+First, a Human reviews a subset of EU AI Act Articles and writes a Human Ground Truth (HGT) summary.  Then, AI summarizes each Article following instructions in this prompt:
 
 ```
 prompt = f"""Evaluate the following text and provide a clear, accurate, and concise summary of 
