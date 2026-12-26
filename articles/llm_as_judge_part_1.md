@@ -8,11 +8,9 @@
 
 AI experts at NIST (National Institute of Standards and Technology) wrote a playbook with recommendations for managing risks associated with AI systems.  The [European Union (EU) Artificial Intelligence (AI) Act of 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) sets forth regulations that organizations deploying AI systems must follow to ensure AI systems are safe, ethical and trustworthy.  The challenge is for AI to evaluate each Article and determine how policies, procedures, and actions recommended by NIST can demonstrate compliance with the law.  Regulatory compliance specialists store this mapping in a crosswalk, a table that lists relevant core functions beside each Article.  
 
-## NIST AI RMF Playbook
+## Data
 
-*As directed by the National Artificial Intelligence Initiative Act of 2020 (P.L. 116-283), the goal of the AI RMF is to offer a resource to the organizations designing, developing, deploying, or using AI systems to help manage the many risks of AI and promote trustworthy and responsible development and use of AI systems.*  [Executive Summary](https://airc.nist.gov/airmf-resources/airmf/0-ai-rmf-1-0/)
-
-## EU AI Act Article
+### EU AI Act Article 1
 
 Here's a copy of EU AI Act of 2024 Chapter I, Article 1.
 
@@ -39,6 +37,10 @@ Subject matter
 
 (g) measures to support innovation, with a particular focus on SMEs, including start-ups.
 ```
+
+## NIST AI RMF Playbook
+
+*As directed by the National Artificial Intelligence Initiative Act of 2020 (P.L. 116-283), the goal of the AI RMF is to offer a resource to the organizations designing, developing, deploying, or using AI systems to help manage the many risks of AI and promote trustworthy and responsible development and use of AI systems.*  [Executive Summary](https://airc.nist.gov/airmf-resources/airmf/0-ai-rmf-1-0/)
 
 Here is a copy of the Core Function, Govern 1.1, from the NIST playbook in JSON format.  
 ```json
