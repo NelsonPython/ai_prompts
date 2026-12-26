@@ -77,22 +77,21 @@ Finding playbook topics in Article content via a keyword search could reduce the
 
 ### Brute Force Comparison
 
-A Human would benefit from comparing Article content to core function fields.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, AI could also accomplish this and the knowledge would be stored in the crosswalk, however, the token cost for using AI might become too expensive, free AI access may throttle requests, or smaller models may grind to a halt.
+A Human regulatory compliance specialist would benefit from comparing Article content to core function fields.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, AI could also accomplish this and the knowledge would be stored in the crosswalk, however, the token cost for using AI might become too expensive, free AI access may throttle requests, or smaller models may grind to a halt.
 
-### Foster Human Learning and Leverage AI Speed
+## Approach:  Foster Human Learning and Leverage AI Speed
 
-Summarize each Article then compare the summary to the playbook field, `section_about`.  If there is a match, list the core function in the crosswalk.
+Summarizing each Article reduces the token count while keeping the theme.  Compare each summary to the playbook field, `section_about` or a curated list of keywords.  Use LLM-as-a-Judge to validate results in the crosswalk.
 
-**Step 1:  Validate the AI Article Summary**
+### Step 1:  Validate the AI Article Summary
 
-Ask a Human to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.  Prompt AI to summarize each Article.  Use another AI to compare and rank how well AI performed against HGT.  This technique is called "LLM-as-a-Judge".  Try different models until AI writes acceptable summaries, then use this model to generate the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.
+Ask a Human regulatory compliance specialist to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.  Prompt AI to summarize each Article.  Use another model to compare and rank how well AI performed against HGT.  This technique is called "LLM-as-a-Judge".  Try different models until AI writes acceptable summaries, then use this model to generate the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.
 
-
-**Step 2:  Validate Selection of Core Functions**
+### Step 2:  Validate Selection of Core Functions
 
 Repeat this process, asking a Human to review the Article and select applicable core functions.  Record this as Human Ground Truth.  Prompt AI to select core functions.  Use another AI to compare the AI selections to HGT.  Once the scores are acceptable, use the model to generate the crosswalk for human review.
 
-**Step 3:  Maintenance**
+## Step 3:  Maintenance
 
 As laws change and guidance grows, leverage AI coding skills to update the LLM-as-a-Judge scripts and continue to validate in support of maintaining compliance.
 
