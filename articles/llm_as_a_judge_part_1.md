@@ -4,7 +4,7 @@
 
 *Experiment 1*
 
-## AI Challenge: NIST AI RMF to EU AI Act of 2024 Crosswalk
+## AI Challenge: Generate a NIST AI RMF to EU AI Act of 2024 Crosswalk
 
 AI experts at NIST (National Institute of Standards and Technology) wrote a playbook with recommendations for managing risks associated with AI systems.  The [European Union (EU) Artificial Intelligence (AI) Act of 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) set forth regulations that organizations deploying AI systems must follow to ensure AI systems are safe, ethical and trustworthy.  Can AI evaluate each Article and determine which policies, procedures, and actions recommended by NIST demonstrate compliance?  
 
