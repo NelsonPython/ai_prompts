@@ -23,6 +23,8 @@ A few seconds later, Gemini output Table 1 with this disclaimer, *No official NI
 | Art. 5 | Ch. II: Prohibited AI practices | GOVERN, MAP | Risk appetite/red lines, intake screening, unacceptable-risk gating |
 
 
+## Crosswalk by Human-AI Collaboration
+
 <img src="images/crosswalk_1.jpg">
 
 
