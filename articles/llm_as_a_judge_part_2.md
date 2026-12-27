@@ -4,13 +4,11 @@
 
 *Part 2 This is an open experiment, expect updates.*
 
-[Part 1](llm_as_a_judge_part_1.md) introduced the challenge of automating a crosswalk identifying NIST AI RMF guidance to support an organization's compliance with EU AI Act of 2024.  Part 2 details how LLM-as-a-Judge was used to validate summaries of each Article.
-
-The goal is for AI to generate trustworthy summaries of each Article with minimal Human oversight.  The approach is to find a model that doesn't ramble or hallucinate by setting a benchmark and scoring each generated summary.  
+[Part 1](llm_as_a_judge_part_1.md) introduced the challenge of automating a NIST AI RMF to EU AI Act of 2024 crosswalk.  Part 2 details how LLM-as-a-Judge was used to validate summaries of each Article.  The goal is for AI to generate trustworthy summaries of each Article with minimal Human oversight.  The approach is to rank AI generated summaries and find the model that generates the best scores.
 
 <img src="images/crosswalk.jpg">
 
-## Validate AI-generated Summaries
+## Validating AI-generated Summaries
 
 First, a Human reviews a subset of EU AI Act Articles and writes a Human Ground Truth (HGT) summary for each one.  Then, AI follows the instructions in this prompt to generate another subset:
 
@@ -64,7 +62,7 @@ Subject matter
 
 ```
 
-**Gemini Summary**
+### Gemini Summary
 
 ```
 "article_number": "1",
@@ -73,9 +71,9 @@ internal market, promote human-centric and trustworthy AI, and ensure a high lev
 safety, and fundamental rights while supporting innovation. Article 1(2) sets out harmonised rules for
 placing AI systems on the market, prohibited practices, high-risk AI requirements, transparency rules, 
 general-purpose AI model rules, market monitoring, governance, enforcement, and innovation measures."
-
 ```
-**Human Ground Truth Summary**
+
+### Human Ground Truth Summary
 
 The HGT summary was written by a human with experience developing regulatory compliance crosswalks.
 
@@ -86,7 +84,7 @@ rules, prohibitions, and specific requirements for the deployment of all AI syst
 general-purpose models, while also governing market surveillance and supporting innovation.
 ```
 
-#### LLM-as-a-Judge
+## LLM-as-a-Judge
 
 How well did AI summarize the EU AI ACT Articles?  Using a technique called "LLM-as-a-Judge" another model compared and scored the summaries.  Here's a prompt used by four different "judges", Gemini Helium, gemini-3.5-flash-lite, Ollama qwen3:1.7b, and Ollama gemma4:latest.
 
@@ -105,7 +103,7 @@ How well did AI summarize the EU AI ACT Articles?  Using a technique called "LLM
     )
 ```
 
-**Gemini Helium Scores**
+### Gemini Helium Scores
 
 Overall Gemini Helium responded with consistent scores.  Here is the judgement for Article 1:
 
@@ -122,7 +120,7 @@ the human ground truth, including health protection, transparency rules, governa
 the reference to Article 1(2)."
 ```
 
-**Ollama qwen3:1.7b Scores**
+### Ollama qwen3:1.7b Scores
 
 qwen3:1.7b computed the most consistent scores for small Ollama models.  Here is the Article 1 feedback:
 
@@ -138,7 +136,7 @@ unsupported claims. The legal meaning and scope are accurately captured, with mi
 phrasing but no material omissions or misleading information."
 ```
 
-### Scores
+### Meaning of Scores
 
 | Score | Meaning |
 | :---: | --- |
@@ -157,9 +155,7 @@ phrasing but no material omissions or misleading information."
 
 ### Next Steps
 
-The next step is to reason about which core functions can an organization use to ensure compliance with the EU AI Act of 2024 keeping in mind future regulatory updates.
-
-
+The next step is to reason about which core functions apply to each Article.
 
 
 
