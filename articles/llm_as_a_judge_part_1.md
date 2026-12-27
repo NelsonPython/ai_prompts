@@ -14,40 +14,13 @@ Since both the NIST AI RMF Playbook (~1500 lines in JSON format) and EU AI Act o
 
 A few seconds later, Gemini output Table 1 with this disclaimer, *No official NIST-published article-by-article crosswalk for Regulation (EU) 2024/1689 exists as a complete mapping. Mapping NIST AI RMF functions to EU AI Act articles is therefore an interpretive compliance crosswalk rather than a legal proof of conformity.*  
 
-**Table 1**
+**Table 1 - Partial Crosswalk Output by Gemini**
 
 | EU AI Act Article(s) | Chapter / Topic Summary | Supporting NIST AI RMF Core Function(s) | Mapping Basis & Compliance Evidence |
 | :--- | :--- | :--- | :--- |
 | Art. 1–3 | Ch. I: Subject matter, scope, definitions | GOVERN, MAP | Scope framing, AI inventory, stakeholder/role context |
 | Art. 4 | Ch. I: AI literacy | GOVERN | Workforce policies, training, culture, competency tracking |
 | Art. 5 | Ch. II: Prohibited AI practices | GOVERN, MAP | Risk appetite/red lines, intake screening, unacceptable-risk gating |
-| Art. 6–7 | Ch. III Sec. 1: High-risk classification & Annex III updates | MAP, GOVERN | Intended purpose, context/impact mapping, classification sign-off |
-| Art. 8 | Ch. III Sec. 2: Compliance with high-risk requirements | GOVERN, MANAGE | Control ownership, lifecycle accountability, sign-off records |
-| Art. 9 | Ch. III Sec. 2: Risk management system | GOVERN, MAP, MEASURE, MANAGE | End-to-end risk policy, identification, evaluation, treatment |
-| Art. 10 | Ch. III Sec. 2: Data and data governance | MAP, MEASURE, GOVERN | Dataset lineage, bias/representativeness metrics, data policies |
-| Art. 11 | Ch. III Sec. 2: Technical documentation | MAP, MEASURE, GOVERN | System specs, design context, validation artifacts |
-| Art. 12 | Ch. III Sec. 2: Record-keeping | MEASURE, MANAGE, GOVERN | Telemetry, audit logs, traceability retention |
-| Art. 13 | Ch. III Sec. 2: Transparency & deployer information | GOVERN, MAP, MEASURE | Disclosures, limitations, interpretability reporting |
-| Art. 14 | Ch. III Sec. 2: Human oversight | GOVERN, MANAGE, MAP | Escalation authority, override controls, human-AI teaming |
-| Art. 15 | Ch. III Sec. 2: Accuracy, robustness & cybersecurity | MEASURE, MANAGE, GOVERN | Benchmarks, adversarial/red-team testing, resilience controls |
-| Art. 16–21 | Ch. III Sec. 3: Provider obligations, QMS, logs, corrective actions, authorities | GOVERN, MANAGE, MEASURE | Management system, recall/remediation playbooks, audit trails |
-| Art. 22–25 | Ch. III Sec. 3: Authorised reps, importers, distributors, value chain | GOVERN, MAP, MANAGE | Third-party/supply-chain risk, contractual accountability |
-| Art. 26 | Ch. III Sec. 3: Deployer obligations | GOVERN, MAP, MEASURE, MANAGE | Operational oversight, input monitoring, log retention |
-| Art. 27 | Ch. III Sec. 3: Fundamental rights impact assessment (FRIA) | MAP, GOVERN, MEASURE | Affected-group impact mapping, equity metrics, sign-off |
-| Art. 28–39 | Ch. III Sec. 4: Notifying authorities & notified bodies | N/A (Institutional/Procedural) | Statutory accreditation/conformity infrastructure; outside RMF scope |
-| Art. 40–42 | Ch. III Sec. 5: Standards, common specs, presumption of conformity | MEASURE, GOVERN | Alignment to external test suites and documented standards |
-| Art. 43–49 | Ch. III Sec. 5: Conformity assessment, certificates, DoC, CE marking, registration | MEASURE, GOVERN (filing: N/A) | Pre-release verification feeds filings; legal registration/CE marking are statutory |
-| Art. 50 | Ch. IV: Transparency obligations for certain AI systems | GOVERN, MAP, MEASURE | Disclosure policies, provenance/watermarking checks, UX review |
-| Art. 51–56 | Ch. V: GPAI models, systemic risk, obligations, codes of practice | MAP, MEASURE, MANAGE, GOVERN | Capability/compute scoping, evals, mitigations, AI 600-1 alignment |
-| Art. 57–63 | Ch. VI: Sandboxes, testing in real-world conditions, SME measures | MAP, MEASURE, MANAGE | Controlled test environments, informed consent/risk gates, monitoring |
-| Art. 64–70 | Ch. VII: AI Office, Board, advisory forum, scientific panel, authorities | N/A (Institutional/Procedural) | Union/Member State governance bodies; no internal RMF equivalent |
-| Art. 71 | Ch. VIII: EU database for high-risk AI systems | GOVERN (registry: N/A) | Internal AI inventory supports external filing; portal is statutory |
-| Art. 72–73 | Ch. IX Sec. 1–2: Post-market monitoring & serious incident reporting | MEASURE, MANAGE | Drift/telemetry tracking, incident response, escalation workflows |
-| Art. 74–94 | Ch. IX Sec. 3–5: Market surveillance, safeguards, testing support, GPAI powers | MANAGE, MEASURE (powers: N/A) | Internal audit readiness & evidence retrieval; enforcement is external |
-| Art. 95–96 | Ch. X: Codes of conduct & guidelines | GOVERN | Voluntary policy adoption and industry alignment |
-| Art. 97–98 | Ch. XI: Delegation of power & committee procedure | N/A (Institutional/Procedural) | Legislative mechanics; outside RMF scope |
-| Art. 99–101 | Ch. XII: Penalties & fines (systems, EU bodies, GPAI) | GOVERN, MANAGE (fines: N/A) | Financial/legal risk tolerance & remediation; statutory penalties are legal |
-| Art. 102–113 | Ch. XIII: Amendments, entry into force, transitional provisions | GOVERN (dates: N/A) | Regulatory change management; statutory timelines are legal |
 
 
 <img src="images/crosswalk_1.jpg">
