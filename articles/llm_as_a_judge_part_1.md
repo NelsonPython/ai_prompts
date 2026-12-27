@@ -50,7 +50,9 @@ A few seconds later, Gemini output Table 1 with this disclaimer, *No official NI
 | Art. 102–113 | Ch. XIII: Amendments, entry into force, transitional provisions | GOVERN (dates: N/A) | Regulatory change management; statutory timelines are legal |
 
 
-<img src="images/crosswalk.jpg">
+<img src="images/crosswalk_1.jpg">
+
+<img src="images/crosswalk_2.jpg">
 
 Upon completion of a detailed regulatory compliance crosswalk, it will be interesting to verify that Gemini's interpretation.  Reviewing the data gives insights into strategies for developing a more detailed crosswalk. 
 
