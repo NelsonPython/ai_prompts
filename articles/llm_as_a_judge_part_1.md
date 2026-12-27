@@ -10,7 +10,7 @@ AI experts at NIST (National Institute of Standards and Technology) wrote a play
 
 ## Crosswalk by Gemini
 
-Since both NIST AI RMF and EU AI Act of 2024 are public documents, an AI prompt could be very simple, "Find core functions in NIST AI RMF that support compliance for each Article in EU AI Act of 2024 and output a regulatory crosswalk with core functions for each article in a table format."  A few seconds later, Gemini outputs this table:  
+Since both NIST AI RMF and EU AI Act of 2024 are public documents, an AI prompt could be very simple, "Find core functions in NIST AI RMF that support compliance for each Article in EU AI Act of 2024 and output a regulatory crosswalk with core functions for each article in a table format."  A few seconds later, Gemini outputs Table 1.  Impressive speed, given that the EU AI Act has about 89,000 words and the NIST AI RMF playbook in JSON format has almost 1500 lines.     
 
 | EU AI Act Article(s) | Chapter / Topic Summary | Supporting NIST AI RMF Core Function(s) | Mapping Basis & Compliance Evidence |
 | :--- | :--- | :--- | :--- |
@@ -44,10 +44,6 @@ Since both NIST AI RMF and EU AI Act of 2024 are public documents, an AI prompt 
 | Art. 97–98 | Ch. XI: Delegation of power & committee procedure | N/A (Institutional/Procedural) | Legislative mechanics; outside RMF scope |
 | Art. 99–101 | Ch. XII: Penalties & fines (systems, EU bodies, GPAI) | GOVERN, MANAGE (fines: N/A) | Financial/legal risk tolerance & remediation; statutory penalties are legal |
 | Art. 102–113 | Ch. XIII: Amendments, entry into force, transitional provisions | GOVERN (dates: N/A) | Regulatory change management; statutory timelines are legal |
-
-
-
-Large models might perform well but the token cost might be high.  EU AI Act has about 89,000 words and the NIST AI RMF playbook in JSON format has almost 1500 lines.
 
 ### EU AI Act Article 1
 
