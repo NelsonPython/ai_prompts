@@ -25,12 +25,13 @@ A few seconds later, Gemini output Table 1 with this disclaimer, *No official NI
 
 ## Crosswalk by Human-AI Collaboration
 
-<img src="images/crosswalk_1.jpg">
+The following screen captures show a partial regulatory compliance crosswalk.  
 
+<img src="images/crosswalk_1.jpg">
 
 <img src="images/crosswalk_2.jpg">
 
-Upon completion of a detailed regulatory compliance crosswalk, it will be interesting to verify Gemini's interpretation.  Reviewing the data gives insights into strategies for developing a more detailed crosswalk. 
+Reviewing the data gives insights into strategies for developing a more detailed crosswalk. 
 
 ### EU AI Act Article 1
 
