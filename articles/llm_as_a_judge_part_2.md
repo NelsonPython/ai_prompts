@@ -2,9 +2,12 @@
 
 # Towards LLM-as-a-Judge for Regulatory Compliance
 
-*Part 2 This is an open experiment, expect updates.*
+*Part 2*
 
 [Part 1](llm_as_a_judge_part_1.md) introduced the challenge of automating a NIST AI RMF to EU AI Act of 2024 crosswalk.  Part 2 details how LLM-as-a-Judge was used to validate summaries of each Article.  The goal is for AI to generate trustworthy summaries of each Article with minimal Human oversight.  The approach is to rank AI generated summaries and find the model that generates the best scores.
+
+
+Ask a Human regulatory compliance specialist to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.  Prompt AI to summarize each Article.  Use another model to compare and rank how well AI performed against HGT.  This technique is called "LLM-as-a-Judge".  Try different models until AI writes acceptable summaries, then use this model to generate the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.  
 
 ## Validating AI-generated Summaries
 
