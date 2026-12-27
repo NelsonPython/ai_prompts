@@ -2,7 +2,7 @@
 
 # Towards LLM-as-a-Judge for Regulatory Compliance
 
-*This is an open experiment, expect updates.*
+*Experiment 1*
 
 ## AI Challenge: NIST AI RMF to EU AI Act of 2024 Crosswalk
 
