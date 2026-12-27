@@ -89,7 +89,7 @@ Here is a copy of the Core Function, Govern 1.1, from the NIST playbook in JSON 
     },
 ```
 
-### Strategies
+## Strategies
 
 There are various strategies, each with benefits and challenges.  Because Human oversight is essential and required by the EU AI ACT, the goal is to select the strategy that fosters human learning while leveraging the speed of AI.  The EU AI Act of 2024 has 113 articles.  Each of these can be supported by actions described in one or more of the 72 core functions.  The length of each Article varies along with the complexity of the rules.  Articles focus on one theme and reference other self-contained Articles as needed.  By parsing each Article into a separate file, AI can focus, step-by-step, on identifying applicable NIST AI RMF guidance.  
    
