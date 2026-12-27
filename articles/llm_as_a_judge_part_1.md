@@ -10,7 +10,7 @@ AI experts at NIST (National Institute of Standards and Technology) wrote a play
 
 ## Crosswalk by Gemini
 
-Since both NIST AI RMF and EU AI Act of 2024 are public documents, an AI prompt could be very simple, "Find core functions in NIST AI RMF that support compliance for each Article in EU AI Act of 2024 and output a regulatory crosswalk with core functions for each article in a table format."  A few seconds later, Gemini outputs Table 1 with this disclaimer, *No official NIST-published article-by-article crosswalk for Regulation (EU) 2024/1689 exists as a complete mapping. Mapping NIST AI RMF functions to EU AI Act articles is therefore an interpretive compliance crosswalk rather than a legal proof of conformity.*  Impressive speed, given that the EU AI Act has about 89,000 words and the NIST AI RMF playbook in JSON format has almost 1500 lines.     
+Since both the NIST AI RMF Playbook (~1500 lines in JSON format) and EU AI Act of 2024 (~89000 words) are public documents, Gemini was given this prompt, "Find core functions in NIST AI RMF that support compliance for each Article in EU AI Act of 2024 and output a regulatory crosswalk with core functions for each article in a table format."  A few seconds later, Gemini output Table 1 with this disclaimer, *No official NIST-published article-by-article crosswalk for Regulation (EU) 2024/1689 exists as a complete mapping. Mapping NIST AI RMF functions to EU AI Act articles is therefore an interpretive compliance crosswalk rather than a legal proof of conformity.*  
 
 **Table 1**
 
