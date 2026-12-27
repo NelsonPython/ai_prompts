@@ -49,7 +49,6 @@ A few seconds later, Gemini output Table 1 with this disclaimer, *No official NI
 | Art. 99–101 | Ch. XII: Penalties & fines (systems, EU bodies, GPAI) | GOVERN, MANAGE (fines: N/A) | Financial/legal risk tolerance & remediation; statutory penalties are legal |
 | Art. 102–113 | Ch. XIII: Amendments, entry into force, transitional provisions | GOVERN (dates: N/A) | Regulatory change management; statutory timelines are legal |
 
-## Towards a Regulatory Compliance Crosswalk
 
 <img src="images/crosswalk.jpg">
 
