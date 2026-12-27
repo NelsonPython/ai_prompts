@@ -8,7 +8,7 @@
 
 ## Summarizing Articles
 
-First, a Human reviews a subset of EU AI Act Articles and writes a Human Ground Truth (HGT) summary for each one.  Then, AI follows the instructions in this prompt to generate another subset:
+First, a Human reviews a subset of EU AI Act Articles and writes a Human Ground Truth (HGT) summary for each one.  Then, AI follows this prompt to generate another subset:
 
 ```
 prompt = f"""Evaluate the following text and provide a clear, accurate, and concise summary of 
