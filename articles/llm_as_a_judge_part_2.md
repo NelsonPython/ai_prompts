@@ -35,6 +35,8 @@ Text:
 
 ### Gemini Summary
 
+The text of Article 1 is in the References section below.
+
 ```
 "article_number": "1",
 "article_summary": "Article 1 establishes the purpose of the Regulation to improve the functioning of the
