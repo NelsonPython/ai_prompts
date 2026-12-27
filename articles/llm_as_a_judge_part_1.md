@@ -61,7 +61,7 @@ Subject matter
 (g) measures to support innovation, with a particular focus on SMEs, including start-ups.
 ```
 
-## NIST AI RMF Playbook
+### NIST AI RMF Playbook
 
 *As directed by the National Artificial Intelligence Initiative Act of 2020 (P.L. 116-283), the goal of the AI RMF is to offer a resource to the organizations designing, developing, deploying, or using AI systems to help manage the many risks of AI and promote trustworthy and responsible development and use of AI systems.*  [Executive Summary](https://airc.nist.gov/airmf-resources/airmf/0-ai-rmf-1-0/)
 
