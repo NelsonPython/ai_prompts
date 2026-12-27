@@ -99,7 +99,7 @@ Finding playbook topics in Article content via a keyword search could reduce the
 
 ### Brute Force Comparison
 
-A Human regulatory compliance specialist would benefit from comparing Article content to core function fields.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, you may find a model that could also accomplish this and the knowledge would be stored in the crosswalk.  However, the token cost for using this AI might become too expensive, free AI access may throttle requests, or smaller, locally-run models may grind to a halt.
+A Human regulatory compliance specialist would benefit from comparing Article content to core function fields.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, you may find a model that can also accomplish this, then the knowledge would be stored in the crosswalk but competent Human oversight might be lacking.  
 
 ## Approach:  Foster Human Learning and Leverage AI Speed
 
