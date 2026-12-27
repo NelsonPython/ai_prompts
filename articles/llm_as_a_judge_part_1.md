@@ -47,6 +47,10 @@ Since both the NIST AI RMF Playbook (~1500 lines in JSON format) and EU AI Act o
 | Art. 99–101 | Ch. XII: Penalties & fines (systems, EU bodies, GPAI) | GOVERN, MANAGE (fines: N/A) | Financial/legal risk tolerance & remediation; statutory penalties are legal |
 | Art. 102–113 | Ch. XIII: Amendments, entry into force, transitional provisions | GOVERN (dates: N/A) | Regulatory change management; statutory timelines are legal |
 
+## Strategies
+
+This high-level analysis may be helpful.  
+
 ### EU AI Act Article 1
 
 Here's a copy of EU AI Act of 2024 Chapter I, Article 1.
