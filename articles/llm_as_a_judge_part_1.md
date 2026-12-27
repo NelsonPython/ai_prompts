@@ -10,7 +10,9 @@ AI experts at NIST (National Institute of Standards and Technology) wrote a play
 
 ## Crosswalk by Gemini
 
-Since both the NIST AI RMF Playbook (~1500 lines in JSON format) and EU AI Act of 2024 (~89000 words) are public documents, Gemini was given this prompt, "Find core functions in NIST AI RMF that support compliance for each Article in EU AI Act of 2024 and output a regulatory crosswalk with core functions for each article in a table format."  A few seconds later, Gemini output Table 1 with this disclaimer, *No official NIST-published article-by-article crosswalk for Regulation (EU) 2024/1689 exists as a complete mapping. Mapping NIST AI RMF functions to EU AI Act articles is therefore an interpretive compliance crosswalk rather than a legal proof of conformity.*  
+Since both the NIST AI RMF Playbook (~1500 lines in JSON format) and EU AI Act of 2024 (~89000 words) are public documents, Gemini was given this prompt, "Find core functions in NIST AI RMF that support compliance for each Article in EU AI Act of 2024 and output a regulatory crosswalk with core functions for each article in a table format."  
+
+A few seconds later, Gemini output Table 1 with this disclaimer, *No official NIST-published article-by-article crosswalk for Regulation (EU) 2024/1689 exists as a complete mapping. Mapping NIST AI RMF functions to EU AI Act articles is therefore an interpretive compliance crosswalk rather than a legal proof of conformity.*  
 
 **Table 1**
 
@@ -49,7 +51,7 @@ Since both the NIST AI RMF Playbook (~1500 lines in JSON format) and EU AI Act o
 
 ## Towards a Regulatory Compliance Crosswalk
 
-Reviewing the data gives insights into strategies for developing a more detailed crosswalk. 
+Upon completion of a detailed regulatory compliance crosswalk, it will be interesting to verify that Gemini's interpretation.  Reviewing the data gives insights into strategies for developing a more detailed crosswalk. 
 
 ### EU AI Act Article 1
 
@@ -83,7 +85,8 @@ Subject matter
 
 *As directed by the National Artificial Intelligence Initiative Act of 2020 (P.L. 116-283), the goal of the AI RMF is to offer a resource to the organizations designing, developing, deploying, or using AI systems to help manage the many risks of AI and promote trustworthy and responsible development and use of AI systems.*  [Executive Summary](https://airc.nist.gov/airmf-resources/airmf/0-ai-rmf-1-0/)
 
-Here is a copy of the Core Function, Govern 1.1, from the NIST playbook in JSON format.  
+Here is a copy of the Core Function, Govern 1.1, from the NIST playbook in JSON format.  As you can see, there is a wealth of information with references for a deeper dive.  
+
 ```json
 [
     {
@@ -108,32 +111,20 @@ Here is a copy of the Core Function, Govern 1.1, from the NIST playbook in JSON 
 
 ### Strategies
 
-There are various strategies, each with benefits and challenges.  The goal is to select the strategy that fosters human learning while leveraging the speed of AI.  The EU AI Act of 2024 has 113 articles.  Each of these may be supported by actions described in one or more of the 72 core functions.  In theory, AI could read the entire EU AI Act of 2024 then compare each Article to each core function and output a crosswalk.  Depending on your budget, this may be possible or AI may get confused and hallucinate.  
-
-The length of each Article varies along with the complexity of the rules.  Articles focus on one theme and reference other self-contained Articles as needed.  By parsing each Article into a separate file, an AI Agent can focus, step-by-step, on identifying applicable NIST AI RMF guidance.  
+There are various strategies, each with benefits and challenges.  Because Human oversight is essential and required by the EU AI ACT, the goal is to select the strategy that fosters human learning while leveraging the speed of AI.  The EU AI Act of 2024 has 113 articles.  Each of these can be supported by actions described in one or more of the 72 core functions.  The length of each Article varies along with the complexity of the rules.  Articles focus on one theme and reference other self-contained Articles as needed.  By parsing each Article into a separate file, AI can focus, step-by-step, on identifying applicable NIST AI RMF guidance.  
    
 ### Keyword Search
 
-Finding playbook topics in Article content via a keyword search could reduce the number of core functions that AI must evaluate.  This approach yielded many false positives because there was no semantic analysis of the Article.
+Finding playbook topics in Article content via a keyword search could reduce the number of core functions that AI must evaluate.  This approach yielded many false positives because there was no semantic analysis.
 
 ### Brute Force Comparison
 
-A Human regulatory compliance specialist would benefit from comparing Article content to core function fields.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, AI could also accomplish this and the knowledge would be stored in the crosswalk, however, the token cost for using AI might become too expensive, free AI access may throttle requests, or smaller models may grind to a halt.
+A Human regulatory compliance specialist would benefit from comparing Article content to core function fields.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, you may find a model that could also accomplish this and the knowledge would be stored in the crosswalk.  However, the token cost for using this AI might become too expensive, free AI access may throttle requests, or smaller, locally-run models may grind to a halt.
 
 ## Approach:  Foster Human Learning and Leverage AI Speed
 
-Summarizing each Article reduces the token count while keeping the theme.  Compare each summary to the playbook field, `section_about` or a curated list of keywords.  Use LLM-as-a-Judge to validate results in the crosswalk.
+Summarizing each Article reduces the token count while keeping the theme.  Compare each summary to the playbook field, `section_about` or a curated keyword list.  Use LLM-as-a-Judge to validate results.
 
-### Step 1:  Validate the AI Article Summary
+### Step 1:  Validate the AI Article Summaries
 
-Ask a Human regulatory compliance specialist to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.  Prompt AI to summarize each Article.  Use another model to compare and rank how well AI performed against HGT.  This technique is called "LLM-as-a-Judge".  Try different models until AI writes acceptable summaries, then use this model to generate the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.
-
-### Step 2:  Validate Selection of Core Functions
-
-Repeat this process, asking a Human to review the Article and select applicable core functions.  Record this as Human Ground Truth.  Prompt AI to select core functions.  Use another AI to compare the AI selections to HGT.  Once the scores are acceptable, use the model to generate the crosswalk for human review.
-
-## Step 3:  Maintenance
-
-As laws change and guidance grows, leverage AI coding skills to update the LLM-as-a-Judge scripts and continue to validate in support of maintaining compliance.
-
-[LLM-as-a-Judge Part 2](llm_as_a_judge_part_2.md)
+Ask a Human regulatory compliance specialist to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.  Prompt AI to summarize each Article.  Use another model to compare and rank how well AI performed against HGT.  This technique is called "LLM-as-a-Judge".  Try different models until AI writes acceptable summaries, then use this model to generate the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.  See details in [LLM-as-a-Judge Part 2](llm_as_a_judge_part_2.md)
