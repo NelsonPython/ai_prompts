@@ -4,7 +4,7 @@
 
 *Part 2 This is an open experiment, expect updates.*
 
-[Part 1](llm_as_judge_part_1.md) introduced the challenge of automating a crosswalk identifying NIST AI RMF guidance to support an organization's compliance with EU AI Act of 2024.  Part 2 details how LLM-as-a-Judge was used to validate summaries of each Article.
+[Part 1](llm_as__a_judge_part_1.md) introduced the challenge of automating a crosswalk identifying NIST AI RMF guidance to support an organization's compliance with EU AI Act of 2024.  Part 2 details how LLM-as-a-Judge was used to validate summaries of each Article.
 
 The goal is for AI to generate trustworthy summaries of each Article with minimal Human oversight.  The approach is to find a model that doesn't ramble or hallucinate by setting a benchmark and scoring each generated summary.  
 
