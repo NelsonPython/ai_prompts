@@ -47,9 +47,9 @@ Since both the NIST AI RMF Playbook (~1500 lines in JSON format) and EU AI Act o
 | Art. 99–101 | Ch. XII: Penalties & fines (systems, EU bodies, GPAI) | GOVERN, MANAGE (fines: N/A) | Financial/legal risk tolerance & remediation; statutory penalties are legal |
 | Art. 102–113 | Ch. XIII: Amendments, entry into force, transitional provisions | GOVERN (dates: N/A) | Regulatory change management; statutory timelines are legal |
 
-## Strategies
+## Towards a Regulatory Compliance Crosswalk
 
-This high-level analysis may be helpful.  
+Reviewing the data gives insights into strategies for developing a more detailed crosswalk. 
 
 ### EU AI Act Article 1
 
@@ -106,7 +106,7 @@ Here is a copy of the Core Function, Govern 1.1, from the NIST playbook in JSON 
     },
 ```
 
-## Strategies
+### Strategies
 
 There are various strategies, each with benefits and challenges.  The goal is to select the strategy that fosters human learning while leveraging the speed of AI.  The EU AI Act of 2024 has 113 articles.  Each of these may be supported by actions described in one or more of the 72 core functions.  In theory, AI could read the entire EU AI Act of 2024 then compare each Article to each core function and output a crosswalk.  Depending on your budget, this may be possible or AI may get confused and hallucinate.  
 
