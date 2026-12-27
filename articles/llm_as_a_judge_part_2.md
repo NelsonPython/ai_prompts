@@ -4,6 +4,8 @@
 
 *Part 2*
 
+## AI Challenge: Generate a NIST AI RMF to EU AI Act of 2024 Crosswalk
+
 [Part 1](llm_as_a_judge_part_1.md) introduced the challenge of automating a NIST AI RMF to EU AI Act of 2024 crosswalk.  Part 2 details how LLM-as-a-Judge was used to validate summaries of each Article.  The goal is for AI to generate trustworthy summaries with minimal Human oversight.  The approach is to rank AI generated summaries and find the model that generates the best scores.
 
 ## Summarizing Articles
