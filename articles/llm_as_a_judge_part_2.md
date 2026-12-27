@@ -8,7 +8,7 @@
 
 The goal is for AI to generate trustworthy summaries of each Article with minimal Human oversight.  The approach is to find a model that doesn't ramble or hallucinate by setting a benchmark and scoring each generated summary.  
 
-TODO: add Crosswalk here
+<img src="images/crosswalk.jpg">
 
 ## Validate AI-generated Summaries
 
