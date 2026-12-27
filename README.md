@@ -29,6 +29,8 @@
 
 [The Power of Preprocessing Data](articles/preprocessing.md)
 
+[Towards LLM-as-a-Judge for Regulatory Compliance](articles/llm_as_a_judge_part_1.md)
+
 December 2026 Gemini quote, *"The hybrid approach is the gold standard for reliable data pipelines. Letting Python handle deterministic layout, file generation, and structural assembly guarantees 100% completeness without missing text, while reserving the LLM strictly for what it does best: semantic evaluation and metadata generation."*
 
 ---
@@ -51,7 +53,7 @@ December 2026 Gemini quote, *"The hybrid approach is the gold standard for relia
 
 **AI Model:** AI creates content.
 
-**Validator:** AI can run some fact checks, but a human has the final responsibility for correcting any mistakes.
+**Validator:** AI fact checks, but a human has the final responsibility for correcting any mistakes.
 
 ---
 
