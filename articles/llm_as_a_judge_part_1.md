@@ -103,8 +103,4 @@ A Human regulatory compliance specialist would benefit from comparing Article co
 
 ## Approach:  Foster Human Learning and Leverage AI Speed
 
-Summarizing each Article reduces the token count while keeping the theme.  Compare each summary to the playbook field, `section_about` or a curated keyword list.  Use LLM-as-a-Judge to validate results.
-
-### Step 1:  Validate the AI Article Summaries
-
-Ask a Human regulatory compliance specialist to review a subset of Articles and write a Human Ground Truth (HGT) summary for each.  Prompt AI to summarize each Article.  Use another model to compare and rank how well AI performed against HGT.  This technique is called "LLM-as-a-Judge".  Try different models until AI writes acceptable summaries, then use this model to generate the remaining summaries for Human review.  This approach is designed to speed up delivery while prioritizing human learning.  See details in [LLM-as-a-Judge Part 2](llm_as_a_judge_part_2.md)
+Summarizing each Article reduces the token count while keeping the theme.  Compare each summary to the playbook field, `section_about` or a curated keyword list.  Use LLM-as-a-Judge to validate results.  See details in [LLM-as-a-Judge Part 2](llm_as_a_judge_part_2.md)
