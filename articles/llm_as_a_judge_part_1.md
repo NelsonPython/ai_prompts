@@ -10,7 +10,7 @@ AI experts at NIST (National Institute of Standards and Technology) wrote a play
 
 ## Data
 
-Both of these are public documents, so in theory, the prompt could be very simple.  "Find core functions in NIST AI RMF that support compliance for each Article in EU AI Act of 2024."  Large models might perform well but the token cost might be high.
+Since both NIST AI RMF and EU AI Act of 2024 are public documents, the prompt could be very simple, "Find core functions in NIST AI RMF that support compliance for each Article in EU AI Act of 2024."  Large models might perform well but the token cost might be high.  EU AI Act has about 89,000 words and the NIST AI RMF playbook JSON file has almost 1500 lines.
 
 ### EU AI Act Article 1
 
