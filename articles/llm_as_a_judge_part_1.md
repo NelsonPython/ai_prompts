@@ -95,12 +95,23 @@ There are various strategies, each with benefits and challenges.  Because Human 
    
 ### Keyword Search
 
-Finding playbook topics in Article content via a keyword search could reduce the number of core functions that AI must evaluate.  This approach yielded many false positives because there was no semantic analysis.
+Finding playbook topics in Article content via a keyword search could reduce the number of core functions that AI must evaluate.  This naive approach yielded many false positives because there was no semantic analysis.
 
 ### Brute Force Comparison
 
-A Human regulatory compliance specialist would benefit from comparing Article content to core function fields.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Depending on your budget, you may find a model that can also accomplish this.  Then the knowledge would be stored in the crosswalk but the deep Human proficiency may or may not be lacking.  
+A Human regulatory compliance specialist would benefit from comparing Article content to core functions.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding and become more and more proficient.  Given my natural curiosity and need for proficiency, I reviewed each Article and used traditional tools such as `grep` to search the text and aid in finding core functions to support compliance.  This revealed that the EU AI Act sets forth rules for various entities involved in developing and monitoring AI systems.  I narrowed the scope to a crosswalk for Providers as defined in Article 3(3) because the core functions address compliance throughout the AI system development life-cycle.
 
-## Approach:  Foster Human Learning and Leverage AI Speed
+Depending on your budget, you may use a model to accomplish this.  Then, the knowledge would be stored in the crosswalk, but the Human proficiency may or may not be lacking.  
 
-Summarizing each Article reduces the token count while keeping the theme.  Compare each summary to the playbook field, `section_about` or a curated keyword list.  Use LLM-as-a-Judge to validate results.  See details in [LLM-as-a-Judge Part 2](llm_as_a_judge_part_2.md)
+### Foster Human Learning and Leverage AI Speed
+
+Reading through dense legal text is time-consuming.  Can a local model summarize each Article effectively?  Perhaps this would speed up analysis while also reducing token cost.  The details of this experiment are published in [LLM-as-a-Judge Part 2](llm_as_a_judge_part_2.md).  While the process was educational, it did not save time.  LLM-as-a-Judge compared summaries and offered insightful evaluations, but the summaries lacked awareness of legal nuances.  Perhaps the AI prompts could be iteratively refined, but the goal is not to summarize the Articles.
+
+### AI as a Reviewer
+
+Given the success using LLM-as-a-Judge, can AI review the first draft of the crosswalk and offer suggestions for improvement?
+
+
+
+
+
