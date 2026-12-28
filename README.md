@@ -21,7 +21,7 @@
 
 ## Agentic AI Experiments
 
-*"The hybrid approach is the gold standard for reliable data pipelines. Letting Python handle deterministic layout, file generation, and structural assembly guarantees 100% completeness without missing text, while reserving the LLM strictly for what it does best: semantic evaluation and metadata generation."* - Gemini, December 2026
+*"The hybrid approach is the gold standard for reliable data pipelines...reserving the LLM strictly for what it does best: semantic evaluation and metadata generation."* - Gemini, December 2026
 
 [Ollama Agentic Tool-Calling Loops](articles/doing_math.md)
 
