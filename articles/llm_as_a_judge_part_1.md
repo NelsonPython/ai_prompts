@@ -29,7 +29,7 @@ The format appears to be a spreadsheet, but it is actually an HTML page generate
 
 | | **NIST AI Risk Management Framework (RMF) to EU AI Act of 2024 Crosswalk** | |
 | :--- | :--- | :--- |
-| | For Providers as defined in Article 3(3) who develop AI systems or general-purpose AI model and places it on the market or into service under its own name or trademark. | |
+| | For Providers, as defined in Article 3(3), who develop an AI system or general-purpose AI model and places it on the market or into service under its own name or trademark. | |
 | | **EU AI Act 2024** | **NIST AI RMF** |
 | CHAPTER I | GENERAL PROVISIONS | |
 | CHAPTER I Article 1 | Article 1 establishes the purpose of the Regulation to improve the functioning of the internal market, promote human-centric and trustworthy AI, and ensure a high level of protection for health, safety, and fundamental rights while supporting innovation. Article 1 sets out harmonised rules for placing AI systems on the market, prohibited practices, high-risk AI requirements, transparency rules, general-purpose AI model rules, market monitoring, governance, enforcement, and innovation measures. | GOVERN 1.1 Legal and regulatory requirements involving AI are understood, managed, and documented. |
