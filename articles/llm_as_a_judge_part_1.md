@@ -35,7 +35,7 @@ This crosswalk is for providers, as defined in Article 3(3), who develop an AI s
 | CHAPTER I Article 1 | Article 1 establishes the purpose of the Regulation to improve the functioning of the internal market, promote human-centric and trustworthy AI, and ensure a high level of protection for health, safety, and fundamental rights while supporting innovation. Article 1 sets out harmonised rules for placing AI systems on the market, prohibited practices, high-risk AI requirements, transparency rules, general-purpose AI model rules, market monitoring, governance, enforcement, and innovation measures. | GOVERN 1.1 Legal and regulatory requirements involving AI are understood, managed, and documented. |
 
 
-The first step in developing this pipeline was reviewing the data to gain gives insights into strategies for generating this crosswalk. 
+The first step in developing this pipeline was reviewing the data to gain gives insights into strategies for generating this crosswalk.  In the crosswalk, there is a link to Article 1 text.  For convenience, here it is: 
 
 ### EU AI Act Article 1
 
@@ -69,7 +69,7 @@ Subject matter
 
 *As directed by the National Artificial Intelligence Initiative Act of 2020 (P.L. 116-283), the goal of the AI RMF is to offer a resource to the organizations designing, developing, deploying, or using AI systems to help manage the many risks of AI and promote trustworthy and responsible development and use of AI systems.*  [Executive Summary](https://airc.nist.gov/airmf-resources/airmf/0-ai-rmf-1-0/)
 
-Here is a copy of the Core Function, Govern 1.1, from the NIST playbook in JSON format.  As you can see, there is a wealth of information with references for a deeper dive.  
+The crosswalk also has a link to the Core Function, Govern 1.1, from the NIST playbook in JSON format.  As you can see, there is a wealth of information with references for a deeper dive.  
 
 ```json
 [
