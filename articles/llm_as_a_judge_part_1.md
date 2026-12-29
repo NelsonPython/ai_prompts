@@ -103,12 +103,11 @@ Finding playbook topics in Article content via a keyword search could reduce the
 
 ### Brute Force Comparison
 
-A Human regulatory compliance specialist would benefit from comparing Article content to core functions.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding.  I reviewed each Article and used traditional tools such as `grep` to search the text and aid in finding core functions to support compliance.  I also found that Gemini could produce Python scripts for custom tools.  
+A Human regulatory compliance specialist would benefit from comparing Article content to core functions.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding.  I reviewed each Article and used traditional tools such as `grep` to search the text and aid in finding core functions to support compliance.  I also found that Gemini could cobble together code for quick, custom tools (not production-ready) but one of the most useful features of AI.    
 
 ![](images/Eu_AI_Summary_Editor.jpg)
 
-
-![](images/NIST_AI_RMF_Core_Functions_Selector.jpg)
+![](images/NIST_AI_RMF_Core_Function_Selector.jpg)
 
 This review revealed that the EU AI Act sets forth rules for various entities involved in using AI systems.  I narrowed the scope to a crosswalk for Providers as defined in Article 3(3).
 
