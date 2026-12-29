@@ -111,7 +111,7 @@ A Human regulatory compliance specialist would benefit from comparing Article co
 
 This review revealed that the EU AI Act sets forth rules for various entities involved in using AI systems.  I narrowed the scope to a crosswalk for Providers as defined in Article 3(3).
 
-Depending on your budget, you may use a model to accomplish this.  Then, the knowledge would be stored in the crosswalk, but the Human proficiency may be lacking.  [University and Anthropic studies](ai_cognitive_atrophy.md) indicate that using AI can lead to cognitive atrophy.  The EU AI Act requires competent Human oversight.
+Depending on your budget, you may use a model to accomplish this.  Then, the knowledge would be stored in the crosswalk, but the Human proficiency may be lacking.  [University and Anthropic studies](ai_cognitive_atrophy.md) indicate that using AI can lead to cognitive atrophy.  Article 14 of the EU AI Act sets forth requirements for Human oversight.
 
 ### Foster Human Learning and Leverage AI Speed
 
