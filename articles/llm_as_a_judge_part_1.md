@@ -115,11 +115,11 @@ Depending on your budget, you may use a model to accomplish all of this.  Then, 
 
 ### Foster Human Learning and Leverage AI Speed
 
-Reading through dense legal text is time-consuming.  Can a local model summarize each Article effectively?  Perhaps this would speed up analysis while also reducing token cost.  The details of this experiment are published in [LLM-as-a-Judge Part 2](llm_as_a_judge_part_2.md).  While the process was educational, it did not save time.  LLM-as-a-Judge compared summaries and offered insightful evaluations, but the summaries lacked awareness of legal nuances.  Perhaps the AI prompts could be iteratively refined to produce better summaries.
+Reading through dense legal text is time-consuming.  Can a local model summarize each Article effectively?  Perhaps this would speed up analysis while also reducing token cost.  The details of this experiment are published in [LLM-as-a-Judge Part 2](llm_as_a_judge_part_2.md).  LLM-as-a-Judge compared summaries and offered insightful evaluations.
 
 ### AI as a Reviewer
 
-Given the success using LLM-as-a-Judge, can AI review the first draft of the crosswalk and offer suggestions for improvement?  
+Can AI review the first draft and offer suggestions for improvement?  
 
 
 
