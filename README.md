@@ -31,7 +31,7 @@
 
 [The Power of Preprocessing Data](articles/preprocessing.md)
 
-[Towards LLM-as-a-Judge for Regulatory Compliance](articles/llm_as_a_judge_part_1.md)
+[Towards AI for Regulatory Compliance](articles/llm_as_a_judge_part_1.md)
 
 ---
 
