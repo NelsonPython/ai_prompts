@@ -2,7 +2,7 @@
 
 # LLM-as-a-Judge
 
-*Experiment 1*
+*Experiment*
 
 ## AI Challenge: Generate a NIST AI RMF to EU AI Act of 2024 Crosswalk
 
