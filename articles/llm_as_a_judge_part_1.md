@@ -2,7 +2,7 @@
 
 # Towards AI for Regulatory Compliance
 
-*Experiment 1*
+*Experiment*
 
 ## AI Challenge: Generate a NIST AI RMF to EU AI Act of 2024 Crosswalk
 
