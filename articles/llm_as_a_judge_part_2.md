@@ -1,6 +1,6 @@
 <img src="images/llm_as_judge.jpg" width=1000 height=250>
 
-# Towards LLM-as-a-Judge for Regulatory Compliance
+# LLM-as-a-Judge
 
 *Experiment 1*
 
