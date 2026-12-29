@@ -103,7 +103,7 @@ Each core function has a list of Topics.  Using a keyword search may match core 
 
 ### Brute Force Comparison
 
-A Human regulatory compliance specialist would benefit from comparing Article content to core functions.  As they repeatedly reviewed both the EU AI Act and the NIST AI RMF, they would gain a deeper understanding.  I reviewed each Article and used traditional tools such as `grep` to search the text and aid in finding core functions to support compliance.  I also found that Gemini could cobble together code for quick, custom tools (not production-ready) but one of the most useful features of AI.    
+A Human regulatory compliance specialist would benefit from comparing Article content to core functions.  As they repeatedly review both the EU AI Act and the NIST AI RMF, they gain a deeper understanding.  I reviewed each Article and used traditional tools such as `grep` to search the text and aid in finding core functions to support compliance.  I also found that Gemini could cobble together code for quick, custom tools.  While these are not production-ready, they are useful.    
 
 ![](images/Eu_AI_Summary_Editor.jpg)
 
