@@ -100,24 +100,23 @@ Each core function has a list of Topics.  Using a keyword search may match core 
 
 ### Brute Force Comparison
 
-A Human regulatory compliance specialist would benefit from comparing Article content to core functions.  As they repeatedly review both the EU AI Act and the NIST AI RMF, they gain a deeper understanding.  I reviewed each Article and used traditional tools such as `grep` to search the text and aid in finding core functions to support compliance.  I also found an unexpected benefit of using AI. Gemini can quickly cobble together code for custom tools.  While these are not production-ready, they are useful.    
+A Human regulatory compliance specialist would benefit from comparing Article content to core functions.  As they repeatedly review both the EU AI Act and the NIST AI RMF, they gain a deeper understanding.  I reviewed each Article and used traditional tools such as `grep` to search the text and aid in finding core functions to support compliance.  I also found an unexpected benefit of AI. Gemini can quickly cobble together code for custom tools.  While these are not production-ready, they were useful in organizing data and reducing the amount of typing.    
 
 ![](images/Eu_AI_Summary_Editor.jpg)
 
 ![](images/NIST_AI_RMF_Core_Function_Selector.jpg)
 
-This review revealed that the EU AI Act sets forth rules for various entities involved in using AI systems.  Upon learning this, I narrowed the scope to a crosswalk for Providers as defined in Article 3(3).
+Review revealed that the EU AI Act sets forth rules for various entities involved in using AI systems.  Upon learning this, I narrowed the scope to a crosswalk for Providers as defined in Article 3(3).
 
 Depending on your budget, you may use a model to accomplish all of this.  Then, the knowledge would be stored in the crosswalk, but the Human proficiency may be lacking.  [University and Anthropic studies](ai_cognitive_atrophy.md) indicate that using AI can lead to cognitive atrophy.  Since Article 14 of the EU AI Act sets forth requirements for Human oversight, a hybrid approach may foster Human learning while leveraging the speed of AI.
 
 ### Foster Human Learning and Leverage AI Speed
 
-Reading through dense legal text is time-consuming.  Can a local model summarize each Article effectively?  Perhaps this would speed up analysis while also reducing token cost.  The details of this experiment are published in [LLM-as-a-Judge Part 2](llm_as_a_judge_part_2.md).  LLM-as-a-Judge compared summaries and offered insightful evaluations.
+Reading through dense legal text is time-consuming.  Can a local model summarize each Article effectively and truthfully?  Reviewing summaries could speed up human and AI analysis.  The details of this experiment are published in [LLM-as-a-Judge Part 2](llm_as_a_judge_part_2.md).  LLM-as-a-Judge compared summaries and offered insightful evaluations.
 
 ### AI as a Reviewer
 
-Can AI review the first draft and offer suggestions for improvement?  
-
+Having finished a first draft of the crosswalk template, could AI review it and suggest improvements?  This experiment is underway.  Stay tuned...  
 
 
 
