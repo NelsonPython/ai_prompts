@@ -32,7 +32,10 @@ Gemini's skeleton mapping provides a quick start and reference.  The following f
 | | **EU AI Act 2024** | **NIST AI RMF** |
 | :--- | :--- | :--- |
 | CHAPTER I | GENERAL PROVISIONS | |
-| CHAPTER I Article 1 | Article 1 establishes that the purpose of this Regulation is to promote trustworthy AI while protecting against any harmful effects. | GOVERN 1.1 Legal and regulatory requirements involving AI are understood, managed, and documented.|
+| CHAPTER I Article 1 | Article 1 establishes that the purpose of this Regulation is to promote human-centric and trustworthy AI, while protecting health, safety, and fundamental rights and guarding against harmful effects of AI systems in the European Union. | GOVERN 1.1 Legal and regulatory requirements involving AI are understood, managed, and documented.|
+
+
+
 
 The first step in developing this pipeline was reviewing the data to gain gives insights into strategies for generating the crosswalk.    For convenience, here is a copy of Article 1: 
 
