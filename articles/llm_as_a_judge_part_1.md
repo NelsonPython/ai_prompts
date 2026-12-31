@@ -119,7 +119,7 @@ Reading through dense legal text is time-consuming.  Can a local model summarize
 
 ### AI as a Reviewer
 
-The goal is to compare the `section_about` text for each of the core functions in the NIST AI RFM Playbook to the Article text.  Using a LanceDB vector database to store embeddings of the core functions sped up this process.  The result is a ranking of how well each core function supports compliance for an Article.  This ranking is shown in the lower right pane, for example, at the top of the list, GOVERN 1.1 is the best match.  The upper right pane shows where the selected core function ranks.  In this example, GOVERN 1.1 was selected to support Article 1.  This type of review and increase confidence in the crosswalk.  
+The goal is to compare the `section_about` text for each of the core functions in the NIST AI RMF Playbook to the Article text.  Using a LanceDB vector database to store embeddings of the core functions sped up this process.  The result is a ranking of how well each core function supports compliance for an Article.  This ranking is shown in the lower right pane, for example, at the top of the list, GOVERN 1.1 is the best match.  The upper right pane shows where the selected core function ranks.  In this example, GOVERN 1.1 was selected to support Article 1.  This type of review and increase confidence in the crosswalk.  
 
 ![](images/cf_mapping_editor.jpg)
 
