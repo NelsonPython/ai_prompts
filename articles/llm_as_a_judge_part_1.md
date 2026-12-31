@@ -137,4 +137,6 @@ These experiments are simple examples of ways that AI can be used when drafting 
 
 ## References
 
-[EU AI Act Compliance Checker]
+[AI Act Compliance Checker](https://ai-act-service-desk.ec.europa.eu/en/eu-ai-act-compliance-checker)
+
+[AI Act Explorer](https://ai-act-service-desk.ec.europa.eu/en/ai-act-explorer)
