@@ -119,8 +119,7 @@ Reading through dense legal text is time-consuming.  Can a local model summarize
 
 ### AI as a Reviewer
 
-Having finished a first draft of the crosswalk template, could AI review it and suggest improvements?  A RAG and the vector database experiment is underway.  *Stay tuned...*
+Vectorizing the title and section_about fields of the core functions in the NIST AI RFM Playbook (JSON) made it possible to rank how well each core function supported compliance for each Article.
 
-
-
+![](images/cf_mapping_editor.jpg)
 
