@@ -133,7 +133,13 @@ In this example, both AI models agreed that GOVERN 1.1 (Legal and regulatory req
 
 ## Conclusion
 
-These experiments are simple examples of ways that AI can be used when drafting a regulatory compliance crosswalk.  AI can code useful tools to aid in organizing materials for Human review.  AI can act as a reviewer to improve accuracy and completeness.  The next step might be organizing these tools into an AI Agent that can orchestrate selection of core functions and check for updates.  AI may also play a role in monitoring compliance throughout the life-cycle of an AI system.
+These simple experiments show examples of using AI when drafting a regulatory compliance crosswalk.  AI can code useful tools to aid in organizing materials for Human review.  AI can act as a reviewer to improve accuracy and completeness.  
+
+## Next Steps:  Re-thinking the Crosswalk 
+
+The AI Office published a beta version of the [AI Act Compliance Checker](https://ai-act-service-desk.ec.europa.eu/en/eu-ai-act-compliance-checker) that helps users understand which AI Act rules may apply to their AI system, including possible obligations for providers, deployers and other operators under Regulation (EU) 2024/1689.  As this tool becomes more sophisticated, perhaps it will provide sufficient guidance and a crosswalk will no longer be necessary.
+
+For me, as a technical writer, the next step is to focus on how AI may aide in generating and maintaining compliance documentation.
 
 ## References
 
