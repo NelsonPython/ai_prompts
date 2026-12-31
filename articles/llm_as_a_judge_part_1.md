@@ -119,7 +119,7 @@ Reading through dense legal text is time-consuming.  Can a local model summarize
 
 ### AI as a Reviewer
 
-Vectorizing the title and section_about fields of the core functions in the NIST AI RFM Playbook (JSON) made it possible to rank how well each core function supported compliance for each Article.
+Vectorizing the `title` and `section_about` fields of the core functions from the NIST AI RFM Playbook (JSON) made it possible to quickly rank how well each core function supported compliance for each Article by comparing the Article text to the `section_about` text.
 
 ![](images/cf_mapping_editor.jpg)
 
