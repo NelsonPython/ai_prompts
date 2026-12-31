@@ -129,4 +129,12 @@ In this example, an organization can undertake actions listed in GOVERN 1.1 (Leg
 - Align risk management efforts with applicable legal standards.
 - Maintain policies for training (and re-training) organizational staff about necessary legal or regulatory considerations that may impact AI-related design, development and deployment activities.
 
-*See `section_actions` in the JSON above*
+*See `section_actions` in the JSON above.*
+
+## Conclusion
+
+This experiment shows a simple example of how AI can be used when drafting a regulatory compliance crosswalk.  AI can code useful tools to aid in organizing materials for Human review.  AI can act as a reviewer to improve accuracy and completeness.  The next step might be organizing these tools into an AI Agent that can orchestrate selection of core functions.  AI may also play a role in monitoring compliance throughout the life-cycle of an AI system.
+
+
+
+
