@@ -115,7 +115,7 @@ Depending on your budget, you may use a model to accomplish all of this.  Then, 
 
 ### Foster Human Learning and Leverage AI Speed
 
-Reading through dense legal text is time-consuming.  Can a local model summarize each Article effectively and truthfully?  Reviewing summaries could speed up human and AI analysis.  The details of this experiment are published in [LLM-as-a-Judge](llm_as_a_judge_part_2.md).  LLM-as-a-Judge compared summaries and offered insightful evaluations.
+Reading through dense legal text is time-consuming.  Can a local model summarize each Article effectively and truthfully?  Reviewing summaries could speed up human and AI analysis.  The details of this experiment are published in [LLM-as-a-Judge](llm_as_a_judge_part_2.md).  LLM-as-a-Judge compared summaries and offered insightful evaluations.  While this was an interesting experiment, LLM-as-a-Judge may be better suited for another task.  I found that adding a 1-2 word theme along with a hyperlink from the crosswalk to a copy of the Article more accurate and less time-consuming than reviewing all 113 summary evaluations.
 
 ### AI as a Reviewer
 
