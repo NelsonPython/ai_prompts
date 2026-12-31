@@ -123,3 +123,6 @@ Vectorizing the title and section_about fields of the core functions in the NIST
 
 ![](images/cf_mapping_editor.jpg)
 
+As you can see the top LanceDB ranking for Article 1 was GOVERN 1.1 Legal and regulatory requirements involving AI are understood, managed, and documented.
+
+That is the core function selected for the crosswalk.
