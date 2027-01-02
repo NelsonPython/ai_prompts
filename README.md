@@ -31,8 +31,6 @@
 
 [The Power of Preprocessing Data](articles/preprocessing.md)
 
-[Towards AI for Regulatory Compliance](articles/llm_as_a_judge_part_1.md)
-
 ---
 
 ## The AI Explainer
