@@ -55,6 +55,11 @@
 
 ---
 
+## Archives
+
+[Towards AI for Regulatory Compliance](articles/llm_as_a_judge_part_1.md)
+
+
 **References**
 
 [Behind the scenes of training a European LLM](https://openeurollm.eu)
