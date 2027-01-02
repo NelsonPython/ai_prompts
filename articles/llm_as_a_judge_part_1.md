@@ -146,3 +146,6 @@ For me, as a technical writer, the next step is to focus on how AI may aide in g
 [AI Act Compliance Checker](https://ai-act-service-desk.ec.europa.eu/en/eu-ai-act-compliance-checker)
 
 [AI Act Explorer](https://ai-act-service-desk.ec.europa.eu/en/ai-act-explorer)
+
+[The General-Purpose AI Code of Practice](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai)
+
