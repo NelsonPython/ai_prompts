@@ -60,7 +60,7 @@
 [Towards AI for Regulatory Compliance](articles/llm_as_a_judge_part_1.md)
 
 
-**References**
+## References
 
 [Behind the scenes of training a European LLM](https://openeurollm.eu)
 
@@ -76,7 +76,7 @@
 
 ---
 
-#### About Cy "the Hat Guy" Nelson
+## About Cy "the Hat Guy" Nelson
 
 *Cy is my nickname.  My work focuses on explaining complex concepts.  With a background spanning technical writing, software validation, and linguistics, I look at Human-AI collaboration through both a technical and linguistic lens. Check out my [portfolio](https://github.com/NelsonPython/publications) for links to my publications.*
 
